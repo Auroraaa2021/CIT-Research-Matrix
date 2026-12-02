@@ -348,6 +348,11 @@
             collaboration: { color: "#9c27b0", border: "#7b1fa2", label: "#fff" },  // 合作机构：紫色
             focusArea: { color: "#0065bd", border: "#004a8a", label: "#fff" }  // TUM Focus Area：蓝色
         };
+        const PINNED_FOCUS_AREA = "TUM Security and Defence Alliance";
+        const pinnedFocusAreaStyle = { color: "#98c6ea", border: "#64a0c8", label: "#0b2a4a" };
+        function getFocusAreaStyle(name) {
+            return name === PINNED_FOCUS_AREA ? pinnedFocusAreaStyle : styles.focusArea;
+        }
         
         // 定义哪些机构属于 collaborations
         // Collaborations are now part of Institutes (category "Other TUM"), so this set stays empty.
@@ -674,18 +679,23 @@
             });
             allFocusAreas = Array.from(areaSet)
                 .map(name => ({ name }))
-                .sort((a, b) => a.name.localeCompare(b.name));
+                .sort((a, b) => {
+                    if (a.name === PINNED_FOCUS_AREA) return -1;
+                    if (b.name === PINNED_FOCUS_AREA) return 1;
+                    return a.name.localeCompare(b.name);
+                });
             state.activeFocusAreas = new Set();
             const container = $('#focusAreaDropdownItems');
             container.empty();
             allFocusAreas.forEach((area, index) => {
                 const safeId = `focus_${index}`;
+                const fs = getFocusAreaStyle(area.name);
                 const item = $(`
                     <div class="dropdown-item">
                         <input type="checkbox" class="dropdown-checkbox focusarea-checkbox" id="${safeId}" 
                                data-focus-index="${index}">
                         <label class="dropdown-label" for="${safeId}" 
-                               style="background-color: #0065bd; color: #fff;">
+                               style="background-color: ${fs.color}; color: ${fs.label};">
                             ${area.name}
                         </label>
                     </div>
@@ -775,7 +785,7 @@
                     node.value = 20; // 权重（不显示）
                 }
                 else if (type === 'inst' || type === 'group' || type === 'collaboration' || type === 'focusArea') {
-                    const s = type === 'focusArea' ? styles.focusArea : styles[type];
+                    const s = type === 'focusArea' ? getFocusAreaStyle(name) : styles[type];
                     node.symbolSize = (type === 'inst' || type === 'collaboration' || type === 'focusArea') ? 45 : 35;
                     
                     if (type === 'inst') {
@@ -928,7 +938,7 @@
                         links.push({ 
                             source: prof.name, 
                             target: faId, 
-                            lineStyle: { color: styles.focusArea.color, type: 'dashed', width: 1, opacity: 0.8 },
+                            lineStyle: { color: getFocusAreaStyle(faName).color, type: 'dashed', width: 1, opacity: 0.8 },
                             length: 240
                         });
                     });
