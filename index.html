@@ -358,14 +358,21 @@
         // Collaborations are now part of Institutes (category "Other TUM"), so this set stays empty.
         const collaborationInstitutes = new Set();
 
-        const INST_TYPE_ORDER = ['TUM IRI', 'Other TUM', 'Other'];
-        const INST_TYPE_LABEL = { 'TUM IRI': 'TUM IRIs', 'Other TUM': 'Other TUM Research Units', 'Other': 'Other Research Units' };
+        const INST_TYPE_ORDER = ['TUM IRI', 'Verbundprojekte', 'Cooperations', 'Other'];
+        const INST_TYPE_LABEL = { 'TUM IRI': 'TUM IRI', 'Verbundprojekte': 'Verbundprojekte', 'Cooperations': 'Cooperations', 'Other': 'Other' };
         const INST_TYPE_STYLE = {
-            'TUM IRI':   { color: '#fcca00', border: '#f57f17', label: '#333' },
-            'Other TUM': { color: '#9c27b0', border: '#7b1fa2', label: '#fff' },
-            'Other':     { color: '#90a4ae', border: '#607d8b', label: '#fff' }
+            'TUM IRI':         { color: '#fcca00', border: '#f57f17', label: '#333' },
+            'Verbundprojekte': { color: '#e37222', border: '#b35416', label: '#fff' },
+            'Cooperations':    { color: '#9c27b0', border: '#7b1fa2', label: '#fff' },
+            'Other':           { color: '#90a4ae', border: '#607d8b', label: '#fff' }
+        };
+        const INST_GROUPS = {
+            'TUM IRI': ['MDI', 'MDSI', 'MEP', 'MIBE', 'MIRMI'],
+            'Verbundprojekte': ['6G Life', 'MCQST'],
+            'Cooperations': ['MCML', 'MQV', 'MUDS', 'One Munich']
         };
         const instTypeMap = {}; // institute name -> category
+        Object.entries(INST_GROUPS).forEach(([type, names]) => names.forEach(n => { instTypeMap[n] = type; }));
 
         function escapeHtml(s) {
             return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -508,8 +515,7 @@
             // 提取所有独特的机构（排除 collaborations）
             globalRawData.forEach(prof => {
                 (prof.inst || []).forEach(inst => {
-                    const type = (prof.inst_type && prof.inst_type[inst]) || 'Other';
-                    if (!instTypeMap[inst]) instTypeMap[inst] = type;
+                    if (!instTypeMap[inst]) instTypeMap[inst] = 'Other';
                 });
             });
 
