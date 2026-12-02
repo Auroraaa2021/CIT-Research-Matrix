@@ -44,6 +44,12 @@
       "Technion: Israel Institute of Technology, Israel",
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Communication Theory",
+      "Information Theory",
+      "Computing Theory"
+    ],
     "website": ""
   },
   {
@@ -101,6 +107,12 @@
       "Institut Polytechnique de Paris, France",
       "Technion: Israel Institute of Technology, Israel",
       "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
+    "potential_research_areas": [
+      "Communications"
+    ],
+    "research_keywords": [
+      "Communications"
     ],
     "website": ""
   },
@@ -171,6 +183,15 @@
       "NTU: Nanyang Technological University, Singapore",
       "PoliMi: Politecnico di Milano, Italy"
     ],
+    "potential_research_areas": [
+      "Quantum Computing"
+    ],
+    "research_keywords": [
+      "Quantum Software",
+      "HPCQC",
+      "Quantum Compilers",
+      "Hardware-Software Interface for Quantum Computers"
+    ],
     "website": ""
   },
   {
@@ -202,6 +223,17 @@
     "TUM Global Partners": [
       "Imperial College London, UK",
       "PoliMi: Politecnico di Milano, Italy"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Sensors",
+      "Unconventional Computing",
+      "Magnetism",
+      "Device Prototypes",
+      "Magnonics",
+      "Cleanroom",
+      "Fabrication Technology",
+      "Semiconductors"
     ],
     "website": ""
   },
@@ -260,6 +292,21 @@
       "DTU: Technical University of Denmark",
       "Imperial College London, UK"
     ],
+    "potential_research_areas": [
+      "High-Performance Computing",
+      "AI Systems"
+    ],
+    "research_keywords": [
+      "High-Performance Computing",
+      "Quantum Computing",
+      "Quantum Systems",
+      "Parallel Programming Models",
+      "Memory Systems",
+      "Hardware Development",
+      "Programming Tools",
+      "Fault Tolerance",
+      "High-Performance Communication"
+    ],
     "website": ""
   },
   {
@@ -295,6 +342,8 @@
     "EU Research Topics": [],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [],
     "website": ""
   },
   {
@@ -337,6 +386,17 @@
       "CTU: Czech Technical University, Prague",
       "PoliMi: Politecnico di Milano, Italy",
       "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Communication Networks",
+      "Internet",
+      "Mobile Networks",
+      "Wireless Communications",
+      "Cloud Networking",
+      "Performance Analysis",
+      "Resource Optimization",
+      "Software-Defined Networking"
     ],
     "website": ""
   },
@@ -401,6 +461,18 @@
       "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [
+      "Cryptography"
+    ],
+    "research_keywords": [
+      "Cryptography",
+      "Cryptanalysis",
+      "Post-Quantum Cryptography",
+      "Elliptic Curves",
+      "Isogenies",
+      "Coding Theory",
+      "Lattices"
+    ],
     "website": ""
   },
   {
@@ -436,6 +508,15 @@
     "TUM Global Partners": [
       "Tsinghua, China"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Mathematical Physics",
+      "Quantum Field Theory",
+      "Complex Geometry",
+      "Algebraic Geometry",
+      "Representation Theory",
+      "String Theory"
+    ],
     "website": ""
   },
   {
@@ -470,6 +551,10 @@
     "TUM Global Partners": [
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Algorithmic Algebra"
+    ],
     "website": ""
   },
   {
@@ -491,6 +576,16 @@
     "BMFTR Emerging": [],
     "TUM Global Partners": [
       "Imperial College London, UK"
+    ],
+    "potential_research_areas": [
+      "Formal Verification of Mathematics"
+    ],
+    "research_keywords": [
+      "Formal Verification",
+      "Lean Theorem Prover",
+      "Logic",
+      "Type Theory",
+      "Model Theory"
     ],
     "website": ""
   },
@@ -526,6 +621,18 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Discrete Mathematics",
+      "Discrete Optimization"
+    ],
+    "research_keywords": [
+      "Integer Programming",
+      "Combinatorial Optimization",
+      "Network Optimization",
+      "Network Flows",
+      "Polyhedral Combinatorics",
+      "Algorithmic Graph Theory"
+    ],
     "website": ""
   },
   {
@@ -552,6 +659,14 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Discrete Mathematics",
+      "Linear Programming",
+      "Integer Programming",
+      "Polyhedra",
+      "Convex Geometry"
+    ],
     "website": ""
   },
   {
@@ -598,6 +713,17 @@
       "NTU: Nanyang Technological University, Singapore",
       "PoliMi: Politecnico di Milano, Italy"
     ],
+    "potential_research_areas": [
+      "Photonics"
+    ],
+    "research_keywords": [
+      "Integrated Photonics",
+      "Quantum Networks",
+      "Quantum Communication",
+      "Quantum Computing",
+      "Space Systems",
+      "Satellites"
+    ],
     "website": ""
   },
   {
@@ -624,6 +750,15 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Algorithms",
+      "Complexity",
+      "Data Structures",
+      "Online Algorithms",
+      "Approximation Algorithms",
+      "Algorithmic Game Theory"
+    ],
     "website": ""
   },
   {
@@ -644,6 +779,11 @@
     "EU Research Topics": [],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Algorithmic Game Theory",
+      "Computational Social Choice"
+    ],
     "website": ""
   },
   {
@@ -689,6 +829,13 @@
       "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
       "Imperial College London, UK"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Operations Research",
+      "Optimization",
+      "Game Theory",
+      "Online Learning"
+    ],
     "website": ""
   },
   {
@@ -720,6 +867,11 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Machine Learning",
+      "Statistics"
+    ],
     "website": ""
   },
   {
@@ -755,6 +907,15 @@
       "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
       "Imperial College London, UK"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Reliability",
+      "Trustworthiness",
+      "Safety",
+      "AI for Science"
+    ],
     "website": ""
   },
   {
@@ -779,6 +940,14 @@
       "Supercomputing"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "High-Performance Computing",
+      "Research Software Engineering"
+    ],
+    "research_keywords": [
+      "High-Performance Computing",
+      "Research Software Engineering"
+    ],
     "website": ""
   },
   {
@@ -808,6 +977,13 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Formal Verification",
+      "Model Checking",
+      "Automatic Synthesis",
+      "Distributed Algorithms"
+    ],
     "website": ""
   },
   {
@@ -858,6 +1034,15 @@
     "EU Research Topics": [],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "High-Dimensional Approximation"
+    ],
+    "research_keywords": [
+      "Curse of Dimensionality",
+      "High-Dimensional Problems",
+      "Approximation",
+      "Error Control"
+    ],
     "website": ""
   },
   {
@@ -879,6 +1064,15 @@
     "BMFTR Emerging": [],
     "TUM Global Partners": [
       "KNUST, Ghana"
+    ],
+    "potential_research_areas": [
+      "Analysis and Mathematical Biology"
+    ],
+    "research_keywords": [
+      "Mathematical Biology",
+      "Modeling",
+      "Differential Equations",
+      "Hybrid Models"
     ],
     "website": ""
   },
@@ -907,6 +1101,15 @@
     "BMFTR Emerging": [],
     "TUM Global Partners": [
       "KNUST, Ghana"
+    ],
+    "potential_research_areas": [
+      "Dynamical Systems",
+      "Stochastic Processes"
+    ],
+    "research_keywords": [
+      "Population Dynamics",
+      "Epidemiology",
+      "Opinion Dynamics"
     ],
     "website": ""
   },
@@ -942,6 +1145,17 @@
       "CTU: Czech Technical University, Prague",
       "Imperial College London, UK",
       "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Differential Equations",
+      "Stochastic Models",
+      "Scale-Bridging",
+      "Non-Equilibrium Thermodynamics",
+      "Complex Systems",
+      "Interacting Particle Systems",
+      "Randomness",
+      "Entropy"
     ],
     "website": ""
   },
@@ -981,6 +1195,13 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Artificial Intelligence",
+      "Numerical Methods",
+      "Computational Fluid Dynamics",
+      "Partial Differential Equation Solving"
+    ],
     "website": ""
   },
   {
@@ -1021,6 +1242,12 @@
     "TUM Global Partners": [
       "Technion: Israel Institute of Technology, Israel"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Communication Engineering",
+      "Information Theory",
+      "Coding Theory"
+    ],
     "website": ""
   },
   {
@@ -1057,6 +1284,11 @@
       "Supercomputing"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Numerical Analysis",
+      "High-Performance Computing"
+    ],
     "website": ""
   },
   {
@@ -1091,6 +1323,16 @@
     "TUM Global Partners": [
       "German-French Academy for the Industry of the Future",
       "Imperial College London, UK"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Machine Learning",
+      "Generative Modeling",
+      "Wireless Communications",
+      "Physical Layer Algorithms",
+      "Radar Algorithms",
+      "Integrated Sensing and Communications Systems",
+      "6G"
     ],
     "website": ""
   },
@@ -1129,6 +1371,13 @@
     "TUM Global Partners": [
       "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
       "Imperial College London, UK"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Computer Systems",
+      "Data Management",
+      "Cloud Computing",
+      "Hardware-Software Co-Design"
     ],
     "website": ""
   },
@@ -1180,6 +1429,21 @@
       "DTU: Technical University of Denmark",
       "Technion: Israel Institute of Technology, Israel"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Photonic Quantum Technologies",
+      "Quantum Photonics",
+      "Quantum Optics",
+      "Quantum Engineering",
+      "Quantum Light Sources",
+      "Quantum Light Detectors",
+      "Single-Photon Detectors",
+      "Quantum Communication",
+      "Quantum Computing",
+      "Quantum Sensing",
+      "Nanophotonics",
+      "Nanofabrication"
+    ],
     "website": ""
   },
   {
@@ -1201,6 +1465,12 @@
       "Technological Sovereignty"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Databases",
+      "Systems",
+      "Cloud Computing"
+    ],
     "website": ""
   },
   {
@@ -1233,6 +1503,12 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Biostatistics",
+      "Clinical Risk Prediction",
+      "Cancer"
+    ],
     "website": ""
   },
   {
@@ -1273,6 +1549,11 @@
       "Quantum Technology"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Computational Photonics",
+      "Quantum Engineering"
+    ],
     "website": ""
   },
   {
@@ -1315,6 +1596,13 @@
       "Communications Systems"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Microelectronics",
+      "Chip Design",
+      "Radio Frequency",
+      "Electronics"
+    ],
     "website": ""
   },
   {
@@ -1355,6 +1643,12 @@
     ],
     "TUM Global Partners": [
       "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Bioinformatics",
+      "Genomics",
+      "Genetics"
     ],
     "website": ""
   },
@@ -1399,6 +1693,13 @@
       "DTU: Technical University of Denmark",
       "Tsinghua, China"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "GPU Computing",
+      "Real-Time Graphics",
+      "Topology Optimization",
+      "Visual Data Understanding"
+    ],
     "website": ""
   },
   {
@@ -1425,6 +1726,14 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Optimization",
+      "Algorithms",
+      "Combinatorial Structures",
+      "Complexity",
+      "Operations Research"
+    ],
     "website": ""
   },
   {
@@ -1466,6 +1775,20 @@
       "Institut Polytechnique de Paris, France",
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [
+      "CIT Research Infrastructures"
+    ],
+    "research_keywords": [
+      "Digital Research Infrastructure",
+      "Experimental Computer Science",
+      "Cloud-To-Edge Continuum",
+      "Reproducible Research",
+      "Large-Scale Digital Experimentation",
+      "System Architecture",
+      "Research Data Management",
+      "DevOps",
+      "Secure Infrastructure Operation"
+    ],
     "website": ""
   },
   {
@@ -1497,6 +1820,11 @@
     "BMFTR Emerging": [],
     "TUM Global Partners": [
       "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Statistical Physics",
+      "Thermodynamic Models"
     ],
     "website": ""
   },
@@ -1536,6 +1864,18 @@
       "Communications Systems"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Antennas",
+      "Antenna Measurements",
+      "Electromagnetics",
+      "Numerical Modeling",
+      "High-Frequency Circuits",
+      "High-Frequency Systems",
+      "Inverse Problems",
+      "Microwave Imaging",
+      "Radar"
+    ],
     "website": ""
   },
   {
@@ -1561,6 +1901,13 @@
       "Communications Systems"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Optical Communication Systems",
+      "Photonics",
+      "Nonlinear Optics",
+      "Line Transmission Technology"
+    ],
     "website": ""
   },
   {
@@ -1609,6 +1956,21 @@
     "TUM Global Partners": [
       "NTU: Nanyang Technological University, Singapore"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "In Vitro Diagnostics",
+      "In Vivo Diagnostics",
+      "Microscopy",
+      "Microfluidics",
+      "Medical Technologies",
+      "Wearables",
+      "Biomarkers",
+      "Paper Diagnostics",
+      "Vesicles",
+      "Therapeutics",
+      "Implants",
+      "In Vitro Cell Tests"
+    ],
     "website": ""
   },
   {
@@ -1638,6 +2000,11 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Environmental Sensing",
+      "Atmospheric Modeling"
+    ],
     "website": ""
   },
   {
@@ -1690,6 +2057,16 @@
       "Imperial College London, UK",
       "NTU: Nanyang Technological University, Singapore"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Cybersecurity",
+      "Autonomous Systems",
+      "Cyber-Physical Systems",
+      "Distributed Systems",
+      "Communication Networks",
+      "Embedded Systems",
+      "Internet of Things"
+    ],
     "website": ""
   },
   {
@@ -1729,6 +2106,13 @@
       "NTU: Nanyang Technological University, Singapore",
       "TalTech,Tallinn, Estonia"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Security",
+      "Cryptography",
+      "Microelectronics",
+      "Chip Design"
+    ],
     "website": ""
   },
   {
@@ -1753,6 +2137,12 @@
     "EU Research Topics": [],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Discrete Differential Geometry",
+      "Integrable Systems",
+      "Mathematical Visualization"
+    ],
     "website": ""
   },
   {
@@ -1813,6 +2203,26 @@
       "Imperial College London, UK",
       "University of Queensland, Australia"
     ],
+    "potential_research_areas": [
+      "Computing Education Research"
+    ],
+    "research_keywords": [
+      "Educational Technology",
+      "Software Engineering",
+      "Computer Science Education",
+      "Human-Computer Interaction",
+      "Artificial Intelligence in Education",
+      "Generative AI",
+      "Large Language Models",
+      "Intelligent Tutoring Systems",
+      "Adaptive Learning",
+      "Learning Analytics",
+      "Programming Education",
+      "Learning Management Systems",
+      "Technology-Enhanced Learning",
+      "Automated Feedback",
+      "Personalized Learning"
+    ],
     "website": ""
   },
   {
@@ -1855,6 +2265,29 @@
       "Communications Systems"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Internet Technologies",
+      "Network Architectures",
+      "Protocol Design",
+      "Transport Protocols",
+      "Real-Time Protocols",
+      "Multimedia Systems",
+      "Networked Systems",
+      "Mobile Systems",
+      "Mobility Models",
+      "Satellite Networking (5G/6G)",
+      "Cellular Networking",
+      "Deep Space Networking",
+      "Internet Performance Measurements and Modeling",
+      "Edge Computing",
+      "Cloud Computing",
+      "Orchestration and Scheduling Systems",
+      "Virtualization",
+      "Quality of Service",
+      "Quality of Experience",
+      "Privacy"
+    ],
     "website": ""
   },
   {
@@ -1903,6 +2336,18 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Natural Language Processing",
+      "Digital Medicine",
+      "Legal AI",
+      "Enterprise AI",
+      "Privacy-Enhancing Technologies",
+      "Strategic It Management",
+      "Blockchain",
+      "Distributed Ledger Technology",
+      "Enterprise Architecture Management"
+    ],
     "website": ""
   },
   {
@@ -1951,6 +2396,13 @@
       "TU/e: Eindhoven University of Technology, Netherlands",
       "University of Queensland, Australia"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Business Process Management",
+      "Process Technology",
+      "Process Science",
+      "Process Intelligence"
+    ],
     "website": ""
   },
   {
@@ -1984,6 +2436,14 @@
       "TU/e: Eindhoven University of Technology, Netherlands",
       "University of Queensland, Australia"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Business Process Management",
+      "Process Mining",
+      "Process Monitoring",
+      "Enterprise Architecture Management",
+      "Applied Machine Learning"
+    ],
     "website": ""
   },
   {
@@ -2012,6 +2472,15 @@
     "BMFTR Emerging": [],
     "TUM Global Partners": [
       "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Risk Measure",
+      "Copula",
+      "Stochastic Order",
+      "Dependence Measure",
+      "Cyber Risk",
+      "Insurance Pricing"
     ],
     "website": ""
   },
@@ -2050,6 +2519,13 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Mathematical Finance",
+      "Financial Optimization",
+      "Dynamic Stochastic Optimization",
+      "Dynamic Investment Strategies"
+    ],
     "website": ""
   },
   {
@@ -2093,6 +2569,10 @@
       "Imperial College London, UK",
       "Technion: Israel Institute of Technology, Israel",
       "Tsinghua, China"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Computational Biology"
     ],
     "website": ""
   },
@@ -2138,6 +2618,19 @@
       "Supercomputing"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Applied Mathematics and Engineering"
+    ],
+    "research_keywords": [
+      "Optimization",
+      "PDE-Constrained Optimization",
+      "Nonsmooth Analysis",
+      "Stochastic Optimization",
+      "Optimization under Uncertainty",
+      "Numerical Analysis",
+      "Optimization and Machine Learning",
+      "Optimization and Engineering"
+    ],
     "website": ""
   },
   {
@@ -2190,6 +2683,8 @@
       "NTU: Nanyang Technological University, Singapore",
       "PoliMi: Politecnico di Milano, Italy"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [],
     "website": ""
   },
   {
@@ -2236,6 +2731,18 @@
       "Imperial College London, UK",
       "NTU: Nanyang Technological University, Singapore",
       "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
+    "potential_research_areas": [
+      "Dynamical Systems"
+    ],
+    "research_keywords": [
+      "Nonlinear Dynamics",
+      "Bifurcations",
+      "Pattern Formation",
+      "Multiscale Analysis",
+      "Stochastic Dynamics",
+      "Network Science",
+      "Complex Systems"
     ],
     "website": ""
   },
@@ -2309,6 +2816,25 @@
     "TUM Global Partners": [
       "NTU: Nanyang Technological University, Singapore"
     ],
+    "potential_research_areas": [
+      "Bioengineering",
+      "Multimedia"
+    ],
+    "research_keywords": [
+      "Audio",
+      "Acoustics",
+      "Hearing",
+      "Auditory Scene Analysis",
+      "Electroencephalography (EEG)",
+      "Cochlear Implants",
+      "Hearing Devices",
+      "Virtual Reality",
+      "Extended Reality",
+      "Attention",
+      "Non-Destructive Testing",
+      "Room Acoustics",
+      "Human Psychophysics"
+    ],
     "website": ""
   },
   {
@@ -2357,6 +2883,10 @@
     "TUM Global Partners": [
       "DTU: Technical University of Denmark"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Analog Circuit Design"
+    ],
     "website": ""
   },
   {
@@ -2389,6 +2919,12 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Biomedical Engineering"
+    ],
+    "research_keywords": [
+      "Biomedical Engineering"
+    ],
     "website": ""
   },
   {
@@ -2447,6 +2983,12 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Biomaterials",
+      "Neuroengineering",
+      "Nanomedicine"
+    ],
     "website": ""
   },
   {
@@ -2497,6 +3039,19 @@
       "DTU: Technical University of Denmark",
       "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland"
     ],
+    "potential_research_areas": [
+      "Biosensing"
+    ],
+    "research_keywords": [
+      "Neuroelectronics",
+      "Micro- and Nanofabrication",
+      "Electrochemical Biosensors",
+      "Neurotechnology",
+      "Bioelectronics",
+      "Brain-Computer Interfaces",
+      "Microelectrodes",
+      "Organ-On-Chip Technologies"
+    ],
     "website": ""
   },
   {
@@ -2524,6 +3079,12 @@
     ],
     "TUM Global Partners": [
       "PoliMi: Politecnico di Milano, Italy"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Simulation",
+      "Partial Differential Equation Analysis",
+      "Numerical Algorithms for Partial Differential Equations"
     ],
     "website": ""
   },
@@ -2565,6 +3126,14 @@
       "Supercomputing"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Numerical Analysis",
+      "Scientific Computing",
+      "Structure-Preserving Methods",
+      "Plasma Physics",
+      "Magnetic Fusion"
+    ],
     "website": ""
   },
   {
@@ -2587,6 +3156,11 @@
     "TUM Global Partners": [
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Population Genetics",
+      "Cancer Research"
+    ],
     "website": ""
   },
   {
@@ -2603,6 +3177,11 @@
     "EU Research Topics": [],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Processes in Random Environment",
+      "Processes with Reinforcement"
+    ],
     "website": ""
   },
   {
@@ -2642,6 +3221,13 @@
     ],
     "TUM Global Partners": [
       "CTU: Czech Technical University, Prague"
+    ],
+    "potential_research_areas": [
+      "Physical AI"
+    ],
+    "research_keywords": [
+      "Robot Foundation Models",
+      "Perception-Cognition-Action Loop (Sense-Think-Act)"
     ],
     "website": ""
   },
@@ -2683,6 +3269,12 @@
     ],
     "TUM Global Partners": [
       "Institut Polytechnique de Paris, France"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Many-Body Quantum Systems",
+      "Disordered Quantum Systems",
+      "Spin Glasses"
     ],
     "website": ""
   },
@@ -2729,6 +3321,8 @@
       "Robotics"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [],
     "website": ""
   },
   {
@@ -2780,6 +3374,18 @@
       "Imperial College London, UK",
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [
+      "Human-Machine Interaction"
+    ],
+    "research_keywords": [
+      "Control Systems",
+      "AI-Based Control",
+      "Learning Control",
+      "Data-Driven Control",
+      "Autonomous Robotics",
+      "Semi-Autonomous Robotics",
+      "Human-Machine Interaction"
+    ],
     "website": ""
   },
   {
@@ -2827,6 +3433,16 @@
       "Robotics"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Autonomous Driving",
+      "Autonomous Systems",
+      "Humanoid Robotics",
+      "Embedded Software",
+      "Development Processes",
+      "Traffic Systems",
+      "Digital Twins for Mobility"
+    ],
     "website": ""
   },
   {
@@ -2860,6 +3476,17 @@
     "BMFTR Emerging": [],
     "TUM Global Partners": [
       "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
+    "potential_research_areas": [
+      "Uncertainty Quantification"
+    ],
+    "research_keywords": [
+      "Uncertainty Analysis",
+      "Uncertainty Propagation",
+      "Multi-Fidelity Estimators",
+      "Reliability Analysis",
+      "Rare Events",
+      "Statistical (bayesian) Inverse Problems"
     ],
     "website": ""
   },
@@ -2901,6 +3528,8 @@
       "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
       "Imperial College London, UK"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [],
     "website": ""
   },
   {
@@ -2946,6 +3575,10 @@
     ],
     "TUM Global Partners": [
       "Technion: Israel Institute of Technology, Israel"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "3D Vision"
     ],
     "website": ""
   },
@@ -3007,6 +3640,18 @@
       "Imperial College London, UK",
       "PoliMi: Politecnico di Milano, Italy"
     ],
+    "potential_research_areas": [
+      "Translational Medicine"
+    ],
+    "research_keywords": [
+      "Soft Robotics",
+      "Robotic Hands",
+      "Grasping and Manipulation",
+      "Human-Machine Interfaces",
+      "Human-Robot Interaction",
+      "Human-Centered Design",
+      "Neuroengineering"
+    ],
     "website": ""
   },
   {
@@ -3065,6 +3710,16 @@
       "Robotics"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Automated Science Discovery with AI and Robotics"
+    ],
+    "research_keywords": [
+      "Physical AI",
+      "Embodied AI",
+      "Humanoid Robotics",
+      "Loco-Manipulation",
+      "Drone Swarms"
+    ],
     "website": ""
   },
   {
@@ -3094,6 +3749,15 @@
       "Quantum Technology"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Quantum Information",
+      "Quantum Computing",
+      "Fault Tolerance",
+      "Error Correction",
+      "Quantum Algorithms",
+      "Many-Body Quantum Physics"
+    ],
     "website": ""
   },
   {
@@ -3122,6 +3786,13 @@
     "TUM Global Partners": [
       "Imperial College London, UK"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Generative Models",
+      "Large Language Models",
+      "Diffusion",
+      "Artificial Intelligence"
+    ],
     "website": ""
   },
   {
@@ -3148,6 +3819,13 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Natural Language Processing"
+    ],
+    "research_keywords": [
+      "Natural Language Processing",
+      "Language Models"
+    ],
     "website": ""
   },
   {
@@ -3178,6 +3856,12 @@
     "TUM Global Partners": [
       "Institut Polytechnique de Paris, France",
       "Technion: Israel Institute of Technology, Israel"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Deep Learning"
     ],
     "website": ""
   },
@@ -3210,6 +3894,15 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "AI for Science",
+      "Dynamical Systems",
+      "Mechanistic AI",
+      "Causality"
+    ],
     "website": ""
   },
   {
@@ -3257,6 +3950,16 @@
       "PoliMi: Politecnico di Milano, Italy",
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [
+      "Computer Vision",
+      "Medical Imaging",
+      "Healthcare Engineering"
+    ],
+    "research_keywords": [
+      "Computational Imaging",
+      "Intelligent Imaging",
+      "Computational Modeling"
+    ],
     "website": ""
   },
   {
@@ -3300,6 +4003,12 @@
     "TUM Global Partners": [
       "Imperial College London, UK"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "AI for Medicine",
+      "Medical Image Computing",
+      "Computer Vision"
+    ],
     "website": ""
   },
   {
@@ -3340,6 +4049,19 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Lab-on-a-Chip",
+      "Microfluidics",
+      "Microrobotics",
+      "Mechanobiology",
+      "Single Cells",
+      "Bioassay",
+      "Diagnostics",
+      "Biomicrofluidics",
+      "Additive Manufacturing",
+      "Flow Lithography"
+    ],
     "website": ""
   },
   {
@@ -3391,6 +4113,10 @@
       "Quantum Technology"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Mathematics"
+    ],
     "website": ""
   },
   {
@@ -3429,6 +4155,11 @@
       "Supercomputing"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "High-Performance Computing",
+      "Algorithm Engineering"
+    ],
     "website": ""
   },
   {
@@ -3459,6 +4190,17 @@
     "TUM Global Partners": [
       "Imperial College London, UK",
       "Stellenbosch University, South Africa"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Random Matrices",
+      "Integrable Systems",
+      "Painlevé Transcendents",
+      "Fredholm Determinants",
+      "Asymptotic Expansions",
+      "Growth Processes",
+      "Analytic Combinatorics",
+      "Integrable Probability Theory"
     ],
     "website": ""
   },
@@ -3498,6 +4240,10 @@
     "TUM Global Partners": [
       "NTU: Nanyang Technological University, Singapore"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Human-Centered AI"
+    ],
     "website": ""
   },
   {
@@ -3529,6 +4275,13 @@
     ],
     "TUM Global Partners": [
       "University of Queensland, Australia"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Data Engineering",
+      "Knowledge Graphs",
+      "Query Optimization",
+      "Data Quality"
     ],
     "website": ""
   },
@@ -3573,6 +4326,14 @@
     ],
     "TUM Global Partners": [
       "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Algorithms",
+      "Machine Learning",
+      "Dynamical Systems",
+      "Numerical Analysis",
+      "Scientific Machine Learning"
     ],
     "website": ""
   },
@@ -3654,6 +4415,17 @@
       "DTU: Technical University of Denmark",
       "Imperial College London, UK"
     ],
+    "potential_research_areas": [
+      "Wearables",
+      "Sensors"
+    ],
+    "research_keywords": [
+      "Sensors",
+      "Wearables",
+      "Bioanalytics",
+      "CRISPR/Cas",
+      "Point-Of-Care Diagnostics"
+    ],
     "website": ""
   },
   {
@@ -3675,6 +4447,12 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Dynamical Systems",
+      "Numerical Analysis",
+      "Computation"
+    ],
     "website": ""
   },
   {
@@ -3718,6 +4496,14 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Algorithm Engineering",
+      "Graph Algorithms",
+      "Information Visualization",
+      "Computational Geometry",
+      "Network Visualization"
+    ],
     "website": ""
   },
   {
@@ -3756,6 +4542,8 @@
       "Robotics"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [],
     "website": ""
   },
   {
@@ -3793,6 +4581,14 @@
     "TUM Global Partners": [
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Microwave",
+      "Sensors",
+      "Radar",
+      "Radio Frequency",
+      "Sensing"
+    ],
     "website": ""
   },
   {
@@ -3818,6 +4614,16 @@
       "Robotics"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Games and Virtual Environments"
+    ],
+    "research_keywords": [
+      "Virtual Reality",
+      "Virtual Environments",
+      "Augmented Reality",
+      "Computer Graphics",
+      "Artificial Intelligence"
+    ],
     "website": ""
   },
   {
@@ -3881,6 +4687,14 @@
     "TUM Global Partners": [
       "PoliMi: Politecnico di Milano, Italy"
     ],
+    "potential_research_areas": [
+      "Engineering Trustworthy and Safe AI-Enabled Cyber-Physical Systems"
+    ],
+    "research_keywords": [
+      "Software Engineering",
+      "Artificial Intelligence",
+      "Robotics"
+    ],
     "website": ""
   },
   {
@@ -3933,6 +4747,15 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "AI Governance",
+      "Decentralized Information Systems",
+      "Trustworthy AI",
+      "Digital Health",
+      "Information Privacy",
+      "Socio-Technical Systems"
+    ],
     "website": ""
   },
   {
@@ -3992,6 +4815,18 @@
     "TUM Global Partners": [
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Software Quality",
+      "Empirical Software Engineering",
+      "Human Factors in Software Engineering",
+      "Behavioral Software Engineering",
+      "Automotive Software",
+      "AI-Augmented Software Engineering",
+      "Software Engineering for AI-Based Systems",
+      "Virtual Reality",
+      "Augmented Reality"
+    ],
     "website": ""
   },
   {
@@ -4025,6 +4860,33 @@
       "Tsinghua, China",
       "University of Queensland, Australia"
     ],
+    "potential_research_areas": [
+      "Computational Social Science",
+      "AI and Democracy"
+    ],
+    "research_keywords": [
+      "Network Science",
+      "Natural Language Processing",
+      "Digital Behavioral Data",
+      "Online Communities",
+      "Web Science",
+      "Political Polarization",
+      "Misinformation",
+      "Algorithmic Bias",
+      "Social Bots",
+      "Online Child Safety",
+      "Human-Centered AI",
+      "AI Alignment",
+      "AI and Democracy",
+      "Freedom",
+      "Digital Democracy",
+      "Ai Governance",
+      "Algorithmic Governance",
+      "Digital Public Sphere",
+      "Deliberation",
+      "AI and Human Agency",
+      "Human-in-the-Loop"
+    ],
     "website": ""
   },
   {
@@ -4050,6 +4912,20 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Human-Computer Interaction"
+    ],
+    "research_keywords": [
+      "Human-Computer Interaction",
+      "Interaction Design",
+      "Human-Nature Interaction",
+      "Game Studies",
+      "Gamification",
+      "Playfulness",
+      "Embodied Interaction",
+      "Speculative Design",
+      "Affective Technology"
+    ],
     "website": ""
   },
   {
@@ -4088,6 +4964,20 @@
       "Technological Sovereignty"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Hardware-Software Co-Design",
+      "Hardware Accelerators"
+    ],
+    "research_keywords": [
+      "Operating Systems",
+      "Memory Management",
+      "Scheduling",
+      "Resource Management",
+      "Correctness",
+      "Hardware-Software Interface",
+      "Applied Formal Methods",
+      "System Software Verification"
+    ],
     "website": ""
   },
   {
@@ -4120,6 +5010,15 @@
     ],
     "TUM Global Partners": [
       "DTU: Technical University of Denmark"
+    ],
+    "potential_research_areas": [
+      "Optimization"
+    ],
+    "research_keywords": [
+      "Discrete Optimization",
+      "Operations Research",
+      "Approximation Algorithms",
+      "Multiobjective Optimization"
     ],
     "website": ""
   },
@@ -4161,6 +5060,14 @@
       "PoliMi: Politecnico di Milano, Italy",
       "TU/e: Eindhoven University of Technology, Netherlands"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Cloud Computing",
+      "Distributed Computing",
+      "Sustainability",
+      "Information Systems",
+      "Quality-Driven Software Architecture Engineering"
+    ],
     "website": ""
   },
   {
@@ -4197,6 +5104,16 @@
     ],
     "BMFTR Emerging": [],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Auditory Neuroprosthesis",
+      "Objective Morphometry",
+      "Audiology",
+      "Hearing Research",
+      "Brain-Computer Interfaces",
+      "Cochlear Implants",
+      "Tinnitus"
+    ],
     "website": ""
   },
   {
@@ -4251,6 +5168,14 @@
       "Supercomputing"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Energy Systems",
+      "Machine Learning",
+      "Parallel Algorithms",
+      "Neural Networks",
+      "High-Performance Computing"
+    ],
     "website": ""
   },
   {
@@ -4288,6 +5213,17 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Natural Language Processing",
+      "Societal Computing",
+      "Human-Computer Interaction"
+    ],
+    "research_keywords": [
+      "Natural Language Processing",
+      "Computational Social Science",
+      "Network Analysis",
+      "Responsible Computing"
+    ],
     "website": ""
   },
   {
@@ -4325,6 +5261,18 @@
       "Artificial Intelligence"
     ],
     "TUM Global Partners": [],
+    "potential_research_areas": [
+      "Theoretical Computer Science",
+      "Programming Languages"
+    ],
+    "research_keywords": [
+      "Formal Methods",
+      "Program Analysis",
+      "Automated Verification",
+      "Programming Languages",
+      "Automata",
+      "Logic"
+    ],
     "website": ""
   },
   {
@@ -4368,6 +5316,13 @@
       "PoliMi: Politecnico di Milano, Italy",
       "Tsinghua, China"
     ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Emerging Memory Technologies",
+      "Analog Circuit Design",
+      "Edge Computing",
+      "Design-Technology Co-Optimization (DTCO)"
+    ],
     "website": ""
   },
   {
@@ -4406,6 +5361,10 @@
     ],
     "TUM Global Partners": [
       "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
+    "potential_research_areas": [],
+    "research_keywords": [
+      "Cyber-Physical Systems"
     ],
     "website": ""
   }
