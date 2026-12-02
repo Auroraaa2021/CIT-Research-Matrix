@@ -25,7 +25,9 @@
         "group_dept": "MATH"
       }
     ],
-    "TUM Focus Area": [],
+    "TUM Focus Area": [
+      "TUM Security and Defence Alliance"
+    ],
     "website": ""
   },
   {
@@ -63,7 +65,8 @@
       }
     ],
     "TUM Focus Area": [
-      "Cybersecurity"
+      "Cybersecurity",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -113,7 +116,8 @@
       "High-Performance Communication Systems and Technologies",
       "Quantum Science and Technology",
       "Micro- and Nanoelectronics",
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -238,7 +242,8 @@
       }
     ],
     "TUM Focus Area": [
-      "High-Performance Communication Systems and Technologies"
+      "High-Performance Communication Systems and Technologies",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -286,7 +291,8 @@
     ],
     "TUM Focus Area": [
       "Cybersecurity",
-      "Quantum Science and Technology"
+      "Quantum Science and Technology",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -440,7 +446,8 @@
     "TUM Focus Area": [
       "Cybersecurity",
       "Aerospace and Geodesy",
-      "Quantum Science and Technology"
+      "Quantum Science and Technology",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -460,7 +467,8 @@
     ],
     "TUM Focus Area": [
       "Energy Infrastructures and Sustainable Systems",
-      "High-Performance Communication Systems and Technologies"
+      "High-Performance Communication Systems and Technologies",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -558,7 +566,8 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning",
-      "Machine Intelligence and Robotics"
+      "Machine Intelligence and Robotics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -744,7 +753,8 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning",
       "High-Performance Communication Systems and Technologies",
-      "Climate Research and Technologies"
+      "Climate Research and Technologies",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -774,7 +784,8 @@
     ],
     "TUM Focus Area": [
       "Cybersecurity",
-      "High-Performance Communication Systems and Technologies"
+      "High-Performance Communication Systems and Technologies",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -826,7 +837,8 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning",
-      "High-Performance Communication Systems and Technologies"
+      "High-Performance Communication Systems and Technologies",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -888,7 +900,8 @@
     "TUM Focus Area": [
       "Cybersecurity",
       "Quantum Science and Technology",
-      "Micro- and Nanoelectronics"
+      "Micro- and Nanoelectronics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -962,7 +975,8 @@
     ],
     "TUM Focus Area": [
       "Quantum Science and Technology",
-      "Micro- and Nanoelectronics"
+      "Micro- and Nanoelectronics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -992,7 +1006,8 @@
     ],
     "TUM Focus Area": [
       "Quantum Science and Technology",
-      "Micro- and Nanoelectronics"
+      "Micro- and Nanoelectronics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1099,7 +1114,8 @@
       "Cybersecurity",
       "Data Science and Machine Learning",
       "High-Performance Communication Systems and Technologies",
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1153,7 +1169,8 @@
       }
     ],
     "TUM Focus Area": [
-      "High-Performance Communication Systems and Technologies"
+      "High-Performance Communication Systems and Technologies",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1269,7 +1286,8 @@
       "Cybersecurity",
       "Digital Medicine and Personalised Prevention",
       "High-Performance Communication Systems and Technologies",
-      "Machine Intelligence and Robotics"
+      "Machine Intelligence and Robotics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1295,7 +1313,8 @@
     ],
     "TUM Focus Area": [
       "Cybersecurity",
-      "Micro- and Nanoelectronics"
+      "Micro- and Nanoelectronics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1394,7 +1413,8 @@
     "TUM Focus Area": [
       "Cybersecurity",
       "High-Performance Communication Systems and Technologies",
-      "Aerospace and Geodesy"
+      "Aerospace and Geodesy",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1656,7 +1676,8 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning",
       "Energy Infrastructures and Sustainable Systems",
-      "Micro- and Nanoelectronics"
+      "Micro- and Nanoelectronics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1750,7 +1771,8 @@
       "Machine Intelligence and Robotics",
       "Neurosciences",
       "Engineering-Related Social Sciences and Human- & Society-Centered Design",
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1785,7 +1807,8 @@
       }
     ],
     "TUM Focus Area": [
-      "Micro- and Nanoelectronics"
+      "Micro- and Nanoelectronics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -1903,7 +1926,8 @@
     ],
     "TUM Focus Area": [
       "Biomedical Engineering",
-      "Micro- and Nanoelectronics"
+      "Micro- and Nanoelectronics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2078,7 +2102,8 @@
     "TUM Focus Area": [
       "Energy Infrastructures and Sustainable Systems",
       "Machine Intelligence and Robotics",
-      "Sustainable Urban Mobility"
+      "Sustainable Urban Mobility",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2112,7 +2137,8 @@
       "Biomedical Engineering",
       "Data Science and Machine Learning",
       "Digital Medicine and Personalised Prevention",
-      "Machine Intelligence and Robotics"
+      "Machine Intelligence and Robotics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2147,7 +2173,8 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning",
       "Machine Intelligence and Robotics",
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2284,7 +2311,8 @@
     "TUM Focus Area": [
       "Biomedical Engineering",
       "Machine Intelligence and Robotics",
-      "Neurosciences"
+      "Neurosciences",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2326,7 +2354,8 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning",
       "Machine Intelligence and Robotics",
-      "Aerospace and Geodesy"
+      "Aerospace and Geodesy",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2405,7 +2434,8 @@
       }
     ],
     "TUM Focus Area": [
-      "Data Science and Machine Learning"
+      "Data Science and Machine Learning",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2425,7 +2455,8 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning",
-      "Machine Intelligence and Robotics"
+      "Machine Intelligence and Robotics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2597,7 +2628,8 @@
     "TUM Focus Area": [
       "High-Performance Communication Systems and Technologies",
       "Climate Research and Technologies",
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2882,7 +2914,8 @@
       }
     ],
     "TUM Focus Area": [
-      "High-Performance Communication Systems and Technologies"
+      "High-Performance Communication Systems and Technologies",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2896,7 +2929,8 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning",
       "Machine Intelligence and Robotics",
-      "Engineering-Related Social Sciences and Human- & Society-Centered Design"
+      "Engineering-Related Social Sciences and Human- & Society-Centered Design",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -2943,7 +2977,8 @@
       "Sustainable Urban Mobility",
       "Engineering-Related Social Sciences and Human- & Society-Centered Design",
       "Software Engineering",
-      "Sustainable Agriculture & Nutrition"
+      "Sustainable Agriculture & Nutrition",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -3032,7 +3067,8 @@
       "Data Science and Machine Learning",
       "Machine Intelligence and Robotics",
       "Engineering-Related Social Sciences and Human- & Society-Centered Design",
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -3104,7 +3140,8 @@
     ],
     "TUM Focus Area": [
       "High-Performance Communication Systems and Technologies",
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -3151,7 +3188,8 @@
     "TUM Focus Area": [
       "Cybersecurity",
       "Climate Research and Technologies",
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -3180,7 +3218,8 @@
     "TUM Focus Area": [
       "Biomedical Engineering",
       "Digital Medicine and Personalised Prevention",
-      "Neurosciences"
+      "Neurosciences",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -3250,7 +3289,8 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning",
-      "Engineering-Related Social Sciences and Human- & Society-Centered Design"
+      "Engineering-Related Social Sciences and Human- & Society-Centered Design",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -3277,7 +3317,8 @@
       }
     ],
     "TUM Focus Area": [
-      "Software Engineering"
+      "Software Engineering",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
@@ -3304,7 +3345,8 @@
       }
     ],
     "TUM Focus Area": [
-      "Micro- and Nanoelectronics"
+      "Micro- and Nanoelectronics",
+      "TUM Security and Defence Alliance"
     ],
     "website": ""
   },
