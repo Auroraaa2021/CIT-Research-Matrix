@@ -15,12 +15,12 @@
             display: flex; align-items: center; justify-content: center;
             z-index: 20; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
         }
-        .filter-group { display: flex; gap: 8px; margin: 0 12px; align-items: center; }
+        .filter-group { display: flex; gap: 5px; margin: 0 6px; align-items: center; }
         .divider { width: 1px; height: 30px; background: #eee; }
         
         /* 筛选按钮样式 */
         .filter-btn {
-            padding: 6px 16px; border-radius: 20px; cursor: pointer;
+            padding: 6px 10px; border-radius: 20px; cursor: pointer;
             font-size: 13px; font-weight: 600; user-select: none;
             transition: all 0.2s; border: 2px solid transparent;
             opacity: 0.5; filter: grayscale(100%); /* 默认未选中状态的视觉 */
@@ -39,14 +39,14 @@
             display: inline-block;
         }
         .dropdown-btn {
-            padding: 6px 16px; border-radius: 20px; cursor: pointer;
-            font-size: 13px; font-weight: 600; user-select: none;
+            padding: 6px 9px; border-radius: 20px; cursor: pointer;
+            font-size: 12px; font-weight: 600; user-select: none;
             transition: all 0.2s; border: 2px solid transparent;
             background-color: #26c6da; color: #fff;
   display: flex; align-items: center; gap: 5px;
   white-space: nowrap;
   }
-  #euTopicDropdownMenu { left: auto; right: 0; }
+  #euTopicDropdownMenu, #bmftrDropdownMenu { left: auto; right: 0; }
         .dropdown-btn:hover {
             box-shadow: 0 2px 8px rgba(0,0,0,0.15);
         }
@@ -285,6 +285,18 @@
                     <div id="euTopicDropdownItems"></div>
                 </div>
             </div>
+            <div class="dropdown-container">
+                <div class="dropdown-btn" id="bmftrDropdownBtn" style="background-color: #37474f; color: #fff;">
+                    BMFTR Emerging
+                </div>
+                <div class="dropdown-menu" id="bmftrDropdownMenu">
+                    <div class="dropdown-header">
+                        <span class="dropdown-action" id="selectAllBmftr">Select All</span>
+                        <span class="dropdown-action" id="deselectAllBmftr">Deselect All</span>
+                    </div>
+                    <div id="bmftrDropdownItems"></div>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -324,6 +336,7 @@
             activeCollaborations: new Set(), // 选中的合作机构
             activeFocusAreas: new Set(), // 选中的 TUM Focus Area
             activeEuTopics: new Set(),
+            activeBmftr: new Set(),
             filterLogic: 'and' // 'and' | 'or'：多类筛选之间的逻辑
         };
         
@@ -385,6 +398,18 @@
             return EU_TOPIC_LIGHT.has(name) ? euTopicLightStyle : euTopicDarkStyle;
         }
         let allEuTopics = [];
+
+        const BMFTR_KEY = 'BMFTR Emerging';
+        const BMFTR_ORDER = [
+            'Technological Sovereignty',
+            'Artificial Intelligence',
+            'Quantum Technology',
+            'Supercomputing',
+            'Communications Systems',
+            'Robotics'
+        ];
+        const bmftrStyle = { color: '#37474f', border: '#263238', label: '#fff' };
+        let allBmftr = [];
         
         // 定义哪些机构属于 collaborations
         // Collaborations are now part of Institutes (category "Other TUM"), so this set stays empty.
@@ -525,6 +550,7 @@
                 $('#collabDropdownMenu').removeClass('show');
                 $('#focusAreaDropdownMenu').removeClass('show');
                 $('#euTopicDropdownMenu').removeClass('show');
+                $('#bmftrDropdownMenu').removeClass('show');
             }
         });
         
@@ -817,6 +843,53 @@
             updateGraph();
         });
 
+        // --- BMFTR Emerging 下拉菜单逻辑 ---
+        function initializeBmftrDropdown() {
+            const present = new Set();
+            globalRawData.forEach(prof => (prof[BMFTR_KEY] || []).forEach(t => present.add(t)));
+            const extras = Array.from(present).filter(t => !BMFTR_ORDER.includes(t)).sort();
+            allBmftr = BMFTR_ORDER.concat(extras).map(name => ({ name }));
+            state.activeBmftr = new Set();
+            const container = $('#bmftrDropdownItems');
+            container.empty();
+            allBmftr.forEach((topic, index) => {
+                const safeId = `bmftr_${index}`;
+                container.append($(`
+                    <div class="dropdown-item">
+                        <input type="checkbox" class="dropdown-checkbox bmftr-checkbox" id="${safeId}"
+                               data-bmftr-index="${index}">
+                        <label class="dropdown-label" for="${safeId}"
+                               style="background-color: ${bmftrStyle.color}; color: ${bmftrStyle.label};">
+                            ${topic.name}
+                        </label>
+                    </div>
+                `));
+            });
+        }
+        $(document).on('change', '.bmftr-checkbox', function() {
+            const idx = $(this).data('bmftrIndex');
+            const name = allBmftr[idx] ? allBmftr[idx].name : '';
+            if (!name) return;
+            if ($(this).is(':checked')) state.activeBmftr.add(name);
+            else state.activeBmftr.delete(name);
+            updateGraph();
+        });
+        $('#bmftrDropdownBtn').on('click', function(e) {
+            e.stopPropagation();
+            $('#bmftrDropdownMenu').toggleClass('show');
+        });
+        $('#bmftrDropdownMenu').on('click', function(e) { e.stopPropagation(); });
+        $('#selectAllBmftr').on('click', function() {
+            allBmftr.forEach(t => state.activeBmftr.add(t.name));
+            $('#bmftrDropdownMenu .bmftr-checkbox').prop('checked', true);
+            updateGraph();
+        });
+        $('#deselectAllBmftr').on('click', function() {
+            state.activeBmftr.clear();
+            $('#bmftrDropdownMenu .bmftr-checkbox').prop('checked', false);
+            updateGraph();
+        });
+
         function closeDrawer() { $('#infoDrawer').removeClass('open'); }
 
         // --- 右下角 AND/OR 逻辑切换 ---
@@ -841,6 +914,7 @@
             initializeGroupDropdown();
             initializeFocusAreaDropdown();
             initializeEuTopicDropdown();
+            initializeBmftrDropdown();
             updateGraph();
         }).fail(function(){ alert("Error loading json"); });
 
@@ -872,9 +946,10 @@
                     node.category = 1; // 教授类别
                     node.value = 20; // 权重（不显示）
                 }
-                else if (type === 'inst' || type === 'group' || type === 'collaboration' || type === 'focusArea' || type === 'euTopic') {
+                else if (type === 'inst' || type === 'group' || type === 'collaboration' || type === 'focusArea' || type === 'euTopic' || type === 'bmftr') {
                     const s = type === 'focusArea' ? getFocusAreaStyle(name)
                             : type === 'euTopic' ? getEuTopicStyle(name)
+                            : type === 'bmftr' ? bmftrStyle
                             : styles[type];
                     node.symbolSize = (type === 'group') ? 35 : 45;
                     
@@ -893,7 +968,8 @@
                     else if (type === 'group') node.category = 3;
                     else if (type === 'collaboration') node.category = 4;
                     else if (type === 'focusArea') node.category = 5;
-                    else node.category = 6; // euTopic
+                    else if (type === 'euTopic') node.category = 6;
+                    else node.category = 7; // bmftr
                     node.value = 10;
                 }
                 
@@ -912,6 +988,8 @@
                 const hasSelectedFocusArea = state.activeFocusAreas.size > 0;
                 const hasSelectedEuTopic = state.activeEuTopics.size > 0;
                 const profEuTopics = prof[EU_TOPIC_KEY] || [];
+                const hasSelectedBmftr = state.activeBmftr.size > 0;
+                const profBmftr = prof[BMFTR_KEY] || [];
 
                 if (state.filterLogic === 'and') {
                     // AND：每一类有选中时，教授都必须满足该类
@@ -932,9 +1010,10 @@
                         if (!profFocusAreas.some(fa => state.activeFocusAreas.has(fa))) return;
                     }
                     if (hasSelectedEuTopic && !profEuTopics.some(t => state.activeEuTopics.has(t))) return;
+                    if (hasSelectedBmftr && !profBmftr.some(t => state.activeBmftr.has(t))) return;
                 } else {
                     // OR：若任一类有选中，教授只需满足其中至少一类即可
-                    const anyFilterActive = hasSelectedInst || hasSelectedCollab || hasSelectedGroup || hasSelectedFocusArea || hasSelectedEuTopic;
+                    const anyFilterActive = hasSelectedInst || hasSelectedCollab || hasSelectedGroup || hasSelectedFocusArea || hasSelectedEuTopic || hasSelectedBmftr;
                     if (anyFilterActive) {
                         const profInsts = prof.inst || [];
                         const instMatch = hasSelectedInst && profInsts.some(inst => state.activeInstitutes.has(inst) && !collaborationInstitutes.has(inst));
@@ -944,7 +1023,8 @@
                         const profFocusAreas = prof[FOCUS_AREA_KEY] || [];
                         const focusMatch = hasSelectedFocusArea && profFocusAreas.some(fa => state.activeFocusAreas.has(fa));
                         const euMatch = hasSelectedEuTopic && profEuTopics.some(t => state.activeEuTopics.has(t));
-                        if (!instMatch && !collabMatch && !groupMatch && !focusMatch && !euMatch) return;
+                        const bmftrMatch = hasSelectedBmftr && profBmftr.some(t => state.activeBmftr.has(t));
+                        if (!instMatch && !collabMatch && !groupMatch && !focusMatch && !euMatch && !bmftrMatch) return;
                     }
                 }
 
@@ -1051,6 +1131,19 @@
                         length: 240
                     });
                 });
+
+                // 2.7 添加 BMFTR Emerging (只添加选中的)
+                profBmftr.forEach(topic => {
+                    if (!state.activeBmftr.has(topic)) return;
+                    const bmId = "BMFTR_" + topic;
+                    addNode(bmId, topic, 'bmftr', null);
+                    links.push({
+                        source: prof.name,
+                        target: bmId,
+                        lineStyle: { color: bmftrStyle.border, type: 'dashed', width: 1, opacity: 0.8 },
+                        length: 240
+                    });
+                });
             });
 
             // 3. 配置 Option
@@ -1077,7 +1170,8 @@
                         { name: '研究组 (Research Group)' },
                         { name: '合作机构 (Collaboration)' },
                         { name: 'TUM Focus Area' },
-                        { name: 'EU Research Topics' }
+                        { name: 'EU Research Topics' },
+                        { name: 'BMFTR Emerging' }
                     ],
                     roam: true,
                     zoom: 0.6,
@@ -1123,7 +1217,7 @@
         }
 
             // 情况 A: 点击的是 机构、合作机构、研究组、院系 或 TUM Focus Area -> 显示成员列表
-            if (['inst', 'collaboration', 'group', 'dept', 'focusArea', 'euTopic'].includes(data.nodeType)) {
+            if (['inst', 'collaboration', 'group', 'dept', 'focusArea', 'euTopic', 'bmftr'].includes(data.nodeType)) {
                 
                 $('#drawerTitle').html(getTitleHtml(data.name));
                 let members = [];
@@ -1148,6 +1242,8 @@
                     });
                 } else if (data.nodeType === 'euTopic') {
                     members = globalRawData.filter(p => (p[EU_TOPIC_KEY] || []).includes(data.name));
+                } else if (data.nodeType === 'bmftr') {
+                    members = globalRawData.filter(p => (p[BMFTR_KEY] || []).includes(data.name));
                 }
 
                 // 按院系排序（CS, CE, EE, MATH, 其他），同院系按姓名排序
@@ -1249,6 +1345,14 @@
                 if (euTopics && euTopics.length > 0) {
                     html += `<div class="detail-section"><strong>EU RESEARCH TOPICS</strong><ul class="detail-list">`;
                     euTopics.forEach(t => html += `<li>${t}</li>`);
+                    html += `</ul></div>`;
+                }
+
+                // G. BMFTR Emerging
+                const bmftrTopics = p[BMFTR_KEY];
+                if (bmftrTopics && bmftrTopics.length > 0) {
+                    html += `<div class="detail-section"><strong>BMFTR EMERGING</strong><ul class="detail-list">`;
+                    bmftrTopics.forEach(t => html += `<li>${t}</li>`);
                     html += `</ul></div>`;
                 }
 
