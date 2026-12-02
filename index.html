@@ -1356,6 +1356,14 @@
                     html += `</ul></div>`;
                 }
 
+                // H. TUM Global Partners
+                const globalPartners = p['TUM Global Partners'];
+                if (globalPartners && globalPartners.length > 0) {
+                    html += `<div class="detail-section"><strong>TUM GLOBAL PARTNERS</strong><ul class="detail-list">`;
+                    globalPartners.forEach(gp => html += `<li>${gp}</li>`);
+                    html += `</ul></div>`;
+                }
+
                 // 4. 填充内容并打开
                 $('#drawerList').html(html);
                 $('#infoDrawer').addClass('open');
