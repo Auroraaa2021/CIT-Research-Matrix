@@ -531,10 +531,15 @@
             });
         }
         
+        function toggleExclusiveMenu(menuSelector) {
+            $('.dropdown-menu').not(menuSelector).removeClass('show');
+            $(menuSelector).toggleClass('show');
+        }
+
         // 切换下拉菜单显示
         $('#groupDropdownBtn').on('click', function(e) {
             e.stopPropagation();
-            $('#groupDropdownMenu').toggleClass('show');
+            toggleExclusiveMenu('#groupDropdownMenu');
         });
         
         // 防止点击菜单内部时关闭
@@ -630,7 +635,7 @@
         // 切换下拉菜单显示
         $('#instDropdownBtn').on('click', function(e) {
             e.stopPropagation();
-            $('#instDropdownMenu').toggleClass('show');
+            toggleExclusiveMenu('#instDropdownMenu');
         });
         
         // 防止点击菜单内部时关闭
@@ -710,7 +715,7 @@
         // 切换下拉菜单显示
         $('#collabDropdownBtn').on('click', function(e) {
             e.stopPropagation();
-            $('#collabDropdownMenu').toggleClass('show');
+            toggleExclusiveMenu('#collabDropdownMenu');
         });
         
         // 防止点击菜单内部时关闭
@@ -781,7 +786,7 @@
         }
         $('#focusAreaDropdownBtn').on('click', function(e) {
             e.stopPropagation();
-            $('#focusAreaDropdownMenu').toggleClass('show');
+            toggleExclusiveMenu('#focusAreaDropdownMenu');
         });
         $('#focusAreaDropdownMenu').on('click', function(e) { e.stopPropagation(); });
         $('#selectAllFocusAreas').on('click', function() {
@@ -829,7 +834,7 @@
         });
         $('#euTopicDropdownBtn').on('click', function(e) {
             e.stopPropagation();
-            $('#euTopicDropdownMenu').toggleClass('show');
+            toggleExclusiveMenu('#euTopicDropdownMenu');
         });
         $('#euTopicDropdownMenu').on('click', function(e) { e.stopPropagation(); });
         $('#selectAllEuTopics').on('click', function() {
@@ -876,7 +881,7 @@
         });
         $('#bmftrDropdownBtn').on('click', function(e) {
             e.stopPropagation();
-            $('#bmftrDropdownMenu').toggleClass('show');
+            toggleExclusiveMenu('#bmftrDropdownMenu');
         });
         $('#bmftrDropdownMenu').on('click', function(e) { e.stopPropagation(); });
         $('#selectAllBmftr').on('click', function() {
