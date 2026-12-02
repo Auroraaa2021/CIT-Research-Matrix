@@ -15,12 +15,12 @@
             display: flex; align-items: center; justify-content: center;
             z-index: 20; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
         }
-        .filter-group { display: flex; gap: 10px; margin: 0 20px; align-items: center; }
+        .filter-group { display: flex; gap: 5px; margin: 0 6px; align-items: center; }
         .divider { width: 1px; height: 30px; background: #eee; }
         
         /* 筛选按钮样式 */
         .filter-btn {
-            padding: 6px 16px; border-radius: 20px; cursor: pointer;
+            padding: 6px 10px; border-radius: 20px; cursor: pointer;
             font-size: 13px; font-weight: 600; user-select: none;
             transition: all 0.2s; border: 2px solid transparent;
             opacity: 0.5; filter: grayscale(100%); /* 默认未选中状态的视觉 */
@@ -39,12 +39,14 @@
             display: inline-block;
         }
         .dropdown-btn {
-            padding: 6px 16px; border-radius: 20px; cursor: pointer;
-            font-size: 13px; font-weight: 600; user-select: none;
+            padding: 6px 9px; border-radius: 20px; cursor: pointer;
+            font-size: 12px; font-weight: 600; user-select: none;
             transition: all 0.2s; border: 2px solid transparent;
             background-color: #26c6da; color: #fff;
-            display: flex; align-items: center; gap: 5px;
-        }
+  display: flex; align-items: center; gap: 5px;
+  white-space: nowrap;
+  }
+  #euTopicDropdownMenu, #bmftrDropdownMenu { left: auto; right: 0; }
         .dropdown-btn:hover {
             box-shadow: 0 2px 8px rgba(0,0,0,0.15);
         }
@@ -245,7 +247,7 @@
             </div>
             <div class="dropdown-container">
                 <div class="dropdown-btn" id="groupDropdownBtn">
-                    Research Groups
+                    CIT Research Groups
                 </div>
                 <div class="dropdown-menu" id="groupDropdownMenu">
                     <div class="dropdown-header">
@@ -269,6 +271,30 @@
                     <div id="focusAreaDropdownItems">
                         <!-- 动态生成 -->
                     </div>
+                </div>
+            </div>
+            <div class="dropdown-container">
+                <div class="dropdown-btn" id="euTopicDropdownBtn" style="background-color: #2e7d32; color: #fff;">
+                    EU Research Topics
+                </div>
+                <div class="dropdown-menu" id="euTopicDropdownMenu">
+                    <div class="dropdown-header">
+                        <span class="dropdown-action" id="selectAllEuTopics">Select All</span>
+                        <span class="dropdown-action" id="deselectAllEuTopics">Deselect All</span>
+                    </div>
+                    <div id="euTopicDropdownItems"></div>
+                </div>
+            </div>
+            <div class="dropdown-container">
+                <div class="dropdown-btn" id="bmftrDropdownBtn" style="background-color: #37474f; color: #fff;">
+                    BMFTR Emerging
+                </div>
+                <div class="dropdown-menu" id="bmftrDropdownMenu">
+                    <div class="dropdown-header">
+                        <span class="dropdown-action" id="selectAllBmftr">Select All</span>
+                        <span class="dropdown-action" id="deselectAllBmftr">Deselect All</span>
+                    </div>
+                    <div id="bmftrDropdownItems"></div>
                 </div>
             </div>
         </div>
@@ -309,6 +335,8 @@
             activeGroups: new Set(), // 选中的研究组
             activeCollaborations: new Set(), // 选中的合作机构
             activeFocusAreas: new Set(), // 选中的 TUM Focus Area
+            activeEuTopics: new Set(),
+            activeBmftr: new Set(),
             filterLogic: 'and' // 'and' | 'or'：多类筛选之间的逻辑
         };
         
@@ -353,19 +381,55 @@
         function getFocusAreaStyle(name) {
             return name === PINNED_FOCUS_AREA ? pinnedFocusAreaStyle : styles.focusArea;
         }
+
+        const EU_TOPIC_KEY = 'EU Research Topics';
+        const EU_TOPIC_ORDER = [
+            'European Innovation Council',
+            'European Defence Fund',
+            'Health',
+            'Civil Security for Society',
+            'Digital, Industry and Space',
+            'Climate, Energy and Mobility'
+        ];
+        const EU_TOPIC_LIGHT = new Set(['European Innovation Council', 'European Defence Fund']);
+        const euTopicLightStyle = { color: '#a5d6a7', border: '#66bb6a', label: '#1b5e20' };
+        const euTopicDarkStyle = { color: '#2e7d32', border: '#1b5e20', label: '#fff' };
+        function getEuTopicStyle(name) {
+            return EU_TOPIC_LIGHT.has(name) ? euTopicLightStyle : euTopicDarkStyle;
+        }
+        let allEuTopics = [];
+
+        const BMFTR_KEY = 'BMFTR Emerging';
+        const BMFTR_ORDER = [
+            'Technological Sovereignty',
+            'Artificial Intelligence',
+            'Quantum Technology',
+            'Supercomputing',
+            'Communications Systems',
+            'Robotics'
+        ];
+        const bmftrStyle = { color: '#37474f', border: '#263238', label: '#fff' };
+        let allBmftr = [];
         
         // 定义哪些机构属于 collaborations
         // Collaborations are now part of Institutes (category "Other TUM"), so this set stays empty.
         const collaborationInstitutes = new Set();
 
-        const INST_TYPE_ORDER = ['TUM IRI', 'Other TUM', 'Other'];
-        const INST_TYPE_LABEL = { 'TUM IRI': 'TUM IRIs', 'Other TUM': 'Other TUM Research Units', 'Other': 'Other Research Units' };
+        const INST_TYPE_ORDER = ['TUM IRI', 'Verbundprojekte', 'Cooperations', 'Other'];
+        const INST_TYPE_LABEL = { 'TUM IRI': 'TUM IRI', 'Verbundprojekte': 'Verbundprojekte', 'Cooperations': 'Cooperations', 'Other': 'Other' };
         const INST_TYPE_STYLE = {
-            'TUM IRI':   { color: '#fcca00', border: '#f57f17', label: '#333' },
-            'Other TUM': { color: '#9c27b0', border: '#7b1fa2', label: '#fff' },
-            'Other':     { color: '#90a4ae', border: '#607d8b', label: '#fff' }
+            'TUM IRI':         { color: '#fcca00', border: '#f57f17', label: '#333' },
+            'Verbundprojekte': { color: '#e37222', border: '#b35416', label: '#fff' },
+            'Cooperations':    { color: '#a63a2b', border: '#7a2a1f', label: '#fff' },
+            'Other':           { color: '#90a4ae', border: '#607d8b', label: '#fff' }
+        };
+        const INST_GROUPS = {
+            'TUM IRI': ['MDI', 'MDSI', 'MEP', 'MIBE', 'MIRMI'],
+            'Verbundprojekte': ['6G Life', 'MCQST'],
+            'Cooperations': ['MCML', 'MQV', 'MUDS', 'One Munich']
         };
         const instTypeMap = {}; // institute name -> category
+        Object.entries(INST_GROUPS).forEach(([type, names]) => names.forEach(n => { instTypeMap[n] = type; }));
 
         function escapeHtml(s) {
             return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -485,6 +549,8 @@
                 $('#instDropdownMenu').removeClass('show');
                 $('#collabDropdownMenu').removeClass('show');
                 $('#focusAreaDropdownMenu').removeClass('show');
+                $('#euTopicDropdownMenu').removeClass('show');
+                $('#bmftrDropdownMenu').removeClass('show');
             }
         });
         
@@ -508,8 +574,7 @@
             // 提取所有独特的机构（排除 collaborations）
             globalRawData.forEach(prof => {
                 (prof.inst || []).forEach(inst => {
-                    const type = (prof.inst_type && prof.inst_type[inst]) || 'Other';
-                    if (!instTypeMap[inst]) instTypeMap[inst] = type;
+                    if (!instTypeMap[inst]) instTypeMap[inst] = 'Other';
                 });
             });
 
@@ -730,6 +795,101 @@
             updateGraph();
         });
 
+        // --- EU Research Topics 下拉菜单逻辑 ---
+        function initializeEuTopicDropdown() {
+            const present = new Set();
+            globalRawData.forEach(prof => (prof[EU_TOPIC_KEY] || []).forEach(t => present.add(t)));
+            const extras = Array.from(present).filter(t => !EU_TOPIC_ORDER.includes(t)).sort();
+            allEuTopics = EU_TOPIC_ORDER.concat(extras).map(name => ({ name }));
+            state.activeEuTopics = new Set();
+            const container = $('#euTopicDropdownItems');
+            container.empty();
+            allEuTopics.forEach((topic, index) => {
+                const safeId = `eu_${index}`;
+                const ts = getEuTopicStyle(topic.name);
+                container.append($(`
+                    <div class="dropdown-item">
+                        <input type="checkbox" class="dropdown-checkbox eutopic-checkbox" id="${safeId}"
+                               data-eu-index="${index}">
+                        <label class="dropdown-label" for="${safeId}"
+                               style="background-color: ${ts.color}; color: ${ts.label};">
+                            ${topic.name}
+                        </label>
+                    </div>
+                `));
+            });
+        }
+        $(document).on('change', '.eutopic-checkbox', function() {
+            const idx = $(this).data('euIndex');
+            const name = allEuTopics[idx] ? allEuTopics[idx].name : '';
+            if (!name) return;
+            if ($(this).is(':checked')) state.activeEuTopics.add(name);
+            else state.activeEuTopics.delete(name);
+            updateGraph();
+        });
+        $('#euTopicDropdownBtn').on('click', function(e) {
+            e.stopPropagation();
+            $('#euTopicDropdownMenu').toggleClass('show');
+        });
+        $('#euTopicDropdownMenu').on('click', function(e) { e.stopPropagation(); });
+        $('#selectAllEuTopics').on('click', function() {
+            allEuTopics.forEach(t => state.activeEuTopics.add(t.name));
+            $('#euTopicDropdownMenu .eutopic-checkbox').prop('checked', true);
+            updateGraph();
+        });
+        $('#deselectAllEuTopics').on('click', function() {
+            state.activeEuTopics.clear();
+            $('#euTopicDropdownMenu .eutopic-checkbox').prop('checked', false);
+            updateGraph();
+        });
+
+        // --- BMFTR Emerging 下拉菜单逻辑 ---
+        function initializeBmftrDropdown() {
+            const present = new Set();
+            globalRawData.forEach(prof => (prof[BMFTR_KEY] || []).forEach(t => present.add(t)));
+            const extras = Array.from(present).filter(t => !BMFTR_ORDER.includes(t)).sort();
+            allBmftr = BMFTR_ORDER.concat(extras).map(name => ({ name }));
+            state.activeBmftr = new Set();
+            const container = $('#bmftrDropdownItems');
+            container.empty();
+            allBmftr.forEach((topic, index) => {
+                const safeId = `bmftr_${index}`;
+                container.append($(`
+                    <div class="dropdown-item">
+                        <input type="checkbox" class="dropdown-checkbox bmftr-checkbox" id="${safeId}"
+                               data-bmftr-index="${index}">
+                        <label class="dropdown-label" for="${safeId}"
+                               style="background-color: ${bmftrStyle.color}; color: ${bmftrStyle.label};">
+                            ${topic.name}
+                        </label>
+                    </div>
+                `));
+            });
+        }
+        $(document).on('change', '.bmftr-checkbox', function() {
+            const idx = $(this).data('bmftrIndex');
+            const name = allBmftr[idx] ? allBmftr[idx].name : '';
+            if (!name) return;
+            if ($(this).is(':checked')) state.activeBmftr.add(name);
+            else state.activeBmftr.delete(name);
+            updateGraph();
+        });
+        $('#bmftrDropdownBtn').on('click', function(e) {
+            e.stopPropagation();
+            $('#bmftrDropdownMenu').toggleClass('show');
+        });
+        $('#bmftrDropdownMenu').on('click', function(e) { e.stopPropagation(); });
+        $('#selectAllBmftr').on('click', function() {
+            allBmftr.forEach(t => state.activeBmftr.add(t.name));
+            $('#bmftrDropdownMenu .bmftr-checkbox').prop('checked', true);
+            updateGraph();
+        });
+        $('#deselectAllBmftr').on('click', function() {
+            state.activeBmftr.clear();
+            $('#bmftrDropdownMenu .bmftr-checkbox').prop('checked', false);
+            updateGraph();
+        });
+
         function closeDrawer() { $('#infoDrawer').removeClass('open'); }
 
         // --- 右下角 AND/OR 逻辑切换 ---
@@ -753,6 +913,8 @@
             initializeInstituteDropdown();
             initializeGroupDropdown();
             initializeFocusAreaDropdown();
+            initializeEuTopicDropdown();
+            initializeBmftrDropdown();
             updateGraph();
         }).fail(function(){ alert("Error loading json"); });
 
@@ -784,9 +946,12 @@
                     node.category = 1; // 教授类别
                     node.value = 20; // 权重（不显示）
                 }
-                else if (type === 'inst' || type === 'group' || type === 'collaboration' || type === 'focusArea') {
-                    const s = type === 'focusArea' ? getFocusAreaStyle(name) : styles[type];
-                    node.symbolSize = (type === 'inst' || type === 'collaboration' || type === 'focusArea') ? 45 : 35;
+                else if (type === 'inst' || type === 'group' || type === 'collaboration' || type === 'focusArea' || type === 'euTopic' || type === 'bmftr') {
+                    const s = type === 'focusArea' ? getFocusAreaStyle(name)
+                            : type === 'euTopic' ? getEuTopicStyle(name)
+                            : type === 'bmftr' ? bmftrStyle
+                            : styles[type];
+                    node.symbolSize = (type === 'group') ? 35 : 45;
                     
                     if (type === 'inst') {
                         const is = INST_TYPE_STYLE[instTypeMap[name]] || s;
@@ -802,7 +967,9 @@
                     if (type === 'inst') node.category = 2;
                     else if (type === 'group') node.category = 3;
                     else if (type === 'collaboration') node.category = 4;
-                    else node.category = 5; // focusArea
+                    else if (type === 'focusArea') node.category = 5;
+                    else if (type === 'euTopic') node.category = 6;
+                    else node.category = 7; // bmftr
                     node.value = 10;
                 }
                 
@@ -819,6 +986,10 @@
                 const hasSelectedCollab = state.activeCollaborations.size > 0;
                 const hasSelectedGroup = state.activeGroups.size > 0;
                 const hasSelectedFocusArea = state.activeFocusAreas.size > 0;
+                const hasSelectedEuTopic = state.activeEuTopics.size > 0;
+                const profEuTopics = prof[EU_TOPIC_KEY] || [];
+                const hasSelectedBmftr = state.activeBmftr.size > 0;
+                const profBmftr = prof[BMFTR_KEY] || [];
 
                 if (state.filterLogic === 'and') {
                     // AND：每一类有选中时，教授都必须满足该类
@@ -838,9 +1009,11 @@
                         const profFocusAreas = prof[FOCUS_AREA_KEY] || [];
                         if (!profFocusAreas.some(fa => state.activeFocusAreas.has(fa))) return;
                     }
+                    if (hasSelectedEuTopic && !profEuTopics.some(t => state.activeEuTopics.has(t))) return;
+                    if (hasSelectedBmftr && !profBmftr.some(t => state.activeBmftr.has(t))) return;
                 } else {
                     // OR：若任一类有选中，教授只需满足其中至少一类即可
-                    const anyFilterActive = hasSelectedInst || hasSelectedCollab || hasSelectedGroup || hasSelectedFocusArea;
+                    const anyFilterActive = hasSelectedInst || hasSelectedCollab || hasSelectedGroup || hasSelectedFocusArea || hasSelectedEuTopic || hasSelectedBmftr;
                     if (anyFilterActive) {
                         const profInsts = prof.inst || [];
                         const instMatch = hasSelectedInst && profInsts.some(inst => state.activeInstitutes.has(inst) && !collaborationInstitutes.has(inst));
@@ -849,7 +1022,9 @@
                         const groupMatch = hasSelectedGroup && profGroups.some(g => !(g.group_name === "Neuro-Engineering" && g.group_dept === "CE") && state.activeGroups.has(g.group_name));
                         const profFocusAreas = prof[FOCUS_AREA_KEY] || [];
                         const focusMatch = hasSelectedFocusArea && profFocusAreas.some(fa => state.activeFocusAreas.has(fa));
-                        if (!instMatch && !collabMatch && !groupMatch && !focusMatch) return;
+                        const euMatch = hasSelectedEuTopic && profEuTopics.some(t => state.activeEuTopics.has(t));
+                        const bmftrMatch = hasSelectedBmftr && profBmftr.some(t => state.activeBmftr.has(t));
+                        if (!instMatch && !collabMatch && !groupMatch && !focusMatch && !euMatch && !bmftrMatch) return;
                     }
                 }
 
@@ -943,6 +1118,32 @@
                         });
                     });
                 }
+
+                // 2.6 添加 EU Research Topics (只添加选中的)
+                profEuTopics.forEach(topic => {
+                    if (!state.activeEuTopics.has(topic)) return;
+                    const euId = "EU_" + topic;
+                    addNode(euId, topic, 'euTopic', null);
+                    links.push({
+                        source: prof.name,
+                        target: euId,
+                        lineStyle: { color: getEuTopicStyle(topic).border, type: 'dashed', width: 1, opacity: 0.8 },
+                        length: 240
+                    });
+                });
+
+                // 2.7 添加 BMFTR Emerging (只添加选中的)
+                profBmftr.forEach(topic => {
+                    if (!state.activeBmftr.has(topic)) return;
+                    const bmId = "BMFTR_" + topic;
+                    addNode(bmId, topic, 'bmftr', null);
+                    links.push({
+                        source: prof.name,
+                        target: bmId,
+                        lineStyle: { color: bmftrStyle.border, type: 'dashed', width: 1, opacity: 0.8 },
+                        length: 240
+                    });
+                });
             });
 
             // 3. 配置 Option
@@ -968,7 +1169,9 @@
                         { name: '机构 (Institute)' },
                         { name: '研究组 (Research Group)' },
                         { name: '合作机构 (Collaboration)' },
-                        { name: 'TUM Focus Area' }
+                        { name: 'TUM Focus Area' },
+                        { name: 'EU Research Topics' },
+                        { name: 'BMFTR Emerging' }
                     ],
                     roam: true,
                     zoom: 0.6,
@@ -1014,7 +1217,7 @@
         }
 
             // 情况 A: 点击的是 机构、合作机构、研究组、院系 或 TUM Focus Area -> 显示成员列表
-            if (['inst', 'collaboration', 'group', 'dept', 'focusArea'].includes(data.nodeType)) {
+            if (['inst', 'collaboration', 'group', 'dept', 'focusArea', 'euTopic', 'bmftr'].includes(data.nodeType)) {
                 
                 $('#drawerTitle').html(getTitleHtml(data.name));
                 let members = [];
@@ -1037,6 +1240,10 @@
                         const areas = p[FOCUS_AREA_KEY];
                         return areas && areas.includes(data.name);
                     });
+                } else if (data.nodeType === 'euTopic') {
+                    members = globalRawData.filter(p => (p[EU_TOPIC_KEY] || []).includes(data.name));
+                } else if (data.nodeType === 'bmftr') {
+                    members = globalRawData.filter(p => (p[BMFTR_KEY] || []).includes(data.name));
                 }
 
                 // 按院系排序（CS, CE, EE, MATH, 其他），同院系按姓名排序
@@ -1130,6 +1337,30 @@
                 if (focusAreas && focusAreas.length > 0) {
                     html += `<div class="detail-section"><strong>TUM FOCUS AREA</strong><ul class="detail-list">`;
                     focusAreas.forEach(fa => html += `<li>${fa}</li>`);
+                    html += `</ul></div>`;
+                }
+
+                // F. EU Research Topics
+                const euTopics = p[EU_TOPIC_KEY];
+                if (euTopics && euTopics.length > 0) {
+                    html += `<div class="detail-section"><strong>EU RESEARCH TOPICS</strong><ul class="detail-list">`;
+                    euTopics.forEach(t => html += `<li>${t}</li>`);
+                    html += `</ul></div>`;
+                }
+
+                // G. BMFTR Emerging
+                const bmftrTopics = p[BMFTR_KEY];
+                if (bmftrTopics && bmftrTopics.length > 0) {
+                    html += `<div class="detail-section"><strong>BMFTR EMERGING</strong><ul class="detail-list">`;
+                    bmftrTopics.forEach(t => html += `<li>${t}</li>`);
+                    html += `</ul></div>`;
+                }
+
+                // H. TUM Global Partners
+                const globalPartners = p['TUM Global Partners'];
+                if (globalPartners && globalPartners.length > 0) {
+                    html += `<div class="detail-section"><strong>TUM GLOBAL PARTNERS</strong><ul class="detail-list">`;
+                    globalPartners.forEach(gp => html += `<li>${gp}</li>`);
                     html += `</ul></div>`;
                 }
 
