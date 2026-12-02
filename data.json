@@ -3,9 +3,9 @@
     "name": "Prof. Dr. rer. nat. Dr.-Ing. Holger Boche",
     "dept": "CE",
     "inst": [
-      "MQV",
       "6G Life",
-      "MCQST"
+      "MCQST",
+      "MQV"
     ],
     "research_group": [
       {
@@ -27,6 +27,22 @@
     ],
     "TUM Focus Area": [
       "TUM Security and Defence Alliance"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Quantum Technology",
+      "Supercomputing",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "Imperial College London, UK",
+      "Technion: Israel Institute of Technology, Israel",
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -68,14 +84,32 @@
       "Cybersecurity",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Civil Security for Society",
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Quantum Technology",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK",
+      "Institut Polytechnique de Paris, France",
+      "Technion: Israel Institute of Technology, Israel",
+      "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr.-Ing. Robert Wille",
     "dept": "CE",
     "inst": [
-      "MQV",
-      "MCQST"
+      "MCQST",
+      "MQV"
     ],
     "research_group": [
       {
@@ -119,6 +153,24 @@
       "Software Engineering",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Quantum Technology",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK",
+      "NTU: Nanyang Technological University, Singapore",
+      "PoliMi: Politecnico di Milano, Italy"
+    ],
     "website": ""
   },
   {
@@ -138,14 +190,27 @@
     "TUM Focus Area": [
       "Micro- and Nanoelectronics"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Quantum Technology",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "Imperial College London, UK",
+      "PoliMi: Politecnico di Milano, Italy"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr. rer. nat. Martin Schulz",
     "dept": "CE",
     "inst": [
-      "MUDS",
-      "MQV"
+      "MQV",
+      "MUDS"
     ],
     "research_group": [
       {
@@ -182,6 +247,19 @@
       "Machine Intelligence and Robotics",
       "Quantum Science and Technology"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Quantum Technology",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "Imperial College London, UK"
+    ],
     "website": ""
   },
   {
@@ -214,6 +292,9 @@
       "Integrated Materials, Energy, and Process Engineering",
       "Micro- and Nanoelectronics"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -244,6 +325,18 @@
     "TUM Focus Area": [
       "High-Performance Communication Systems and Technologies",
       "TUM Security and Defence Alliance"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Quantum Technology",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "CTU: Czech Technical University, Prague",
+      "PoliMi: Politecnico di Milano, Italy",
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -294,6 +387,20 @@
       "Quantum Science and Technology",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Civil Security for Society",
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Quantum Technology",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
     "website": ""
   },
   {
@@ -321,6 +428,13 @@
     "TUM Focus Area": [
       "Quantum Science and Technology",
       "Astro- and Particle Physics"
+    ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Quantum Technology"
+    ],
+    "TUM Global Partners": [
+      "Tsinghua, China"
     ],
     "website": ""
   },
@@ -351,6 +465,11 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
     "website": ""
   },
   {
@@ -368,6 +487,11 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "Imperial College London, UK"
+    ],
     "website": ""
   },
   {
@@ -395,6 +519,13 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning"
     ],
+    "EU Research Topics": [
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -416,14 +547,19 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
     "name": "Prof. Dr. phil. Tobias Vogl",
     "dept": "CE",
     "inst": [
-      "MQV",
-      "MCQST"
+      "MCQST",
+      "MQV"
     ],
     "research_group": [
       {
@@ -449,6 +585,19 @@
       "Quantum Science and Technology",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Quantum Technology",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "NTU: Nanyang Technological University, Singapore",
+      "PoliMi: Politecnico di Milano, Italy"
+    ],
     "website": ""
   },
   {
@@ -470,6 +619,11 @@
       "High-Performance Communication Systems and Technologies",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -487,6 +641,9 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -519,6 +676,19 @@
       "Machine Intelligence and Robotics",
       "Engineering-Related Social Sciences and Human- & Society-Centered Design"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK"
+    ],
     "website": ""
   },
   {
@@ -545,6 +715,11 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -569,6 +744,17 @@
       "Machine Intelligence and Robotics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK"
+    ],
     "website": ""
   },
   {
@@ -586,6 +772,13 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -610,6 +803,11 @@
       "Cybersecurity",
       "Software Engineering"
     ],
+    "EU Research Topics": [
+      "Civil Security for Society"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -657,6 +855,9 @@
     "TUM Focus Area": [
       "Quantum Science and Technology"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -674,6 +875,11 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "KNUST, Ghana"
+    ],
     "website": ""
   },
   {
@@ -695,6 +901,13 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [
+      "Health"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "KNUST, Ghana"
+    ],
     "website": ""
   },
   {
@@ -722,6 +935,13 @@
     "TUM Focus Area": [
       "Biomedical Engineering",
       "Data Science and Machine Learning"
+    ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "CTU: Czech Technical University, Prague",
+      "Imperial College London, UK",
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -756,6 +976,11 @@
       "Climate Research and Technologies",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -787,14 +1012,23 @@
       "High-Performance Communication Systems and Technologies",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "Technion: Israel Institute of Technology, Israel"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr. rer. nat. Christian Mendl",
     "dept": "CS",
     "inst": [
-      "MQV",
-      "MCQST"
+      "MCQST",
+      "MQV"
     ],
     "research_group": [
       {
@@ -817,6 +1051,12 @@
     "TUM Focus Area": [
       "Quantum Science and Technology"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Quantum Technology",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -839,6 +1079,18 @@
       "Data Science and Machine Learning",
       "High-Performance Communication Systems and Technologies",
       "TUM Security and Defence Alliance"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "German-French Academy for the Industry of the Future",
+      "Imperial College London, UK"
     ],
     "website": ""
   },
@@ -866,14 +1118,26 @@
       "Data Science and Machine Learning",
       "High-Performance Communication Systems and Technologies"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr. rer. nat. Kai Müller",
     "dept": "EE",
     "inst": [
-      "MQV",
-      "MCQST"
+      "MCQST",
+      "MQV"
     ],
     "research_group": [
       {
@@ -903,6 +1167,19 @@
       "Micro- and Nanoelectronics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Civil Security for Society",
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Quantum Technology",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "Technion: Israel Institute of Technology, Israel"
+    ],
     "website": ""
   },
   {
@@ -916,6 +1193,14 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -943,6 +1228,11 @@
       "Digital Medicine and Personalised Prevention",
       "Cancer Research"
     ],
+    "EU Research Topics": [
+      "Health"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -978,6 +1268,11 @@
       "Micro- and Nanoelectronics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Quantum Technology"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1009,6 +1304,17 @@
       "Micro- and Nanoelectronics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Quantum Technology",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1016,8 +1322,8 @@
     "dept": "CS",
     "inst": [
       "MDSI",
-      "MUDS",
-      "MCML"
+      "MCML",
+      "MUDS"
     ],
     "research_group": [
       {
@@ -1040,6 +1346,15 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning",
       "Digital Medicine and Personalised Prevention"
+    ],
+    "EU Research Topics": [
+      "Health"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland"
     ],
     "website": ""
   },
@@ -1072,6 +1387,18 @@
       "Data Science and Machine Learning",
       "Climate Research and Technologies"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "Tsinghua, China"
+    ],
     "website": ""
   },
   {
@@ -1091,6 +1418,13 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1116,6 +1450,21 @@
       "High-Performance Communication Systems and Technologies",
       "Software Engineering",
       "TUM Security and Defence Alliance"
+    ],
+    "EU Research Topics": [
+      "Civil Security for Society",
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "German-French Academy for the Industry of the Future",
+      "Institut Polytechnique de Paris, France",
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -1143,6 +1492,11 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning"
+    ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -1172,6 +1526,16 @@
       "High-Performance Communication Systems and Technologies",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Civil Security for Society",
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1189,6 +1553,14 @@
     "TUM Focus Area": [
       "High-Performance Communication Systems and Technologies"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1230,14 +1602,21 @@
       "Immunology and Infection Biology",
       "Micro- and Nanoelectronics"
     ],
+    "EU Research Topics": [
+      "Health"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "NTU: Nanyang Technological University, Singapore"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr.-Ing. Jia Chen",
     "dept": "EE",
     "inst": [
-      "MIRMI",
-      "MDSI"
+      "MDSI",
+      "MIRMI"
     ],
     "research_group": [
       {
@@ -1252,6 +1631,13 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning"
     ],
+    "EU Research Topics": [
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1289,6 +1675,21 @@
       "Machine Intelligence and Robotics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Communications Systems",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "German-French Academy for the Industry of the Future",
+      "Imperial College London, UK",
+      "NTU: Nanyang Technological University, Singapore"
+    ],
     "website": ""
   },
   {
@@ -1316,6 +1717,18 @@
       "Micro- and Nanoelectronics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "German-French Academy for the Industry of the Future",
+      "NTU: Nanyang Technological University, Singapore",
+      "TalTech,Tallinn, Estonia"
+    ],
     "website": ""
   },
   {
@@ -1337,6 +1750,9 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1384,6 +1800,19 @@
       "Machine Intelligence and Robotics",
       "Software Engineering"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "Imperial College London, UK",
+      "University of Queensland, Australia"
+    ],
     "website": ""
   },
   {
@@ -1416,6 +1845,16 @@
       "Aerospace and Geodesy",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1456,6 +1895,14 @@
       "Engineering-Related Social Sciences and Human- & Society-Centered Design",
       "Software Engineering"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1492,6 +1939,18 @@
       "Data Science and Machine Learning",
       "Software Engineering"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands",
+      "University of Queensland, Australia"
+    ],
     "website": ""
   },
   {
@@ -1514,6 +1973,16 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands",
+      "University of Queensland, Australia"
     ],
     "website": ""
   },
@@ -1538,6 +2007,11 @@
     "TUM Focus Area": [
       "Cybersecurity",
       "Data Science and Machine Learning"
+    ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland"
     ],
     "website": ""
   },
@@ -1571,6 +2045,11 @@
       "Data Science and Machine Learning",
       "Climate Research and Technologies"
     ],
+    "EU Research Topics": [
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1578,8 +2057,8 @@
     "dept": "MATH",
     "inst": [
       "MDSI",
-      "MUDS",
-      "MCML"
+      "MCML",
+      "MUDS"
     ],
     "research_group": [
       {
@@ -1603,14 +2082,26 @@
       "Data Science and Machine Learning",
       "Digital Medicine and Personalised Prevention"
     ],
+    "EU Research Topics": [
+      "Health"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK",
+      "Technion: Israel Institute of Technology, Israel",
+      "Tsinghua, China"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr. rer. nat. Michael Ulbrich",
     "dept": "MATH",
     "inst": [
-      "MIRMI",
-      "MEP"
+      "MEP",
+      "MIRMI"
     ],
     "research_group": [
       {
@@ -1638,6 +2129,15 @@
       "Data Science and Machine Learning",
       "Energy Infrastructures and Sustainable Systems"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1679,6 +2179,17 @@
       "Micro- and Nanoelectronics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Climate, Energy and Mobility",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "NTU: Nanyang Technological University, Singapore",
+      "PoliMi: Politecnico di Milano, Italy"
+    ],
     "website": ""
   },
   {
@@ -1686,8 +2197,8 @@
     "dept": "MATH",
     "inst": [
       "MDSI",
-      "MUDS",
-      "MCML"
+      "MCML",
+      "MUDS"
     ],
     "research_group": [
       {
@@ -1713,14 +2224,27 @@
       "Machine Intelligence and Robotics",
       "Neurosciences"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [
+      "Imperial College London, UK",
+      "NTU: Nanyang Technological University, Singapore",
+      "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr.-Ing. Bernhard Seeber",
     "dept": "CE",
     "inst": [
-      "MIRMI",
-      "MIBE"
+      "MIBE",
+      "MIRMI"
     ],
     "research_group": [
       {
@@ -1774,6 +2298,17 @@
       "Software Engineering",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "NTU: Nanyang Technological University, Singapore"
+    ],
     "website": ""
   },
   {
@@ -1810,14 +2345,26 @@
       "Micro- and Nanoelectronics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Civil Security for Society",
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr.-Ing. Werner Hemmert",
     "dept": "CE",
     "inst": [
-      "MIRMI",
-      "MIBE"
+      "MIBE",
+      "MIRMI"
     ],
     "research_group": [
       {
@@ -1837,14 +2384,19 @@
       "Biomedical Engineering",
       "Neurosciences"
     ],
+    "EU Research Topics": [
+      "Health"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
     "name": "Prof. Dr. Kristen Kozielski",
     "dept": "EE",
     "inst": [
-      "MIRMI",
-      "MIBE"
+      "MIBE",
+      "MIRMI"
     ],
     "research_group": [
       {
@@ -1889,14 +2441,20 @@
       "Neurosciences",
       "Micro- and Nanoelectronics"
     ],
+    "EU Research Topics": [
+      "Health",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
     "name": "Prof. Dr. Bernhard Wolfrum",
     "dept": "EE",
     "inst": [
-      "MIRMI",
-      "MIBE"
+      "MIBE",
+      "MIRMI"
     ],
     "research_group": [
       {
@@ -1929,6 +2487,16 @@
       "Micro- and Nanoelectronics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland"
+    ],
     "website": ""
   },
   {
@@ -1949,6 +2517,13 @@
     ],
     "TUM Focus Area": [
       "Biomedical Engineering"
+    ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [
+      "PoliMi: Politecnico di Milano, Italy"
     ],
     "website": ""
   },
@@ -1982,6 +2557,14 @@
       "Astro- and Particle Physics",
       "Software Engineering"
     ],
+    "EU Research Topics": [
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -1997,6 +2580,13 @@
     "TUM Focus Area": [
       "Data Science and Machine Learning"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
     "website": ""
   },
   {
@@ -2010,6 +2600,9 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2038,14 +2631,26 @@
       "High-Performance Communication Systems and Technologies",
       "Machine Intelligence and Robotics"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Communications Systems",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "CTU: Czech Technical University, Prague"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr. Simone Warzel",
     "dept": "MATH",
     "inst": [
-      "MQV",
-      "MCQST"
+      "MCQST",
+      "MQV"
     ],
     "research_group": [
       {
@@ -2071,6 +2676,13 @@
     ],
     "TUM Focus Area": [
       "Quantum Science and Technology"
+    ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Quantum Technology"
+    ],
+    "TUM Global Partners": [
+      "Institut Polytechnique de Paris, France"
     ],
     "website": ""
   },
@@ -2105,14 +2717,26 @@
       "Sustainable Urban Mobility",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
     "name": "Prof. Dr.-Ing. Sandra Hirche",
     "dept": "CE",
     "inst": [
-      "MIRMI",
       "MDSI",
+      "MIRMI",
       "6G Life"
     ],
     "research_group": [
@@ -2139,6 +2763,22 @@
       "Digital Medicine and Personalised Prevention",
       "Machine Intelligence and Robotics",
       "TUM Security and Defence Alliance"
+    ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Communications Systems",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "Imperial College London, UK",
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -2176,6 +2816,17 @@
       "Software Engineering",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2202,6 +2853,13 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -2232,6 +2890,16 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning"
+    ],
+    "EU Research Topics": [
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK"
     ],
     "website": ""
   },
@@ -2268,15 +2936,26 @@
       "Data Science and Machine Learning",
       "Machine Intelligence and Robotics"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "Technion: Israel Institute of Technology, Israel"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr. Cristina Piazza",
     "dept": "CE",
     "inst": [
-      "MIRMI",
       "MIBE",
-      "One Munich Strategy Forum"
+      "MIRMI",
+      "One Munich"
     ],
     "research_group": [
       {
@@ -2314,6 +2993,20 @@
       "Neurosciences",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK",
+      "PoliMi: Politecnico di Milano, Italy"
+    ],
     "website": ""
   },
   {
@@ -2321,9 +3014,9 @@
     "dept": "CE",
     "inst": [
       "MIRMI",
-      "MCML",
       "6G Life",
-      "One Munich Strategy Forum"
+      "MCML",
+      "One Munich"
     ],
     "research_group": [
       {
@@ -2357,14 +3050,29 @@
       "Aerospace and Geodesy",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Civil Security for Society",
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Communications Systems",
+      "Robotics"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
     "name": "Prof. Dr. Robert König",
     "dept": "MATH",
     "inst": [
-      "MQV",
-      "MCQST"
+      "MCQST",
+      "MQV"
     ],
     "research_group": [
       {
@@ -2379,6 +3087,13 @@
     "TUM Focus Area": [
       "Quantum Science and Technology"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Quantum Technology"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2397,6 +3112,15 @@
     "TUM Focus Area": [
       "Biomedical Engineering",
       "Machine Intelligence and Robotics"
+    ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [
+      "Imperial College London, UK"
     ],
     "website": ""
   },
@@ -2418,6 +3142,12 @@
       "Machine Intelligence and Robotics",
       "Engineering-Related Social Sciences and Human- & Society-Centered Design"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2437,6 +3167,18 @@
       "Data Science and Machine Learning",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "Institut Polytechnique de Paris, France",
+      "Technion: Israel Institute of Technology, Israel"
+    ],
     "website": ""
   },
   {
@@ -2444,8 +3186,8 @@
     "dept": "CS",
     "inst": [
       "MDSI",
-      "MUDS",
-      "MCML"
+      "MCML",
+      "MUDS"
     ],
     "research_group": [
       {
@@ -2458,6 +3200,16 @@
       "Machine Intelligence and Robotics",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2466,8 +3218,8 @@
     "inst": [
       "MDSI",
       "MIBE",
-      "MUDS",
-      "MCML"
+      "MCML",
+      "MUDS"
     ],
     "research_group": [
       {
@@ -2491,6 +3243,20 @@
       "Machine Intelligence and Robotics",
       "Neurosciences"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Imperial College London, UK",
+      "PoliMi: Politecnico di Milano, Italy",
+      "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
     "website": ""
   },
   {
@@ -2499,8 +3265,8 @@
     "inst": [
       "MDSI",
       "MIBE",
-      "MUDS",
-      "MCML"
+      "MCML",
+      "MUDS"
     ],
     "research_group": [
       {
@@ -2525,14 +3291,23 @@
       "Digital Medicine and Personalised Prevention",
       "Machine Intelligence and Robotics"
     ],
+    "EU Research Topics": [
+      "Health"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "Imperial College London, UK"
+    ],
     "website": ""
   },
   {
     "name": "Prof. Dr. Ghulam Destgeer",
     "dept": "EE",
     "inst": [
-      "MIBE",
-      "MEP"
+      "MEP",
+      "MIBE"
     ],
     "research_group": [
       {
@@ -2559,14 +3334,20 @@
       "Cancer Research",
       "Immunology and Infection Biology"
     ],
+    "EU Research Topics": [
+      "Health",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
     "name": "Prof. Dr. Michael-Marc Wolf",
     "dept": "MATH",
     "inst": [
-      "MQV",
-      "MCQST"
+      "MCQST",
+      "MQV"
     ],
     "research_group": [
       {
@@ -2605,6 +3386,11 @@
     "TUM Focus Area": [
       "Quantum Science and Technology"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Quantum Technology"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2631,6 +3417,18 @@
       "Software Engineering",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2656,6 +3454,12 @@
       }
     ],
     "TUM Focus Area": [],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "Imperial College London, UK",
+      "Stellenbosch University, South Africa"
+    ],
     "website": ""
   },
   {
@@ -2684,6 +3488,16 @@
       "Engineering-Related Social Sciences and Human- & Society-Centered Design",
       "Software Engineering"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "NTU: Nanyang Technological University, Singapore"
+    ],
     "website": ""
   },
   {
@@ -2706,6 +3520,15 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "University of Queensland, Australia"
     ],
     "website": ""
   },
@@ -2740,6 +3563,16 @@
     ],
     "TUM Focus Area": [
       "Data Science and Machine Learning"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -2811,6 +3644,16 @@
       "Cancer Research",
       "Micro- and Nanoelectronics"
     ],
+    "EU Research Topics": [
+      "Health",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "Imperial College London, UK"
+    ],
     "website": ""
   },
   {
@@ -2827,6 +3670,11 @@
       "Data Science and Machine Learning",
       "Climate Research and Technologies"
     ],
+    "EU Research Topics": [
+      "Climate, Energy and Mobility"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2863,14 +3711,21 @@
       "Data Science and Machine Learning",
       "Machine Intelligence and Robotics"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
     "name": "Prof. Dr. M.Sc. Alexander König",
     "dept": "CE",
     "inst": [
-      "MIRMI",
-      "MDI"
+      "MDI",
+      "MIRMI"
     ],
     "research_group": [
       {
@@ -2893,6 +3748,14 @@
     "TUM Focus Area": [
       "Machine Intelligence and Robotics"
     ],
+    "EU Research Topics": [
+      "Health",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Robotics"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2917,6 +3780,19 @@
       "High-Performance Communication Systems and Technologies",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Civil Security for Society",
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Communications Systems"
+    ],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
     "website": ""
   },
   {
@@ -2932,6 +3808,16 @@
       "Engineering-Related Social Sciences and Human- & Society-Centered Design",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -2980,6 +3866,21 @@
       "Sustainable Agriculture & Nutrition",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Communications Systems",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "PoliMi: Politecnico di Milano, Italy"
+    ],
     "website": ""
   },
   {
@@ -3023,6 +3924,15 @@
       "Digital Medicine and Personalised Prevention",
       "Engineering-Related Social Sciences and Human- & Society-Centered Design"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Digital, Industry and Space"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -3070,6 +3980,18 @@
       "Software Engineering",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands"
+    ],
     "website": ""
   },
   {
@@ -3096,6 +4018,13 @@
       "Data Science and Machine Learning",
       "Machine Intelligence and Robotics"
     ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [
+      "EPFL: Ecole Polytechnique Fédérale de Lausanne, Switzerland",
+      "Tsinghua, China",
+      "University of Queensland, Australia"
+    ],
     "website": ""
   },
   {
@@ -3114,6 +4043,13 @@
       "Digital Medicine and Personalised Prevention",
       "Climate Research and Technologies"
     ],
+    "EU Research Topics": [
+      "Health",
+      "Climate, Energy and Mobility",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -3143,6 +4079,15 @@
       "Software Engineering",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -3164,6 +4109,17 @@
       "Climate Research and Technologies",
       "Sustainable Urban Mobility",
       "Circular Economy and Bioeconomy"
+    ],
+    "EU Research Topics": [
+      "Health",
+      "Climate, Energy and Mobility",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark"
     ],
     "website": ""
   },
@@ -3190,6 +4146,20 @@
       "Climate Research and Technologies",
       "Software Engineering",
       "TUM Security and Defence Alliance"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [
+      "PoliMi: Politecnico di Milano, Italy",
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   },
@@ -3221,6 +4191,12 @@
       "Neurosciences",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Health",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -3264,6 +4240,17 @@
       "Climate Research and Technologies",
       "Machine Intelligence and Robotics"
     ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "Climate, Energy and Mobility",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Supercomputing"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -3292,6 +4279,15 @@
       "Engineering-Related Social Sciences and Human- & Society-Centered Design",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Civil Security for Society",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -3320,6 +4316,15 @@
       "Software Engineering",
       "TUM Security and Defence Alliance"
     ],
+    "EU Research Topics": [
+      "Civil Security for Society",
+      "Digital, Industry and Space",
+      "European Innovation Council"
+    ],
+    "BMFTR Emerging": [
+      "Artificial Intelligence"
+    ],
+    "TUM Global Partners": [],
     "website": ""
   },
   {
@@ -3347,6 +4352,21 @@
     "TUM Focus Area": [
       "Micro- and Nanoelectronics",
       "TUM Security and Defence Alliance"
+    ],
+    "EU Research Topics": [
+      "Digital, Industry and Space",
+      "European Innovation Council",
+      "European Defence Fund"
+    ],
+    "BMFTR Emerging": [
+      "Technological Sovereignty",
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "DTU: Technical University of Denmark",
+      "PoliMi: Politecnico di Milano, Italy",
+      "Tsinghua, China"
     ],
     "website": ""
   },
@@ -3378,6 +4398,14 @@
     ],
     "TUM Focus Area": [
       "Machine Intelligence and Robotics"
+    ],
+    "EU Research Topics": [],
+    "BMFTR Emerging": [
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "TUM Global Partners": [
+      "TU/e: Eindhoven University of Technology, Netherlands"
     ],
     "website": ""
   }
