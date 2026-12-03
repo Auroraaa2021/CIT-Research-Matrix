@@ -1,0 +1,465 @@
+﻿area,professor,keyword,similarity,match_type,review_status
+AI Systems,Prof. Dr. Sebastian Steinhorst,Autonomous Systems,0.7603,semantic,pending
+AI Systems,Prof. Dr.-Ing. habil. Alois-Christian Knoll,Autonomous Systems,0.7603,semantic,pending
+AI Systems,Prof. Dr. Andrea Stocco,Artificial Intelligence,0.7397,semantic,pending
+AI Systems,Prof. Dr. Niki Kilbertus,Artificial Intelligence,0.7397,semantic,pending
+AI Systems,Prof. Dr. Stefan Bauer,Artificial Intelligence,0.7397,semantic,pending
+AI Systems,Prof. Dr. Stefanie Jegelka,Artificial Intelligence,0.7397,semantic,pending
+AI Systems,Prof. Dr. rer. nat. Stephan Günnemann,Artificial Intelligence,0.7397,semantic,pending
+AI Systems,Prof. Dr. techn. Johanna Pirker,Artificial Intelligence,0.7397,semantic,pending
+AI Systems,Prof. Dr.-Ing. Nils Thürey,Artificial Intelligence,0.7397,semantic,pending
+AI Systems,Prof. Dr.-Ing. Sandra Hirche,AI-Based Control,0.6983,semantic,pending
+AI Systems,Prof. Dr. Niki Kilbertus,AI for Science,0.689,semantic,pending
+AI Systems,Prof. Dr. rer. nat. Stephan Günnemann,AI for Science,0.689,semantic,pending
+AI Systems,Prof. Dr. Niki Kilbertus,Mechanistic AI,0.6674,semantic,pending
+AI Systems,Prof. Dr. rer. nat. Ali Sunyaev,Trustworthy AI,0.6456,semantic,pending
+AI Systems,Prof. Dr. Markus Götz,Neural Networks,0.6233,semantic,pending
+AI Systems,Prof. Dr. Stefan Wagner,Software Engineering for AI-Based Systems,0.6159,semantic,pending
+AI Systems,Prof. Dr. rer. nat. Florian Matthes,Legal AI,0.615,semantic,pending
+AI Systems,Prof. Dr. Jürgen Pfeffer,AI and Human Agency,0.606,semantic,pending
+AI Systems,Prof. Chunyang Chen,Human-Centered AI,0.602,semantic,pending
+AI Systems,Prof. Dr. Jürgen Pfeffer,Human-Centered AI,0.602,semantic,pending
+AI Systems,Prof. Dr.sc. ETH Zürich Angela Schöllig,Physical AI,0.5988,semantic,pending
+AI Systems,Prof. Dr. Stephan Krusche,Generative AI,0.5987,semantic,pending
+AI Systems,Univ.-Prof. Dr. Daniel Rückert,AI for Medicine,0.593,semantic,pending
+AI Systems,Prof. Dr. rer. nat. Florian Matthes,Enterprise AI,0.5832,semantic,pending
+AI and Democracy,Prof. Dr. Jürgen Pfeffer,AI and Democracy,1.0,exact,pending
+AI and Democracy,Prof. Dr. rer. nat. Ali Sunyaev,AI Governance,0.7207,semantic,pending
+AI and Democracy,Prof. Dr. Jürgen Pfeffer,Ai Governance,0.7207,semantic,pending
+AI and Democracy,Prof. Dr. Jürgen Pfeffer,AI and Human Agency,0.6829,semantic,pending
+AI and Democracy,Prof. Dr. Jürgen Pfeffer,Digital Democracy,0.6228,semantic,pending
+AI and Democracy,Prof. Dr. Jürgen Pfeffer,Algorithmic Governance,0.5918,semantic,pending
+AI and Democracy,Prof. Dr. rer. nat. Ali Sunyaev,Trustworthy AI,0.5405,semantic,pending
+AI and Democracy,Prof. Dr. rer. nat. Florian Matthes,Legal AI,0.5372,semantic,pending
+AI and Democracy,Prof. Dr.-Ing. Sandra Hirche,AI-Based Control,0.5319,semantic,pending
+AI and Democracy,Prof. Chunyang Chen,Human-Centered AI,0.5303,semantic,pending
+AI and Democracy,Prof. Dr. Jürgen Pfeffer,Human-Centered AI,0.5303,semantic,pending
+AI and Democracy,Prof. Dr. Sebastian Steinhorst,Autonomous Systems,0.5093,semantic,pending
+AI and Democracy,Prof. Dr.-Ing. habil. Alois-Christian Knoll,Autonomous Systems,0.5093,semantic,pending
+AI and Democracy,Prof. Dr. Niki Kilbertus,Mechanistic AI,0.5026,semantic,pending
+Analysis and Mathematical Biology,Prof. Dr. rer. nat. Christina Kuttler,Mathematical Biology,0.8371,semantic,pending
+Analysis and Mathematical Biology,Prof. Dr. Fabian Theis,Computational Biology,0.5248,semantic,pending
+Applied Mathematics and Engineering,Prof. Dr. rer. nat. Michael Ulbrich,Optimization and Engineering,0.582,semantic,pending
+Applied Mathematics and Engineering,Prof. Dr. Michael-Marc Wolf,Mathematics,0.5636,semantic,pending
+Applied Mathematics and Engineering,Prof. Dr.-Ing. Georg Carle,Experimental Computer Science,0.5258,semantic,pending
+Applied Mathematics and Engineering,Prof. Dr. rer. nat. Murad Alim,Mathematical Physics,0.5188,semantic,pending
+Applied Mathematics and Engineering,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,Computing Theory,0.5185,semantic,pending
+Applied Mathematics and Engineering,Prof. Dr. Clemens Thielen,Operations Research,0.5054,semantic,pending
+Applied Mathematics and Engineering,Prof. Dr. Martin Bichler,Operations Research,0.5054,semantic,pending
+Applied Mathematics and Engineering,Prof. Dr. rer. nat. Andreas Wiese,Operations Research,0.5054,semantic,pending
+Automated Science Discovery with AI and Robotics,Prof. Dr. Niki Kilbertus,AI for Science,0.742,semantic,pending
+Automated Science Discovery with AI and Robotics,Prof. Dr. rer. nat. Stephan Günnemann,AI for Science,0.742,semantic,pending
+Automated Science Discovery with AI and Robotics,Prof. Dr. rer. nat. Felix Dietrich,Scientific Machine Learning,0.5272,semantic,pending
+Bioengineering,Prof. Dr.-Ing. Werner Hemmert,Biomedical Engineering,0.7758,semantic,pending
+Bioengineering,Prof. Dr. Cristina Piazza,Neuroengineering,0.755,semantic,pending
+Bioengineering,Prof. Dr. Kristen Kozielski,Neuroengineering,0.755,semantic,pending
+Bioengineering,Prof. Dr. Bernhard Wolfrum,Neurotechnology,0.6838,semantic,pending
+Bioengineering,Prof. Dr. Bernhard Wolfrum,Bioelectronics,0.6113,semantic,pending
+Bioengineering,Prof. Dr. rer. nat. Oliver Hayden,Medical Technologies,0.5793,semantic,pending
+Bioengineering,Prof. Dr. Ghulam Destgeer,Biomicrofluidics,0.576,semantic,pending
+Bioengineering,Prof. Dr. Julien Gagneur,Bioinformatics,0.5704,semantic,pending
+Bioengineering,Prof. Dr. Kristen Kozielski,Biomaterials,0.5484,semantic,pending
+Bioengineering,Prof. Dr. Fabian Theis,Computational Biology,0.5244,semantic,pending
+Bioengineering,Prof. Dr. Bernhard Wolfrum,Organ-On-Chip Technologies,0.5161,semantic,pending
+Bioengineering,Prof. Dr. Ghulam Destgeer,Mechanobiology,0.5159,semantic,pending
+Bioengineering,Prof. Dr. Ghulam Destgeer,Bioassay,0.5119,semantic,pending
+Biomedical Engineering,Prof. Dr.-Ing. Werner Hemmert,Biomedical Engineering,1.0,exact,pending
+Biomedical Engineering,Prof. Dr. rer. nat. Oliver Hayden,Medical Technologies,0.7028,semantic,pending
+Biomedical Engineering,Prof. Dr. Bernhard Wolfrum,Neurotechnology,0.6194,semantic,pending
+Biomedical Engineering,Prof. Dr. Cristina Piazza,Neuroengineering,0.6092,semantic,pending
+Biomedical Engineering,Prof. Dr. Kristen Kozielski,Neuroengineering,0.6092,semantic,pending
+Biomedical Engineering,Prof. Dr. Bernhard Wolfrum,Bioelectronics,0.5866,semantic,pending
+Biomedical Engineering,Prof. Dr. Julien Gagneur,Bioinformatics,0.5401,semantic,pending
+Biomedical Engineering,Prof. Dr. Kristen Kozielski,Biomaterials,0.5098,semantic,pending
+Biomedical Engineering,Prof. Dr. Ghulam Destgeer,Biomicrofluidics,0.5024,semantic,pending
+Biosensing,Prof. Dr.-Ing. Can Dincer,Bioanalytics,0.6598,semantic,pending
+Biosensing,Prof. Dr. Bernhard Wolfrum,Electrochemical Biosensors,0.6484,semantic,pending
+Biosensing,Prof. Dr. Bernhard Wolfrum,Bioelectronics,0.6046,semantic,pending
+Biosensing,Prof. Dr.-Ing. Benjamin Nuß,Sensing,0.5865,semantic,pending
+Biosensing,Prof. Dr.-Ing. Jia Chen,Environmental Sensing,0.5694,semantic,pending
+Biosensing,Prof. Dr. rer. nat. Kai Müller,Quantum Sensing,0.5548,semantic,pending
+Biosensing,Prof. Dr.-Ing. Benjamin Nuß,Sensors,0.5422,semantic,pending
+Biosensing,Prof. Dr.-Ing. Can Dincer,Sensors,0.5422,semantic,pending
+Biosensing,Prof. Dr.-Ing. habil. Markus Becherer,Sensors,0.5422,semantic,pending
+Biosensing,Prof. Dr. Ghulam Destgeer,Bioassay,0.5379,semantic,pending
+Biosensing,Prof. Dr. Ghulam Destgeer,Biomicrofluidics,0.5351,semantic,pending
+Biosensing,Prof. Dr. Julien Gagneur,Bioinformatics,0.51,semantic,pending
+CIT Research Infrastructures,Prof. Dr.-Ing. Georg Carle,Digital Research Infrastructure,0.7219,semantic,pending
+Communications,Prof. Dr.-Ing. Antonia Wachter-Zeh,Communications,1.0,exact,pending
+Communications,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,Communication Theory,0.7882,semantic,pending
+Communications,Prof. Dr. Sebastian Steinhorst,Communication Networks,0.6975,semantic,pending
+Communications,Prof. Dr.-Ing. Wolfgang Kellerer,Communication Networks,0.6975,semantic,pending
+Communications,Prof. Dr.sc. tech. Gerhard Kramer,Communication Engineering,0.6944,semantic,pending
+Communications,Prof. Dr.-Ing. Wolfgang Kellerer,Wireless Communications,0.5451,semantic,pending
+Communications,Prof. Dr.-Ing. Wolfgang Utschick,Wireless Communications,0.5451,semantic,pending
+Communications,Prof. Dr.-Ing. Jörg Ott,Transport Protocols,0.5294,semantic,pending
+Communications,Prof. Dr. Sebastian Werner,Information Systems,0.5279,semantic,pending
+Communications,Prof. Dr.-Ing. Jörg Ott,Mobile Systems,0.512,semantic,pending
+Communications,Prof. Dr.-Ing. Jörg Ott,Protocol Design,0.5118,semantic,pending
+Communications,Prof. Dr.-Ing. Wolfgang Kellerer,Mobile Networks,0.507,semantic,pending
+Computational Social Science,Prof. Dr. Jana Diesner,Computational Social Science,1.0,exact,pending
+Computational Social Science,Prof. Dr. Felix Brandt,Computational Social Choice,0.6743,semantic,pending
+Computer Vision,Univ.-Prof. Dr. Daniel Rückert,Computer Vision,1.0,exact,pending
+Computer Vision,Prof. Dr. Ph.D. Angela Dai,3D Vision,0.6802,semantic,pending
+Computer Vision,Prof. Dr. Julia Schnabel,Intelligent Imaging,0.6556,semantic,pending
+Computer Vision,Prof. Dr. Markus Götz,Machine Learning,0.5684,semantic,pending
+Computer Vision,Prof. Dr. Niki Kilbertus,Machine Learning,0.5684,semantic,pending
+Computer Vision,Prof. Dr. Ph.D. Debarghya Ghoshdastidar,Machine Learning,0.5684,semantic,pending
+Computer Vision,Prof. Dr. Stefanie Jegelka,Machine Learning,0.5684,semantic,pending
+Computer Vision,Prof. Dr. rer. nat. Felix Dietrich,Machine Learning,0.5684,semantic,pending
+Computer Vision,Prof. Dr. rer. nat. Stephan Günnemann,Machine Learning,0.5684,semantic,pending
+Computer Vision,Prof. Dr.-Ing. Wolfgang Utschick,Machine Learning,0.5684,semantic,pending
+Computer Vision,Prof. Dr. techn. Johanna Pirker,Computer Graphics,0.5647,semantic,pending
+Computer Vision,Prof. Dr. Andrea Stocco,Robotics,0.562,semantic,pending
+Computer Vision,Univ.-Prof. Dr. Daniel Rückert,Medical Image Computing,0.5616,semantic,pending
+Computer Vision,Prof. Dr.-Ing. Sandra Hirche,Autonomous Robotics,0.5481,semantic,pending
+Computer Vision,Prof. Dr. Stefan Wagner,Augmented Reality,0.5454,semantic,pending
+Computer Vision,Prof. Dr. techn. Johanna Pirker,Augmented Reality,0.5454,semantic,pending
+Computer Vision,Prof. Dr.-Ing. habil. Alois-Christian Knoll,Autonomous Driving,0.5294,semantic,pending
+Computer Vision,Prof. Dr.-Ing. Benjamin Nuß,Sensing,0.5258,semantic,pending
+Computer Vision,Prof. Dr. Julia Schnabel,Computational Imaging,0.5212,semantic,pending
+Computer Vision,Prof. Dr. Stefanie Jegelka,Deep Learning,0.5163,semantic,pending
+Computer Vision,Prof. Dr.-Ing. Benjamin Nuß,Sensors,0.5013,semantic,pending
+Computer Vision,Prof. Dr.-Ing. Can Dincer,Sensors,0.5013,semantic,pending
+Computer Vision,Prof. Dr.-Ing. habil. Markus Becherer,Sensors,0.5013,semantic,pending
+Computer Vision,Prof. Dr. Markus Götz,Neural Networks,0.5,semantic,pending
+Computing Education Research,Prof. Dr. Stephan Krusche,Computer Science Education,0.7752,semantic,pending
+Computing Education Research,Prof. Dr. Stephan Krusche,Programming Education,0.7311,semantic,pending
+Computing Education Research,Prof. Dr. Stephan Krusche,Educational Technology,0.5463,semantic,pending
+Computing Education Research,Prof. Dr.-Ing. Georg Carle,Experimental Computer Science,0.5398,semantic,pending
+Computing Education Research,Prof. Dr. Michael Georg-Bader,Research Software Engineering,0.5239,semantic,pending
+Computing Education Research,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,Computing Theory,0.5172,semantic,pending
+Cryptography,Prof. Dr. Lorenz Panny,Cryptography,1.0,exact,pending
+Cryptography,Prof. Dr.-Ing. Georg Sigl,Cryptography,1.0,exact,pending
+Cryptography,Prof. Dr. Lorenz Panny,Cryptanalysis,0.75,semantic,pending
+Cryptography,Prof. Dr.-Ing. Georg Sigl,Security,0.6014,semantic,pending
+Cryptography,Prof. Dr. rer. nat. Florian Matthes,Blockchain,0.5529,semantic,pending
+Cryptography,Prof. Dr. rer. nat. Oliver Junge,Computation,0.5314,semantic,pending
+Cryptography,Prof. Dr. rer. nat. Andreas Wiese,Algorithms,0.5185,semantic,pending
+Cryptography,Prof. Dr. rer. nat. Felix Dietrich,Algorithms,0.5185,semantic,pending
+Cryptography,Prof. Dr. rer. nat. Susanne Albers,Algorithms,0.5185,semantic,pending
+Discrete Mathematics,Prof. Dr. rer. nat. Stefan Weltge,Discrete Mathematics,1.0,exact,pending
+Discrete Mathematics,Prof. Dr. Michael-Marc Wolf,Mathematics,0.5014,semantic,pending
+Discrete Optimization,Prof. Dr. Clemens Thielen,Discrete Optimization,1.0,exact,pending
+Discrete Optimization,Prof. Dr. rer. nat. Andreas Schulz,Combinatorial Optimization,0.7879,semantic,pending
+Discrete Optimization,Prof. Dr. Martin Bichler,Optimization,0.73,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Andreas Wiese,Optimization,0.73,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Optimization,0.73,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Andreas Schulz,Integer Programming,0.721,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Stefan Weltge,Integer Programming,0.721,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Optimization and Machine Learning,0.6939,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Optimization under Uncertainty,0.6837,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Stefan Weltge,Linear Programming,0.6706,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Optimization and Engineering,0.6445,semantic,pending
+Discrete Optimization,Prof. Dr. Clemens Thielen,Multiobjective Optimization,0.6405,semantic,pending
+Discrete Optimization,Prof. Dr.-Ing. Wolfgang Kellerer,Resource Optimization,0.6214,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Andreas Schulz,Network Optimization,0.6096,semantic,pending
+Discrete Optimization,Prof. Dr. Rudi Zagst,Financial Optimization,0.6043,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Stochastic Optimization,0.5908,semantic,pending
+Discrete Optimization,Prof. Dr. Clemens Thielen,Approximation Algorithms,0.5399,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Susanne Albers,Approximation Algorithms,0.5399,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Michael Ulbrich,PDE-Constrained Optimization,0.519,semantic,pending
+Discrete Optimization,Prof. Dr. rer. nat. Hartwig Anzt,Algorithm Engineering,0.513,semantic,pending
+Discrete Optimization,Prof. Ph.D. Stephen Kobourov,Algorithm Engineering,0.513,semantic,pending
+Dynamical Systems,Prof. Dr. Niki Kilbertus,Dynamical Systems,1.0,exact,pending
+Dynamical Systems,Prof. Dr. rer. nat. Felix Dietrich,Dynamical Systems,1.0,exact,pending
+Dynamical Systems,Prof. Dr. rer. nat. Oliver Junge,Dynamical Systems,1.0,exact,pending
+Dynamical Systems,Prof. Dr. Christian Kühn,Complex Systems,0.6579,semantic,pending
+Dynamical Systems,Prof. Dr. rer. nat. Johannes Zimmer,Complex Systems,0.6579,semantic,pending
+Dynamical Systems,Prof. Dr. Sebastian Steinhorst,Autonomous Systems,0.6002,semantic,pending
+Dynamical Systems,Prof. Dr.-Ing. habil. Alois-Christian Knoll,Autonomous Systems,0.6002,semantic,pending
+Dynamical Systems,Prof. Dr. Christian Kühn,Nonlinear Dynamics,0.5919,semantic,pending
+Dynamical Systems,Prof. Dr. Markus Götz,Energy Systems,0.5903,semantic,pending
+Dynamical Systems,Prof. Dr.-Ing. Sandra Hirche,Control Systems,0.5715,semantic,pending
+Dynamical Systems,Prof. Dr. Christian Kühn,Stochastic Dynamics,0.5528,semantic,pending
+Dynamical Systems,Prof. Dr. rer. nat. Viktor Leis,Systems,0.5271,semantic,pending
+Dynamical Systems,Prof. Dr. rer. nat. Martin Schulz,Memory Systems,0.5181,semantic,pending
+Engineering Trustworthy and Safe AI-Enabled Cyber-Physical Systems,Prof. Dr. Amr Alanwar,Cyber-Physical Systems,0.6541,semantic,pending
+Engineering Trustworthy and Safe AI-Enabled Cyber-Physical Systems,Prof. Dr. Sebastian Steinhorst,Cyber-Physical Systems,0.6541,semantic,pending
+Engineering Trustworthy and Safe AI-Enabled Cyber-Physical Systems,Prof. Dr. rer. nat. Ali Sunyaev,Trustworthy AI,0.5813,semantic,pending
+Formal Verification of Mathematics,Prof. Dr. rer. nat. Christian Liedtke,Formal Verification,0.8332,semantic,pending
+Formal Verification of Mathematics,Prof. Francisco-Javier Esparza-Estaun,Formal Verification,0.8332,semantic,pending
+Formal Verification of Mathematics,Prof. Dr. Florian Zuleger,Formal Methods,0.6378,semantic,pending
+Formal Verification of Mathematics,Prof. Dr. Reto Achermann,Applied Formal Methods,0.5641,semantic,pending
+Formal Verification of Mathematics,Prof. Francisco-Javier Esparza-Estaun,Model Checking,0.5011,semantic,pending
+Games and Virtual Environments,Prof. Dr. techn. Johanna Pirker,Virtual Environments,0.8368,semantic,pending
+Games and Virtual Environments,Prof. Dr. Stefan Wagner,Virtual Reality,0.6547,semantic,pending
+Games and Virtual Environments,Prof. Dr. techn. Johanna Pirker,Virtual Reality,0.6547,semantic,pending
+Games and Virtual Environments,Prof. Dr.-Ing. Bernhard Seeber,Virtual Reality,0.6547,semantic,pending
+Games and Virtual Environments,Prof. Dr. Velvet Spors,Game Studies,0.5531,semantic,pending
+Hardware Accelerators,Prof. Dr. Markus Götz,High-Performance Computing,0.6807,semantic,pending
+Hardware Accelerators,Prof. Dr. Michael Georg-Bader,High-Performance Computing,0.6807,semantic,pending
+Hardware Accelerators,Prof. Dr. rer. nat. Christian Mendl,High-Performance Computing,0.6807,semantic,pending
+Hardware Accelerators,Prof. Dr. rer. nat. Hartwig Anzt,High-Performance Computing,0.6807,semantic,pending
+Hardware Accelerators,Prof. Dr. rer. nat. Martin Schulz,High-Performance Computing,0.6807,semantic,pending
+Hardware Accelerators,Prof. Dr. rer. nat. Martin Schulz,Hardware Development,0.6237,semantic,pending
+Hardware Accelerators,Prof. Dr. Rüdiger Westermann,GPU Computing,0.5276,semantic,pending
+Hardware Accelerators,Prof. Dr. Ghulam Destgeer,Lab-on-a-Chip,0.5186,semantic,pending
+Hardware Accelerators,Prof. Dr. Eric Sonnendrücker,Scientific Computing,0.513,semantic,pending
+Hardware-Software Co-Design,Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,Hardware-Software Co-Design,1.0,exact,pending
+Hardware-Software Co-Design,Prof. Dr. Reto Achermann,Hardware-Software Interface,0.6598,semantic,pending
+Hardware-Software Co-Design,Prof. Dr. rer. nat. Martin Schulz,Hardware Development,0.6388,semantic,pending
+Hardware-Software Co-Design,Prof. Dr.-Ing. habil. Alois-Christian Knoll,Embedded Software,0.6018,semantic,pending
+Hardware-Software Co-Design,Prof. Dr. Erika Covi,Design-Technology Co-Optimization (DTCO),0.5634,semantic,pending
+Hardware-Software Co-Design,Prof. Dr. Sebastian Steinhorst,Embedded Systems,0.5503,semantic,pending
+Hardware-Software Co-Design,Prof. Dr.-Ing. Georg Carle,System Architecture,0.5208,semantic,pending
+Healthcare Engineering,Prof. Dr.-Ing. Werner Hemmert,Biomedical Engineering,0.7584,semantic,pending
+Healthcare Engineering,Prof. Dr. rer. nat. Oliver Hayden,Medical Technologies,0.6671,semantic,pending
+High-Dimensional Approximation,Prof. Dr. Gero Friesecke,High-Dimensional Problems,0.7231,semantic,pending
+High-Dimensional Approximation,Prof. Dr. Clemens Thielen,Approximation Algorithms,0.6958,semantic,pending
+High-Dimensional Approximation,Prof. Dr. rer. nat. Susanne Albers,Approximation Algorithms,0.6958,semantic,pending
+High-Dimensional Approximation,Prof. Dr. Gero Friesecke,Approximation,0.5918,semantic,pending
+High-Performance Computing,Prof. Dr. Markus Götz,High-Performance Computing,1.0,exact,pending
+High-Performance Computing,Prof. Dr. Michael Georg-Bader,High-Performance Computing,1.0,exact,pending
+High-Performance Computing,Prof. Dr. rer. nat. Christian Mendl,High-Performance Computing,1.0,exact,pending
+High-Performance Computing,Prof. Dr. rer. nat. Hartwig Anzt,High-Performance Computing,1.0,exact,pending
+High-Performance Computing,Prof. Dr. rer. nat. Martin Schulz,High-Performance Computing,1.0,exact,pending
+High-Performance Computing,Prof. Dr. Eric Sonnendrücker,Scientific Computing,0.7018,semantic,pending
+High-Performance Computing,Prof. Dr. rer. nat. Martin Schulz,High-Performance Communication,0.6731,semantic,pending
+High-Performance Computing,Prof. Dr. Rüdiger Westermann,GPU Computing,0.6326,semantic,pending
+High-Performance Computing,Prof. Dr.-Ing. habil. Markus Becherer,Unconventional Computing,0.5972,semantic,pending
+High-Performance Computing,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,Computing Theory,0.5965,semantic,pending
+High-Performance Computing,Prof. Dr. Sebastian Werner,Distributed Computing,0.5836,semantic,pending
+High-Performance Computing,Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,Computer Systems,0.5644,semantic,pending
+High-Performance Computing,Prof. Dr. Markus Götz,Parallel Algorithms,0.5577,semantic,pending
+High-Performance Computing,Prof. Dr. rer. nat. Martin Schulz,Memory Systems,0.5335,semantic,pending
+High-Performance Computing,Prof. Dr. Robert König,Quantum Computing,0.5277,semantic,pending
+High-Performance Computing,Prof. Dr. phil. Tobias Vogl,Quantum Computing,0.5277,semantic,pending
+High-Performance Computing,Prof. Dr. rer. nat. Kai Müller,Quantum Computing,0.5277,semantic,pending
+High-Performance Computing,Prof. Dr. rer. nat. Martin Schulz,Quantum Computing,0.5277,semantic,pending
+High-Performance Computing,Prof. Dr. rer. nat. Oliver Junge,Computation,0.5092,semantic,pending
+High-Performance Computing,Prof. Dr. Sebastian Werner,Cloud Computing,0.5043,semantic,pending
+High-Performance Computing,Prof. Dr. rer. nat. Viktor Leis,Cloud Computing,0.5043,semantic,pending
+High-Performance Computing,Prof. Dr.-Ing. Jörg Ott,Cloud Computing,0.5043,semantic,pending
+High-Performance Computing,Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,Cloud Computing,0.5043,semantic,pending
+High-Performance Computing,Prof. Dr.-Ing. Georg Carle,Experimental Computer Science,0.5028,semantic,pending
+Human-Computer Interaction,Prof. Dr. Stephan Krusche,Human-Computer Interaction,1.0,exact,pending
+Human-Computer Interaction,Prof. Dr. Velvet Spors,Human-Computer Interaction,1.0,exact,pending
+Human-Computer Interaction,Prof. Dr. Cristina Piazza,Human-Machine Interfaces,0.7053,semantic,pending
+Human-Computer Interaction,Prof. Dr.-Ing. Sandra Hirche,Human-Machine Interaction,0.6274,semantic,pending
+Human-Computer Interaction,Prof. Dr. Bernhard Wolfrum,Brain-Computer Interfaces,0.5745,semantic,pending
+Human-Computer Interaction,Prof. Dr. Wilhelm Wimmer,Brain-Computer Interfaces,0.5745,semantic,pending
+Human-Computer Interaction,Prof. Dr. Stefan Wagner,Human Factors in Software Engineering,0.57,semantic,pending
+Human-Computer Interaction,Prof. Dr. Cristina Piazza,Human-Centered Design,0.5354,semantic,pending
+Human-Computer Interaction,Prof. Dr. Velvet Spors,Interaction Design,0.5123,semantic,pending
+Human-Machine Interaction,Prof. Dr.-Ing. Sandra Hirche,Human-Machine Interaction,1.0,exact,pending
+Human-Machine Interaction,Prof. Dr. Cristina Piazza,Human-Machine Interfaces,0.8315,semantic,pending
+Human-Machine Interaction,Prof. Dr. Cristina Piazza,Human-Robot Interaction,0.7869,semantic,pending
+Human-Machine Interaction,Prof. Dr. Stephan Krusche,Human-Computer Interaction,0.6274,semantic,pending
+Human-Machine Interaction,Prof. Dr. Velvet Spors,Human-Computer Interaction,0.6274,semantic,pending
+Human-Machine Interaction,Prof. Dr. Velvet Spors,Embodied Interaction,0.5698,semantic,pending
+Human-Machine Interaction,Prof. Dr. Velvet Spors,Interaction Design,0.5641,semantic,pending
+Human-Machine Interaction,Prof. Dr. Jürgen Pfeffer,Human-in-the-Loop,0.5466,semantic,pending
+Human-Machine Interaction,Prof. Dr. Cristina Piazza,Human-Centered Design,0.5385,semantic,pending
+Human-Machine Interaction,Prof. Dr.sc. ETH Zürich Angela Schöllig,Physical AI,0.5302,semantic,pending
+Human-Machine Interaction,Prof. Dr. Velvet Spors,Human-Nature Interaction,0.5281,semantic,pending
+Human-Machine Interaction,Prof. Chunyang Chen,Human-Centered AI,0.5122,semantic,pending
+Human-Machine Interaction,Prof. Dr. Jürgen Pfeffer,Human-Centered AI,0.5122,semantic,pending
+Human-Machine Interaction,Prof. Dr. Andrea Stocco,Robotics,0.5095,semantic,pending
+Human-Machine Interaction,Prof. Dr. Jürgen Pfeffer,AI and Human Agency,0.5095,semantic,pending
+Medical Imaging,Univ.-Prof. Dr. Daniel Rückert,Medical Image Computing,0.6522,semantic,pending
+Medical Imaging,Prof. Dr. Julia Schnabel,Computational Imaging,0.633,semantic,pending
+Medical Imaging,Prof. Dr. rer. nat. Oliver Hayden,Medical Technologies,0.6313,semantic,pending
+Medical Imaging,Prof. Dr. rer. nat. Florian Matthes,Digital Medicine,0.5966,semantic,pending
+Medical Imaging,Prof. Dr. rer. nat. Oliver Hayden,Microscopy,0.5889,semantic,pending
+Medical Imaging,Prof. Dr. Julia Schnabel,Intelligent Imaging,0.547,semantic,pending
+Medical Imaging,Prof. Dr.-Ing. Thomas Eibert,Microwave Imaging,0.5222,semantic,pending
+Medical Imaging,Prof. Dr.-Ing. Werner Hemmert,Biomedical Engineering,0.5201,semantic,pending
+Multimedia,Prof. Dr.-Ing. Jörg Ott,Multimedia Systems,0.7771,semantic,pending
+Multimedia,Prof. Dr.-Ing. Bernhard Seeber,Audio,0.6547,semantic,pending
+Multimedia,Prof. Dr. Stefan Wagner,Augmented Reality,0.5203,semantic,pending
+Multimedia,Prof. Dr. techn. Johanna Pirker,Augmented Reality,0.5203,semantic,pending
+Multimedia,Prof. Dr.-Ing. Antonia Wachter-Zeh,Communications,0.5193,semantic,pending
+Natural Language Processing,Prof. Dr. Alexander Fraser,Natural Language Processing,1.0,exact,pending
+Natural Language Processing,Prof. Dr. Jana Diesner,Natural Language Processing,1.0,exact,pending
+Natural Language Processing,Prof. Dr. Jürgen Pfeffer,Natural Language Processing,1.0,exact,pending
+Natural Language Processing,Prof. Dr. rer. nat. Florian Matthes,Natural Language Processing,1.0,exact,pending
+Natural Language Processing,Prof. Dr. Florian Zuleger,Programming Languages,0.5323,semantic,pending
+Natural Language Processing,Prof. Dr. Markus Götz,Machine Learning,0.5174,semantic,pending
+Natural Language Processing,Prof. Dr. Niki Kilbertus,Machine Learning,0.5174,semantic,pending
+Natural Language Processing,Prof. Dr. Ph.D. Debarghya Ghoshdastidar,Machine Learning,0.5174,semantic,pending
+Natural Language Processing,Prof. Dr. Stefanie Jegelka,Machine Learning,0.5174,semantic,pending
+Natural Language Processing,Prof. Dr. rer. nat. Felix Dietrich,Machine Learning,0.5174,semantic,pending
+Natural Language Processing,Prof. Dr. rer. nat. Stephan Günnemann,Machine Learning,0.5174,semantic,pending
+Natural Language Processing,Prof. Dr.-Ing. Wolfgang Utschick,Machine Learning,0.5174,semantic,pending
+Optimization,Prof. Dr. Martin Bichler,Optimization,1.0,exact,pending
+Optimization,Prof. Dr. rer. nat. Andreas Wiese,Optimization,1.0,exact,pending
+Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Optimization,1.0,exact,pending
+Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Optimization and Engineering,0.7817,semantic,pending
+Optimization,Prof. Dr. Clemens Thielen,Discrete Optimization,0.73,semantic,pending
+Optimization,Prof. Dr.-Ing. Wolfgang Kellerer,Resource Optimization,0.7265,semantic,pending
+Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Optimization and Machine Learning,0.6937,semantic,pending
+Optimization,Prof. Dr. rer. nat. Andreas Schulz,Combinatorial Optimization,0.6749,semantic,pending
+Optimization,Prof. Dr. Rudi Zagst,Financial Optimization,0.6539,semantic,pending
+Optimization,Prof. Dr. rer. nat. Andreas Schulz,Network Optimization,0.6231,semantic,pending
+Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Optimization under Uncertainty,0.6139,semantic,pending
+Optimization,Prof. Dr. rer. nat. Stefan Weltge,Linear Programming,0.5746,semantic,pending
+Optimization,Prof. Dr. Clemens Thielen,Multiobjective Optimization,0.5677,semantic,pending
+Optimization,Prof. Dr.-Ing. Maribel-Acosta Deibe,Query Optimization,0.5515,semantic,pending
+Optimization,Prof. Dr. rer. nat. Michael Ulbrich,Stochastic Optimization,0.5503,semantic,pending
+Optimization,Prof. Dr.-Ing. Wolfgang Kellerer,Performance Analysis,0.5339,semantic,pending
+Optimization,Prof. Dr. rer. nat. Andreas Wiese,Algorithms,0.5292,semantic,pending
+Optimization,Prof. Dr. rer. nat. Felix Dietrich,Algorithms,0.5292,semantic,pending
+Optimization,Prof. Dr. rer. nat. Susanne Albers,Algorithms,0.5292,semantic,pending
+Optimization,Prof. Dr. rer. nat. Oliver Junge,Computation,0.5195,semantic,pending
+Photonics,Prof. Dr.-Ing. Norbert Hanik,Photonics,1.0,exact,pending
+Photonics,Prof. Dr. rer. nat. Kai Müller,Quantum Photonics,0.8053,semantic,pending
+Photonics,Prof. Dr. phil. Tobias Vogl,Integrated Photonics,0.7648,semantic,pending
+Photonics,Prof. Dr. rer. nat. Kai Müller,Photonic Quantum Technologies,0.7465,semantic,pending
+Photonics,Prof. Dr.-Ing. Christian Jirauschek,Computational Photonics,0.6854,semantic,pending
+Photonics,Prof. Dr. rer. nat. Kai Müller,Nanophotonics,0.6815,semantic,pending
+Photonics,Prof. Dr. rer. nat. Kai Müller,Quantum Optics,0.6482,semantic,pending
+Photonics,Prof. Dr.-Ing. Thomas Eibert,Electromagnetics,0.5909,semantic,pending
+Photonics,Prof. Dr. rer. nat. Kai Müller,Quantum Light Sources,0.571,semantic,pending
+Photonics,Prof. Dr.-Ing. Amelie Hagelauer,Microelectronics,0.5656,semantic,pending
+Photonics,Prof. Dr.-Ing. Georg Sigl,Microelectronics,0.5656,semantic,pending
+Photonics,Prof. Dr. rer. nat. Kai Müller,Quantum Engineering,0.5634,semantic,pending
+Photonics,Prof. Dr.-Ing. Christian Jirauschek,Quantum Engineering,0.5634,semantic,pending
+Photonics,Prof. Dr.-Ing. Amelie Hagelauer,Electronics,0.5601,semantic,pending
+Photonics,Prof. Dr.-Ing. Norbert Hanik,Nonlinear Optics,0.5514,semantic,pending
+Photonics,Prof. Dr.-Ing. Norbert Hanik,Optical Communication Systems,0.5449,semantic,pending
+Photonics,Prof. Dr.-Ing. habil. Markus Becherer,Semiconductors,0.544,semantic,pending
+Photonics,Prof. Dr. rer. nat. Kai Müller,Quantum Light Detectors,0.5082,semantic,pending
+Physical AI,Prof. Dr.sc. ETH Zürich Angela Schöllig,Physical AI,1.0,exact,pending
+Physical AI,Prof. Dr.sc. ETH Zürich Angela Schöllig,Embodied AI,0.7193,semantic,pending
+Physical AI,Prof. Dr. Niki Kilbertus,Mechanistic AI,0.6947,semantic,pending
+Physical AI,Prof. Dr. Andrea Stocco,Robotics,0.633,semantic,pending
+Physical AI,Prof. Dr.-Ing. Sandra Hirche,AI-Based Control,0.617,semantic,pending
+Physical AI,Prof. Dr. Velvet Spors,Embodied Interaction,0.5785,semantic,pending
+Physical AI,Prof. Dr. Niki Kilbertus,AI for Science,0.5647,semantic,pending
+Physical AI,Prof. Dr. rer. nat. Stephan Günnemann,AI for Science,0.5647,semantic,pending
+Physical AI,Prof. Dr. Sebastian Steinhorst,Autonomous Systems,0.5513,semantic,pending
+Physical AI,Prof. Dr.-Ing. habil. Alois-Christian Knoll,Autonomous Systems,0.5513,semantic,pending
+Physical AI,Prof. Dr.-Ing. Sandra Hirche,Human-Machine Interaction,0.5302,semantic,pending
+Physical AI,Prof. Dr. Andrea Stocco,Artificial Intelligence,0.5223,semantic,pending
+Physical AI,Prof. Dr. Niki Kilbertus,Artificial Intelligence,0.5223,semantic,pending
+Physical AI,Prof. Dr. Stefan Bauer,Artificial Intelligence,0.5223,semantic,pending
+Physical AI,Prof. Dr. Stefanie Jegelka,Artificial Intelligence,0.5223,semantic,pending
+Physical AI,Prof. Dr. rer. nat. Stephan Günnemann,Artificial Intelligence,0.5223,semantic,pending
+Physical AI,Prof. Dr. techn. Johanna Pirker,Artificial Intelligence,0.5223,semantic,pending
+Physical AI,Prof. Dr.-Ing. Nils Thürey,Artificial Intelligence,0.5223,semantic,pending
+Physical AI,Prof. Dr. rer. nat. Florian Matthes,Legal AI,0.5221,semantic,pending
+Physical AI,Prof. Chunyang Chen,Human-Centered AI,0.5186,semantic,pending
+Physical AI,Prof. Dr. Jürgen Pfeffer,Human-Centered AI,0.5186,semantic,pending
+Physical AI,Prof. Dr. Cristina Piazza,Robotic Hands,0.5178,semantic,pending
+Physical AI,Prof. Dr. Stephan Krusche,Generative AI,0.5148,semantic,pending
+Physical AI,Prof. Dr. Jürgen Pfeffer,AI and Human Agency,0.5108,semantic,pending
+Physical AI,Prof. Dr.-Ing. habil. Alois-Christian Knoll,Humanoid Robotics,0.5094,semantic,pending
+Physical AI,Prof. Dr.sc. ETH Zürich Angela Schöllig,Humanoid Robotics,0.5094,semantic,pending
+Programming Languages,Prof. Dr. Florian Zuleger,Programming Languages,1.0,exact,pending
+Programming Languages,Prof. Dr. rer. nat. Martin Schulz,Programming Tools,0.6409,semantic,pending
+Programming Languages,Prof. Dr. Andrea Stocco,Software Engineering,0.6122,semantic,pending
+Programming Languages,Prof. Dr. Stephan Krusche,Software Engineering,0.6122,semantic,pending
+Programming Languages,Prof. Dr. Stephan Krusche,Programming Education,0.6011,semantic,pending
+Programming Languages,Prof. Dr. Reto Achermann,Operating Systems,0.5551,semantic,pending
+Programming Languages,Prof. Dr. Alexander Fraser,Natural Language Processing,0.5323,semantic,pending
+Programming Languages,Prof. Dr. Jana Diesner,Natural Language Processing,0.5323,semantic,pending
+Programming Languages,Prof. Dr. Jürgen Pfeffer,Natural Language Processing,0.5323,semantic,pending
+Programming Languages,Prof. Dr. rer. nat. Florian Matthes,Natural Language Processing,0.5323,semantic,pending
+Programming Languages,Prof. Dr.-Ing. Georg Carle,Experimental Computer Science,0.5319,semantic,pending
+Programming Languages,Prof. Dr. Florian Zuleger,Program Analysis,0.5158,semantic,pending
+Programming Languages,Prof. Dr. Stephan Krusche,Computer Science Education,0.5134,semantic,pending
+Programming Languages,Prof. Dr. rer. nat. Susanne Albers,Data Structures,0.5116,semantic,pending
+Programming Languages,Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,Computer Systems,0.51,semantic,pending
+Programming Languages,Prof. Dr. Florian Zuleger,Automata,0.5051,semantic,pending
+Programming Languages,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,Computing Theory,0.5023,semantic,pending
+Quantum Computing,Prof. Dr. Robert König,Quantum Computing,1.0,exact,pending
+Quantum Computing,Prof. Dr. phil. Tobias Vogl,Quantum Computing,1.0,exact,pending
+Quantum Computing,Prof. Dr. rer. nat. Kai Müller,Quantum Computing,1.0,exact,pending
+Quantum Computing,Prof. Dr. rer. nat. Martin Schulz,Quantum Computing,1.0,exact,pending
+Quantum Computing,Prof. Dr. Robert König,Quantum Algorithms,0.8361,semantic,pending
+Quantum Computing,Prof. Dr. phil. Tobias Vogl,Quantum Networks,0.7835,semantic,pending
+Quantum Computing,Prof. Dr.-Ing. Robert Wille,Quantum Software,0.7823,semantic,pending
+Quantum Computing,Prof. Dr. rer. nat. Kai Müller,Quantum Engineering,0.7779,semantic,pending
+Quantum Computing,Prof. Dr.-Ing. Christian Jirauschek,Quantum Engineering,0.7779,semantic,pending
+Quantum Computing,Prof. Dr. rer. nat. Martin Schulz,Quantum Systems,0.7358,semantic,pending
+Quantum Computing,Prof. Dr. Robert König,Quantum Information,0.7066,semantic,pending
+Quantum Computing,Prof. Dr.-Ing. Robert Wille,Quantum Compilers,0.7066,semantic,pending
+Quantum Computing,Prof. Dr.-Ing. Robert Wille,Hardware-Software Interface for Quantum Computers,0.7001,semantic,pending
+Quantum Computing,Prof. Dr. rer. nat. Kai Müller,Quantum Photonics,0.6829,semantic,pending
+Quantum Computing,Prof. Dr. phil. Tobias Vogl,Quantum Communication,0.6583,semantic,pending
+Quantum Computing,Prof. Dr. rer. nat. Kai Müller,Quantum Communication,0.6583,semantic,pending
+Quantum Computing,Prof. Dr. rer. nat. Kai Müller,Quantum Sensing,0.6457,semantic,pending
+Quantum Computing,Prof. Dr. rer. nat. Kai Müller,Quantum Optics,0.6407,semantic,pending
+Quantum Computing,Prof. Dr. rer. nat. Kai Müller,Photonic Quantum Technologies,0.594,semantic,pending
+Quantum Computing,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,Computing Theory,0.5863,semantic,pending
+Quantum Computing,Prof. Dr.-Ing. habil. Markus Becherer,Unconventional Computing,0.5709,semantic,pending
+Research Software Engineering,Prof. Dr. Michael Georg-Bader,Research Software Engineering,1.0,exact,pending
+Research Software Engineering,Prof. Dr. Andrea Stocco,Software Engineering,0.8014,semantic,pending
+Research Software Engineering,Prof. Dr. Stephan Krusche,Software Engineering,0.8014,semantic,pending
+Research Software Engineering,Prof. Dr. Stefan Wagner,Empirical Software Engineering,0.7673,semantic,pending
+Research Software Engineering,Prof. Dr. Stefan Wagner,Behavioral Software Engineering,0.5696,semantic,pending
+Research Software Engineering,Prof. Dr.-Ing. Maribel-Acosta Deibe,Data Engineering,0.5557,semantic,pending
+Research Software Engineering,Prof. Dr.-Ing. Georg Carle,Experimental Computer Science,0.5522,semantic,pending
+Research Software Engineering,Prof. Dr. Stefan Wagner,Human Factors in Software Engineering,0.5429,semantic,pending
+Research Software Engineering,Prof. Dr. Stefan Wagner,Software Engineering for AI-Based Systems,0.5351,semantic,pending
+Research Software Engineering,Prof. Dr. Florian Zuleger,Program Analysis,0.5158,semantic,pending
+Research Software Engineering,Prof. Dr. Stefan Wagner,AI-Augmented Software Engineering,0.5112,semantic,pending
+Research Software Engineering,Prof. Dr.-Ing. habil. Alois-Christian Knoll,Development Processes,0.5075,semantic,pending
+Research Software Engineering,Prof. Dr. Stefan Wagner,Software Quality,0.506,semantic,pending
+Sensors,Prof. Dr.-Ing. Benjamin Nuß,Sensors,1.0,exact,pending
+Sensors,Prof. Dr.-Ing. Can Dincer,Sensors,1.0,exact,pending
+Sensors,Prof. Dr.-Ing. habil. Markus Becherer,Sensors,1.0,exact,pending
+Sensors,Prof. Dr.-Ing. Benjamin Nuß,Sensing,0.7564,semantic,pending
+Sensors,Prof. Dr.-Ing. Jia Chen,Environmental Sensing,0.6449,semantic,pending
+Sensors,Prof. Dr. rer. nat. Oliver Hayden,Wearables,0.5609,semantic,pending
+Sensors,Prof. Dr.-Ing. Can Dincer,Wearables,0.5609,semantic,pending
+Sensors,Prof. Dr. Andrea Stocco,Robotics,0.5213,semantic,pending
+Sensors,Prof. Dr.-Ing. Amelie Hagelauer,Electronics,0.5195,semantic,pending
+Sensors,Prof. Dr. Sebastian Steinhorst,Embedded Systems,0.518,semantic,pending
+Sensors,Prof. Dr.-Ing. Jörg Ott,Mobile Systems,0.5101,semantic,pending
+Sensors,Univ.-Prof. Dr. Daniel Rückert,Computer Vision,0.5013,semantic,pending
+Societal Computing,Prof. Dr. rer. nat. Ali Sunyaev,Socio-Technical Systems,0.6542,semantic,pending
+Societal Computing,Prof. Dr. Felix Brandt,Computational Social Choice,0.6351,semantic,pending
+Societal Computing,Prof. Dr. Jana Diesner,Computational Social Science,0.6306,semantic,pending
+Societal Computing,Prof. Dr. Jürgen Pfeffer,Digital Public Sphere,0.5832,semantic,pending
+Societal Computing,Prof. Dr. Jana Diesner,Responsible Computing,0.5803,semantic,pending
+Societal Computing,Prof. Dr. Cristina Piazza,Human-Centered Design,0.5618,semantic,pending
+Societal Computing,Prof. Dr. Jürgen Pfeffer,Algorithmic Governance,0.558,semantic,pending
+Societal Computing,Prof. Dr. Jürgen Pfeffer,Online Communities,0.5487,semantic,pending
+Societal Computing,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,Computing Theory,0.5354,semantic,pending
+Societal Computing,Prof. Dr. Jürgen Pfeffer,Human-in-the-Loop,0.5337,semantic,pending
+Societal Computing,Prof. Dr. Jürgen Pfeffer,Digital Democracy,0.5042,semantic,pending
+Stochastic Processes,Prof. Dr. Christian Kühn,Stochastic Dynamics,0.796,semantic,pending
+Stochastic Processes,Prof. Dr. rer. nat. Johannes Zimmer,Stochastic Models,0.7751,semantic,pending
+Stochastic Processes,Prof. Dr. Silke Rolles,Processes in Random Environment,0.6824,semantic,pending
+Stochastic Processes,Prof. Dr. rer. nat. Matthias Scherer,Stochastic Order,0.6124,semantic,pending
+Stochastic Processes,Prof. Dr. rer. nat. Michael Ulbrich,Stochastic Optimization,0.5743,semantic,pending
+Stochastic Processes,Prof. Dr. Silke Rolles,Processes with Reinforcement,0.5166,semantic,pending
+Stochastic Processes,Prof. Dr. rer. nat. Johannes Zimmer,Randomness,0.5023,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,Computing Theory,0.8251,semantic,pending
+Theoretical Computer Science,Prof. Dr.-Ing. Georg Carle,Experimental Computer Science,0.6964,semantic,pending
+Theoretical Computer Science,Prof. Dr. Eric Sonnendrücker,Scientific Computing,0.6117,semantic,pending
+Theoretical Computer Science,Prof. Dr. Andrea Stocco,Software Engineering,0.6062,semantic,pending
+Theoretical Computer Science,Prof. Dr. Stephan Krusche,Software Engineering,0.6062,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Oliver Junge,Computation,0.5891,semantic,pending
+Theoretical Computer Science,Prof. Dr. Stephan Krusche,Computer Science Education,0.5667,semantic,pending
+Theoretical Computer Science,Prof. Dr.-Ing. habil. Markus Becherer,Unconventional Computing,0.5554,semantic,pending
+Theoretical Computer Science,Prof. Dr. Florian Zuleger,Programming Languages,0.5495,semantic,pending
+Theoretical Computer Science,Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,Computer Systems,0.5469,semantic,pending
+Theoretical Computer Science,Prof. Dr.-Ing. Maribel-Acosta Deibe,Data Engineering,0.5413,semantic,pending
+Theoretical Computer Science,Prof. Dr. Markus Götz,High-Performance Computing,0.54,semantic,pending
+Theoretical Computer Science,Prof. Dr. Michael Georg-Bader,High-Performance Computing,0.54,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Christian Mendl,High-Performance Computing,0.54,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Hartwig Anzt,High-Performance Computing,0.54,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Martin Schulz,High-Performance Computing,0.54,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Andreas Wiese,Algorithms,0.5389,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Felix Dietrich,Algorithms,0.5389,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Susanne Albers,Algorithms,0.5389,semantic,pending
+Theoretical Computer Science,Prof. Dr. Florian Zuleger,Program Analysis,0.5374,semantic,pending
+Theoretical Computer Science,Prof. Dr. rer. nat. Hartwig Anzt,Algorithm Engineering,0.5253,semantic,pending
+Theoretical Computer Science,Prof. Ph.D. Stephen Kobourov,Algorithm Engineering,0.5253,semantic,pending
+Theoretical Computer Science,Prof. Dr. Lorenz Panny,Coding Theory,0.5122,semantic,pending
+Theoretical Computer Science,Prof. Dr.sc. tech. Gerhard Kramer,Coding Theory,0.5122,semantic,pending
+Translational Medicine,Prof. Dr. rer. nat. Oliver Hayden,Therapeutics,0.5814,semantic,pending
+Translational Medicine,Prof. Dr. rer. nat. habil. Nina Gantert,Cancer Research,0.5293,semantic,pending
+Uncertainty Quantification,Prof. Dr. rer. nat. Elisabeth Ullmann,Uncertainty Analysis,0.8729,semantic,pending
+Uncertainty Quantification,Prof. Dr. rer. nat. Elisabeth Ullmann,Uncertainty Propagation,0.6916,semantic,pending
+Uncertainty Quantification,Prof. Dr. rer. nat. Michael Ulbrich,Optimization under Uncertainty,0.5665,semantic,pending
+Uncertainty Quantification,Prof. Dr. rer. nat. Elisabeth Ullmann,Reliability Analysis,0.5066,semantic,pending
+Wearables,Prof. Dr. rer. nat. Oliver Hayden,Wearables,1.0,exact,pending
+Wearables,Prof. Dr.-Ing. Can Dincer,Wearables,1.0,exact,pending
+Wearables,Prof. Dr.-Ing. Bernhard Seeber,Hearing Devices,0.5697,semantic,pending
+Wearables,Prof. Dr.-Ing. Benjamin Nuß,Sensors,0.5609,semantic,pending
+Wearables,Prof. Dr.-Ing. Can Dincer,Sensors,0.5609,semantic,pending
+Wearables,Prof. Dr.-Ing. habil. Markus Becherer,Sensors,0.5609,semantic,pending

@@ -1,0 +1,1768 @@
+[
+  {
+    "cluster_id": "C001",
+    "name": "Artificial Intelligence",
+    "keywords": [
+      "AI Alignment",
+      "AI Governance",
+      "AI and Democracy",
+      "AI and Human Agency",
+      "AI for Medicine",
+      "AI for Science",
+      "AI-Based Control",
+      "Adaptive Learning",
+      "Ai Governance",
+      "Algorithmic Governance",
+      "Applied Machine Learning",
+      "Artificial Intelligence",
+      "Automata",
+      "Automated Feedback",
+      "Deep Learning",
+      "Enterprise AI",
+      "Learning Control",
+      "Legal AI",
+      "Machine Learning",
+      "Mechanistic AI",
+      "Natural Language Processing",
+      "Neural Networks",
+      "Online Algorithms",
+      "Online Learning",
+      "Personalized Learning",
+      "Physical AI",
+      "Scientific Machine Learning",
+      "Trustworthy AI"
+    ],
+    "professors": [
+      "Prof. Dr. Alexander Fraser",
+      "Prof. Dr. Andrea Stocco",
+      "Prof. Dr. Florian Zuleger",
+      "Prof. Dr. Jana Diesner",
+      "Prof. Dr. Jürgen Pfeffer",
+      "Prof. Dr. Markus Götz",
+      "Prof. Dr. Martin Bichler",
+      "Prof. Dr. Niki Kilbertus",
+      "Prof. Dr. Ph.D. Debarghya Ghoshdastidar",
+      "Prof. Dr. Stefan Bauer",
+      "Prof. Dr. Stefanie Jegelka",
+      "Prof. Dr. Stephan Krusche",
+      "Prof. Dr. rer. nat. Ali Sunyaev",
+      "Prof. Dr. rer. nat. Felix Dietrich",
+      "Prof. Dr. rer. nat. Florian Matthes",
+      "Prof. Dr. rer. nat. Luise Pufahl",
+      "Prof. Dr. rer. nat. Stephan Günnemann",
+      "Prof. Dr. rer. nat. Susanne Albers",
+      "Prof. Dr. techn. Johanna Pirker",
+      "Prof. Dr.-Ing. Nils Thürey",
+      "Prof. Dr.-Ing. Sandra Hirche",
+      "Prof. Dr.-Ing. Wolfgang Utschick",
+      "Prof. Dr.sc. ETH Zürich Angela Schöllig",
+      "Univ.-Prof. Dr. Daniel Rückert"
+    ],
+    "keyword_count": 28,
+    "professor_count": 24,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C002",
+    "name": "Quantum Engineering",
+    "keywords": [
+      "Computational Photonics",
+      "Disordered Quantum Systems",
+      "Hardware-Software Interface for Quantum Computers",
+      "Integrated Photonics",
+      "Interacting Particle Systems",
+      "Many-Body Quantum Physics",
+      "Many-Body Quantum Systems",
+      "Nanophotonics",
+      "Photonic Quantum Technologies",
+      "Photonics",
+      "Post-Quantum Cryptography",
+      "Quantum Algorithms",
+      "Quantum Communication",
+      "Quantum Compilers",
+      "Quantum Computing",
+      "Quantum Engineering",
+      "Quantum Field Theory",
+      "Quantum Information",
+      "Quantum Light Detectors",
+      "Quantum Light Sources",
+      "Quantum Networks",
+      "Quantum Optics",
+      "Quantum Photonics",
+      "Quantum Sensing",
+      "Quantum Software",
+      "Quantum Systems",
+      "Single-Photon Detectors",
+      "String Theory"
+    ],
+    "professors": [
+      "Prof. Dr. Lorenz Panny",
+      "Prof. Dr. Robert König",
+      "Prof. Dr. Simone Warzel",
+      "Prof. Dr. phil. Tobias Vogl",
+      "Prof. Dr. rer. nat. Johannes Zimmer",
+      "Prof. Dr. rer. nat. Kai Müller",
+      "Prof. Dr. rer. nat. Martin Schulz",
+      "Prof. Dr. rer. nat. Murad Alim",
+      "Prof. Dr.-Ing. Christian Jirauschek",
+      "Prof. Dr.-Ing. Norbert Hanik",
+      "Prof. Dr.-Ing. Robert Wille"
+    ],
+    "keyword_count": 28,
+    "professor_count": 11,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C003",
+    "name": "Communication Networks",
+    "keywords": [
+      "Cellular Networking",
+      "Coding Theory",
+      "Communication Engineering",
+      "Communication Networks",
+      "Communication Theory",
+      "Communications",
+      "Digital Twins for Mobility",
+      "Information Theory",
+      "Internet",
+      "Internet Performance Measurements and Modeling",
+      "Internet Technologies",
+      "Mobile Networks",
+      "Mobile Systems",
+      "Mobility Models",
+      "Network Analysis",
+      "Network Architectures",
+      "Network Flows",
+      "Network Science",
+      "Network Visualization",
+      "Protocol Design",
+      "Real-Time Protocols",
+      "Transport Protocols",
+      "Web Science",
+      "Wireless Communications"
+    ],
+    "professors": [
+      "Prof. Dr. Christian Kühn",
+      "Prof. Dr. Jana Diesner",
+      "Prof. Dr. Jürgen Pfeffer",
+      "Prof. Dr. Lorenz Panny",
+      "Prof. Dr. Sebastian Steinhorst",
+      "Prof. Dr. rer. nat. Andreas Schulz",
+      "Prof. Dr. rer. nat. Dr.-Ing. Holger Boche",
+      "Prof. Dr.-Ing. Antonia Wachter-Zeh",
+      "Prof. Dr.-Ing. Jörg Ott",
+      "Prof. Dr.-Ing. Wolfgang Kellerer",
+      "Prof. Dr.-Ing. Wolfgang Utschick",
+      "Prof. Dr.-Ing. habil. Alois-Christian Knoll",
+      "Prof. Dr.sc. tech. Gerhard Kramer",
+      "Prof. Ph.D. Stephen Kobourov"
+    ],
+    "keyword_count": 24,
+    "professor_count": 14,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C004",
+    "name": "Microelectronics",
+    "keywords": [
+      "Additive Manufacturing",
+      "Bioelectronics",
+      "Biomaterials",
+      "Biomedical Engineering",
+      "Biomicrofluidics",
+      "Chip Design",
+      "Electronics",
+      "Fabrication Technology",
+      "Flow Lithography",
+      "Lab-on-a-Chip",
+      "Medical Technologies",
+      "Micro- and Nanofabrication",
+      "Microelectrodes",
+      "Microelectronics",
+      "Microfluidics",
+      "Nanofabrication",
+      "Nanomedicine",
+      "Neuroelectronics",
+      "Neuroengineering",
+      "Neurotechnology",
+      "Organ-On-Chip Technologies",
+      "Semiconductors"
+    ],
+    "professors": [
+      "Prof. Dr. Bernhard Wolfrum",
+      "Prof. Dr. Cristina Piazza",
+      "Prof. Dr. Ghulam Destgeer",
+      "Prof. Dr. Kristen Kozielski",
+      "Prof. Dr. rer. nat. Kai Müller",
+      "Prof. Dr. rer. nat. Oliver Hayden",
+      "Prof. Dr.-Ing. Amelie Hagelauer",
+      "Prof. Dr.-Ing. Georg Sigl",
+      "Prof. Dr.-Ing. Werner Hemmert",
+      "Prof. Dr.-Ing. habil. Markus Becherer"
+    ],
+    "keyword_count": 22,
+    "professor_count": 10,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C005",
+    "name": "Distributed Systems",
+    "keywords": [
+      "Blockchain",
+      "Complex Systems",
+      "Computer Systems",
+      "Control Systems",
+      "Cyber-Physical Systems",
+      "Decentralized Information Systems",
+      "Distributed Algorithms",
+      "Distributed Computing",
+      "Distributed Ledger Technology",
+      "Distributed Systems",
+      "Dynamical Systems",
+      "Energy Systems",
+      "Fault Tolerance",
+      "Information Systems",
+      "Multimedia Systems",
+      "Networked Systems",
+      "Operating Systems",
+      "Socio-Technical Systems",
+      "System Architecture",
+      "Systems",
+      "Traffic Systems"
+    ],
+    "professors": [
+      "Prof. Dr. Amr Alanwar",
+      "Prof. Dr. Christian Kühn",
+      "Prof. Dr. Markus Götz",
+      "Prof. Dr. Niki Kilbertus",
+      "Prof. Dr. Reto Achermann",
+      "Prof. Dr. Robert König",
+      "Prof. Dr. Sebastian Steinhorst",
+      "Prof. Dr. Sebastian Werner",
+      "Prof. Dr. rer. nat. Ali Sunyaev",
+      "Prof. Dr. rer. nat. Felix Dietrich",
+      "Prof. Dr. rer. nat. Florian Matthes",
+      "Prof. Dr. rer. nat. Johannes Zimmer",
+      "Prof. Dr. rer. nat. Martin Schulz",
+      "Prof. Dr. rer. nat. Oliver Junge",
+      "Prof. Dr. rer. nat. Viktor Leis",
+      "Prof. Dr.-Ing. Georg Carle",
+      "Prof. Dr.-Ing. Jörg Ott",
+      "Prof. Dr.-Ing. Sandra Hirche",
+      "Prof. Dr.-Ing. habil. Alois-Christian Knoll",
+      "Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska",
+      "Prof. Francisco-Javier Esparza-Estaun"
+    ],
+    "keyword_count": 21,
+    "professor_count": 21,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C006",
+    "name": "Algorithms",
+    "keywords": [
+      "Algorithm Engineering",
+      "Algorithmic Algebra",
+      "Algorithmic Graph Theory",
+      "Algorithms",
+      "Computation",
+      "Computing Theory",
+      "Cryptanalysis",
+      "Cryptography",
+      "Experimental Computer Science",
+      "GPU Computing",
+      "Graph Algorithms",
+      "High-Performance Communication",
+      "High-Performance Computing",
+      "Parallel Algorithms",
+      "Parallel Programming Models",
+      "Scientific Computing",
+      "Unconventional Computing"
+    ],
+    "professors": [
+      "Prof. Dr. Eric Sonnendrücker",
+      "Prof. Dr. Lorenz Panny",
+      "Prof. Dr. Markus Götz",
+      "Prof. Dr. Michael Georg-Bader",
+      "Prof. Dr. Rüdiger Westermann",
+      "Prof. Dr. rer. nat. Andreas Schulz",
+      "Prof. Dr. rer. nat. Andreas Wiese",
+      "Prof. Dr. rer. nat. Christian Mendl",
+      "Prof. Dr. rer. nat. Dr.-Ing. Holger Boche",
+      "Prof. Dr. rer. nat. Felix Dietrich",
+      "Prof. Dr. rer. nat. Hartwig Anzt",
+      "Prof. Dr. rer. nat. Martin Schulz",
+      "Prof. Dr. rer. nat. Oliver Junge",
+      "Prof. Dr. rer. nat. Susanne Albers",
+      "Prof. Dr. rer. nat. habil. Gregor Kemper",
+      "Prof. Dr.-Ing. Georg Carle",
+      "Prof. Dr.-Ing. Georg Sigl",
+      "Prof. Dr.-Ing. habil. Markus Becherer",
+      "Prof. Ph.D. Stephen Kobourov"
+    ],
+    "keyword_count": 17,
+    "professor_count": 19,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C007",
+    "name": "Discrete Optimization",
+    "keywords": [
+      "Combinatorial Optimization",
+      "Discrete Optimization",
+      "Dynamic Investment Strategies",
+      "Financial Optimization",
+      "Integer Programming",
+      "Linear Programming",
+      "Mathematical Finance",
+      "Multiobjective Optimization",
+      "Network Optimization",
+      "Optimization",
+      "Optimization and Engineering",
+      "Optimization and Machine Learning",
+      "PDE-Constrained Optimization",
+      "Query Optimization",
+      "Resource Management",
+      "Resource Optimization",
+      "Topology Optimization"
+    ],
+    "professors": [
+      "Prof. Dr. Clemens Thielen",
+      "Prof. Dr. Martin Bichler",
+      "Prof. Dr. Reto Achermann",
+      "Prof. Dr. Rudi Zagst",
+      "Prof. Dr. Rüdiger Westermann",
+      "Prof. Dr. rer. nat. Andreas Schulz",
+      "Prof. Dr. rer. nat. Andreas Wiese",
+      "Prof. Dr. rer. nat. Michael Ulbrich",
+      "Prof. Dr. rer. nat. Stefan Weltge",
+      "Prof. Dr.-Ing. Maribel-Acosta Deibe",
+      "Prof. Dr.-Ing. Wolfgang Kellerer"
+    ],
+    "keyword_count": 17,
+    "professor_count": 11,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C008",
+    "name": "Robotics",
+    "keywords": [
+      "Autonomous Driving",
+      "Autonomous Robotics",
+      "Autonomous Systems",
+      "Embodied AI",
+      "Embodied Interaction",
+      "Grasping and Manipulation",
+      "Humanoid Robotics",
+      "Loco-Manipulation",
+      "Microrobotics",
+      "Robot Foundation Models",
+      "Robotic Hands",
+      "Robotics",
+      "Semi-Autonomous Robotics",
+      "Soft Robotics"
+    ],
+    "professors": [
+      "Prof. Dr. Andrea Stocco",
+      "Prof. Dr. Cristina Piazza",
+      "Prof. Dr. Ghulam Destgeer",
+      "Prof. Dr. Sebastian Steinhorst",
+      "Prof. Dr. Velvet Spors",
+      "Prof. Dr.-Ing. Eckehard Steinbach",
+      "Prof. Dr.-Ing. Sandra Hirche",
+      "Prof. Dr.-Ing. habil. Alois-Christian Knoll",
+      "Prof. Dr.sc. ETH Zürich Angela Schöllig"
+    ],
+    "keyword_count": 14,
+    "professor_count": 9,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C009",
+    "name": "Human-Machine Interaction",
+    "keywords": [
+      "Affective Technology",
+      "Human Psychophysics",
+      "Human-Centered AI",
+      "Human-Centered Design",
+      "Human-Computer Interaction",
+      "Human-Machine Interaction",
+      "Human-Machine Interfaces",
+      "Human-Nature Interaction",
+      "Human-Robot Interaction",
+      "Human-in-the-Loop",
+      "Interaction Design",
+      "Perception-Cognition-Action Loop (Sense-Think-Act)"
+    ],
+    "professors": [
+      "Prof. Chunyang Chen",
+      "Prof. Dr. Cristina Piazza",
+      "Prof. Dr. Jürgen Pfeffer",
+      "Prof. Dr. Stephan Krusche",
+      "Prof. Dr. Velvet Spors",
+      "Prof. Dr.-Ing. Bernhard Seeber",
+      "Prof. Dr.-Ing. Eckehard Steinbach",
+      "Prof. Dr.-Ing. Sandra Hirche"
+    ],
+    "keyword_count": 12,
+    "professor_count": 8,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C010",
+    "name": "Computer Graphics",
+    "keywords": [
+      "3D Vision",
+      "Augmented Reality",
+      "Computational Imaging",
+      "Computer Graphics",
+      "Computer Vision",
+      "Information Visualization",
+      "Intelligent Imaging",
+      "Mathematical Visualization",
+      "Medical Image Computing",
+      "Real-Time Graphics",
+      "Visual Data Understanding"
+    ],
+    "professors": [
+      "Prof. Dr. Julia Schnabel",
+      "Prof. Dr. Ph.D. Angela Dai",
+      "Prof. Dr. Rüdiger Westermann",
+      "Prof. Dr. Stefan Wagner",
+      "Prof. Dr. rer. nat. habil. Tim-Nikolai Hoffmann",
+      "Prof. Dr. techn. Johanna Pirker",
+      "Prof. Ph.D. Stephen Kobourov",
+      "Univ.-Prof. Dr. Daniel Rückert"
+    ],
+    "keyword_count": 11,
+    "professor_count": 8,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C011",
+    "name": "Software Engineering",
+    "keywords": [
+      "AI-Augmented Software Engineering",
+      "Behavioral Software Engineering",
+      "DevOps",
+      "Development Processes",
+      "Empirical Software Engineering",
+      "Enterprise Architecture Management",
+      "Human Factors in Software Engineering",
+      "Quality-Driven Software Architecture Engineering",
+      "Research Software Engineering",
+      "Software Engineering",
+      "Software Engineering for AI-Based Systems"
+    ],
+    "professors": [
+      "Prof. Dr. Andrea Stocco",
+      "Prof. Dr. Michael Georg-Bader",
+      "Prof. Dr. Sebastian Werner",
+      "Prof. Dr. Stefan Wagner",
+      "Prof. Dr. Stephan Krusche",
+      "Prof. Dr. rer. nat. Florian Matthes",
+      "Prof. Dr. rer. nat. Luise Pufahl",
+      "Prof. Dr.-Ing. Georg Carle",
+      "Prof. Dr.-Ing. habil. Alois-Christian Knoll"
+    ],
+    "keyword_count": 11,
+    "professor_count": 9,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C012",
+    "name": "Programming Education",
+    "keywords": [
+      "Artificial Intelligence in Education",
+      "Computer Science Education",
+      "Educational Technology",
+      "Intelligent Tutoring Systems",
+      "Learning Analytics",
+      "Learning Management Systems",
+      "Programming Education",
+      "Programming Languages",
+      "Programming Tools",
+      "Technology-Enhanced Learning"
+    ],
+    "professors": [
+      "Prof. Dr. Florian Zuleger",
+      "Prof. Dr. Stephan Krusche",
+      "Prof. Dr. rer. nat. Martin Schulz"
+    ],
+    "keyword_count": 10,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C013",
+    "name": "Process Science",
+    "keywords": [
+      "Business Process Management",
+      "Operations Research",
+      "Performance Analysis",
+      "Process Intelligence",
+      "Process Mining",
+      "Process Monitoring",
+      "Process Science",
+      "Process Technology",
+      "Processes with Reinforcement",
+      "Program Analysis"
+    ],
+    "professors": [
+      "Prof. Dr. Clemens Thielen",
+      "Prof. Dr. Florian Zuleger",
+      "Prof. Dr. Martin Bichler",
+      "Prof. Dr. Silke Rolles",
+      "Prof. Dr. rer. nat. Andreas Wiese",
+      "Prof. Dr. rer. nat. Luise Pufahl",
+      "Prof. Dr. rer. nat. Stefanie Rinderle-Ma",
+      "Prof. Dr.-Ing. Wolfgang Kellerer"
+    ],
+    "keyword_count": 10,
+    "professor_count": 8,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C014",
+    "name": "Audiology",
+    "keywords": [
+      "Acoustics",
+      "Audio",
+      "Audiology",
+      "Auditory Scene Analysis",
+      "Hearing",
+      "Hearing Devices",
+      "Hearing Research",
+      "Room Acoustics",
+      "Tinnitus"
+    ],
+    "professors": [
+      "Prof. Dr. Wilhelm Wimmer",
+      "Prof. Dr.-Ing. Bernhard Seeber"
+    ],
+    "keyword_count": 9,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C015",
+    "name": "Computational Social Science",
+    "keywords": [
+      "Algorithmic Bias",
+      "Computational Social Choice",
+      "Computational Social Science",
+      "Digital Democracy",
+      "Digital Public Sphere",
+      "Online Communities",
+      "Opinion Dynamics",
+      "Political Polarization",
+      "Social Bots"
+    ],
+    "professors": [
+      "Prof. Dr. Felix Brandt",
+      "Prof. Dr. Jana Diesner",
+      "Prof. Dr. Johannes Müller",
+      "Prof. Dr. Jürgen Pfeffer"
+    ],
+    "keyword_count": 9,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C016",
+    "name": "Numerical Modeling",
+    "keywords": [
+      "Approximation",
+      "Approximation Algorithms",
+      "Atmospheric Modeling",
+      "Computational Fluid Dynamics",
+      "Computational Modeling",
+      "Numerical Algorithms for Partial Differential Equations",
+      "Numerical Analysis",
+      "Numerical Methods",
+      "Numerical Modeling"
+    ],
+    "professors": [
+      "Prof. Dr. Clemens Thielen",
+      "Prof. Dr. Eric Sonnendrücker",
+      "Prof. Dr. Gero Friesecke",
+      "Prof. Dr. Julia Schnabel",
+      "Prof. Dr. rer. nat. Barbara Wohlmuth",
+      "Prof. Dr. rer. nat. Christian Mendl",
+      "Prof. Dr. rer. nat. Felix Dietrich",
+      "Prof. Dr. rer. nat. Michael Ulbrich",
+      "Prof. Dr. rer. nat. Oliver Junge",
+      "Prof. Dr. rer. nat. Susanne Albers",
+      "Prof. Dr.-Ing. Jia Chen",
+      "Prof. Dr.-Ing. Nils Thürey",
+      "Prof. Dr.-Ing. Thomas Eibert"
+    ],
+    "keyword_count": 9,
+    "professor_count": 13,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C017",
+    "name": "Generative Modeling",
+    "keywords": [
+      "Automatic Synthesis",
+      "Generative AI",
+      "Generative Modeling",
+      "Generative Models",
+      "Hybrid Models",
+      "Language Models",
+      "Large Language Models",
+      "Model Theory",
+      "Modeling"
+    ],
+    "professors": [
+      "Prof. Dr. Alexander Fraser",
+      "Prof. Dr. Stefan Bauer",
+      "Prof. Dr. Stephan Krusche",
+      "Prof. Dr. rer. nat. Christian Liedtke",
+      "Prof. Dr. rer. nat. Christina Kuttler",
+      "Prof. Dr.-Ing. Wolfgang Utschick",
+      "Prof. Francisco-Javier Esparza-Estaun"
+    ],
+    "keyword_count": 9,
+    "professor_count": 7,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C018",
+    "name": "Security",
+    "keywords": [
+      "Cyber Risk",
+      "Cybersecurity",
+      "Information Privacy",
+      "Online Child Safety",
+      "Privacy",
+      "Privacy-Enhancing Technologies",
+      "Safety",
+      "Secure Infrastructure Operation",
+      "Security"
+    ],
+    "professors": [
+      "Prof. Dr. Jürgen Pfeffer",
+      "Prof. Dr. Sebastian Steinhorst",
+      "Prof. Dr. rer. nat. Ali Sunyaev",
+      "Prof. Dr. rer. nat. Florian Matthes",
+      "Prof. Dr. rer. nat. Matthias Scherer",
+      "Prof. Dr. rer. nat. Stephan Günnemann",
+      "Prof. Dr.-Ing. Georg Carle",
+      "Prof. Dr.-Ing. Georg Sigl",
+      "Prof. Dr.-Ing. Jörg Ott"
+    ],
+    "keyword_count": 9,
+    "professor_count": 9,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C019",
+    "name": "Embedded Software",
+    "keywords": [
+      "Automotive Software",
+      "Device Prototypes",
+      "Embedded Software",
+      "Embedded Systems",
+      "Hardware Development",
+      "Hardware-Software Co-Design",
+      "Hardware-Software Interface",
+      "Responsible Computing"
+    ],
+    "professors": [
+      "Prof. Dr. Jana Diesner",
+      "Prof. Dr. Reto Achermann",
+      "Prof. Dr. Sebastian Steinhorst",
+      "Prof. Dr. Stefan Wagner",
+      "Prof. Dr. rer. nat. Martin Schulz",
+      "Prof. Dr.-Ing. habil. Alois-Christian Knoll",
+      "Prof. Dr.-Ing. habil. Markus Becherer",
+      "Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska"
+    ],
+    "keyword_count": 8,
+    "professor_count": 8,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C020",
+    "name": "In Vitro Diagnostics",
+    "keywords": [
+      "Biomarkers",
+      "Diagnostics",
+      "In Vitro Cell Tests",
+      "In Vitro Diagnostics",
+      "In Vivo Diagnostics",
+      "Non-Destructive Testing",
+      "Paper Diagnostics",
+      "Point-Of-Care Diagnostics"
+    ],
+    "professors": [
+      "Prof. Dr. Ghulam Destgeer",
+      "Prof. Dr. rer. nat. Oliver Hayden",
+      "Prof. Dr.-Ing. Bernhard Seeber",
+      "Prof. Dr.-Ing. Can Dincer"
+    ],
+    "keyword_count": 8,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C021",
+    "name": "Stochastic Dynamics",
+    "keywords": [
+      "Dynamic Stochastic Optimization",
+      "Processes in Random Environment",
+      "Random Matrices",
+      "Randomness",
+      "Stochastic Dynamics",
+      "Stochastic Models",
+      "Stochastic Optimization",
+      "Stochastic Order"
+    ],
+    "professors": [
+      "Prof. Dr. Christian Kühn",
+      "Prof. Dr. Rudi Zagst",
+      "Prof. Dr. Silke Rolles",
+      "Prof. Dr. rer. nat. Johannes Zimmer",
+      "Prof. Dr. rer. nat. Matthias Scherer",
+      "Prof. Dr. rer. nat. Michael Ulbrich",
+      "Prof. Dr. rer. nat. habil. Folkmar Bornemann"
+    ],
+    "keyword_count": 8,
+    "professor_count": 7,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C022",
+    "name": "Antennas",
+    "keywords": [
+      "Antenna Measurements",
+      "Antennas",
+      "Microwave",
+      "Microwave Imaging",
+      "Radar",
+      "Radar Algorithms",
+      "Radio Frequency"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Amelie Hagelauer",
+      "Prof. Dr.-Ing. Benjamin Nuß",
+      "Prof. Dr.-Ing. Thomas Eibert",
+      "Prof. Dr.-Ing. Wolfgang Utschick"
+    ],
+    "keyword_count": 7,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C023",
+    "name": "Formal Verification",
+    "keywords": [
+      "Applied Formal Methods",
+      "Automated Verification",
+      "Formal Methods",
+      "Formal Verification",
+      "Lean Theorem Prover",
+      "Model Checking",
+      "System Software Verification"
+    ],
+    "professors": [
+      "Prof. Dr. Florian Zuleger",
+      "Prof. Dr. Reto Achermann",
+      "Prof. Dr. rer. nat. Christian Liedtke",
+      "Prof. Francisco-Javier Esparza-Estaun"
+    ],
+    "keyword_count": 7,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C024",
+    "name": "Bioinformatics",
+    "keywords": [
+      "Bioanalytics",
+      "Bioassay",
+      "Bioinformatics",
+      "CRISPR/Cas",
+      "Computational Biology",
+      "Genomics",
+      "Mathematical Biology"
+    ],
+    "professors": [
+      "Prof. Dr. Fabian Theis",
+      "Prof. Dr. Ghulam Destgeer",
+      "Prof. Dr. Julien Gagneur",
+      "Prof. Dr. rer. nat. Christina Kuttler",
+      "Prof. Dr.-Ing. Can Dincer"
+    ],
+    "keyword_count": 7,
+    "professor_count": 5,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C025",
+    "name": "Population Genetics",
+    "keywords": [
+      "Biostatistics",
+      "Epidemiology",
+      "Genetics",
+      "Population Dynamics",
+      "Population Genetics",
+      "Statistics"
+    ],
+    "professors": [
+      "Prof. Dr. Johannes Müller",
+      "Prof. Dr. Julien Gagneur",
+      "Prof. Dr. Ph.D. Debarghya Ghoshdastidar",
+      "Prof. Dr. rer. nat. habil. Nina Gantert",
+      "Prof. Ph.D. Donna Ankerst"
+    ],
+    "keyword_count": 6,
+    "professor_count": 5,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C026",
+    "name": "Data Management",
+    "keywords": [
+      "Data Engineering",
+      "Data Management",
+      "Data Quality",
+      "Data-Driven Control",
+      "Databases",
+      "Research Data Management"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Viktor Leis",
+      "Prof. Dr.-Ing. Georg Carle",
+      "Prof. Dr.-Ing. Maribel-Acosta Deibe",
+      "Prof. Dr.-Ing. Sandra Hirche",
+      "Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska"
+    ],
+    "keyword_count": 6,
+    "professor_count": 5,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C027",
+    "name": "Sensors",
+    "keywords": [
+      "Environmental Sensing",
+      "Integrated Sensing and Communications Systems",
+      "Internet of Things",
+      "Sensing",
+      "Sensors",
+      "Wearables"
+    ],
+    "professors": [
+      "Prof. Dr. Sebastian Steinhorst",
+      "Prof. Dr. rer. nat. Oliver Hayden",
+      "Prof. Dr.-Ing. Benjamin Nuß",
+      "Prof. Dr.-Ing. Can Dincer",
+      "Prof. Dr.-Ing. Jia Chen",
+      "Prof. Dr.-Ing. Wolfgang Utschick",
+      "Prof. Dr.-Ing. habil. Markus Becherer"
+    ],
+    "keyword_count": 6,
+    "professor_count": 7,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C028",
+    "name": "Reliability",
+    "keywords": [
+      "Quality of Experience",
+      "Quality of Service",
+      "Reliability",
+      "Reliability Analysis",
+      "Software Quality",
+      "Trustworthiness"
+    ],
+    "professors": [
+      "Prof. Dr. Stefan Wagner",
+      "Prof. Dr. rer. nat. Elisabeth Ullmann",
+      "Prof. Dr. rer. nat. Stephan Günnemann",
+      "Prof. Dr.-Ing. Jörg Ott"
+    ],
+    "keyword_count": 6,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C029",
+    "name": "Computational Geometry",
+    "keywords": [
+      "Algebraic Geometry",
+      "Complex Geometry",
+      "Computational Geometry",
+      "Convex Geometry",
+      "Discrete Differential Geometry"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Murad Alim",
+      "Prof. Dr. rer. nat. Stefan Weltge",
+      "Prof. Dr. rer. nat. habil. Tim-Nikolai Hoffmann",
+      "Prof. Ph.D. Stephen Kobourov"
+    ],
+    "keyword_count": 5,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C030",
+    "name": "Combinatorial Structures",
+    "keywords": [
+      "Analytic Combinatorics",
+      "Combinatorial Structures",
+      "Complexity",
+      "Data Structures",
+      "Discrete Mathematics"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Andreas Wiese",
+      "Prof. Dr. rer. nat. Stefan Weltge",
+      "Prof. Dr. rer. nat. Susanne Albers",
+      "Prof. Dr. rer. nat. habil. Folkmar Bornemann"
+    ],
+    "keyword_count": 5,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C031",
+    "name": "Cloud Networking",
+    "keywords": [
+      "Cloud Computing",
+      "Cloud Networking",
+      "Cloud-To-Edge Continuum",
+      "Edge Computing",
+      "Software-Defined Networking"
+    ],
+    "professors": [
+      "Prof. Dr. Erika Covi",
+      "Prof. Dr. Sebastian Werner",
+      "Prof. Dr. rer. nat. Viktor Leis",
+      "Prof. Dr.-Ing. Georg Carle",
+      "Prof. Dr.-Ing. Jörg Ott",
+      "Prof. Dr.-Ing. Wolfgang Kellerer",
+      "Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska"
+    ],
+    "keyword_count": 5,
+    "professor_count": 7,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C032",
+    "name": "Magnetism",
+    "keywords": [
+      "Electromagnetics",
+      "Magnetic Fusion",
+      "Magnetism",
+      "Magnonics",
+      "Plasma Physics"
+    ],
+    "professors": [
+      "Prof. Dr. Eric Sonnendrücker",
+      "Prof. Dr.-Ing. Thomas Eibert",
+      "Prof. Dr.-Ing. habil. Markus Becherer"
+    ],
+    "keyword_count": 5,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C033",
+    "name": "Uncertainty Analysis",
+    "keywords": [
+      "Error Control",
+      "Error Correction",
+      "Optimization under Uncertainty",
+      "Uncertainty Analysis",
+      "Uncertainty Propagation"
+    ],
+    "professors": [
+      "Prof. Dr. Gero Friesecke",
+      "Prof. Dr. Robert König",
+      "Prof. Dr. rer. nat. Elisabeth Ullmann",
+      "Prof. Dr. rer. nat. Michael Ulbrich"
+    ],
+    "keyword_count": 5,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C034",
+    "name": "Virtual Reality",
+    "keywords": [
+      "Extended Reality",
+      "Simulation",
+      "Virtual Environments",
+      "Virtual Reality",
+      "Virtualization"
+    ],
+    "professors": [
+      "Prof. Dr. Stefan Wagner",
+      "Prof. Dr. rer. nat. Barbara Wohlmuth",
+      "Prof. Dr. techn. Johanna Pirker",
+      "Prof. Dr.-Ing. Bernhard Seeber",
+      "Prof. Dr.-Ing. Jörg Ott"
+    ],
+    "keyword_count": 5,
+    "professor_count": 5,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C035",
+    "name": "Game Theory",
+    "keywords": [
+      "Algorithmic Game Theory",
+      "Game Studies",
+      "Game Theory",
+      "Gamification"
+    ],
+    "professors": [
+      "Prof. Dr. Felix Brandt",
+      "Prof. Dr. Martin Bichler",
+      "Prof. Dr. Velvet Spors",
+      "Prof. Dr. rer. nat. Susanne Albers"
+    ],
+    "keyword_count": 4,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C036",
+    "name": "Correctness",
+    "keywords": [
+      "Correctness",
+      "Deliberation",
+      "Logic",
+      "Misinformation"
+    ],
+    "professors": [
+      "Prof. Dr. Florian Zuleger",
+      "Prof. Dr. Jürgen Pfeffer",
+      "Prof. Dr. Reto Achermann",
+      "Prof. Dr. rer. nat. Christian Liedtke"
+    ],
+    "keyword_count": 4,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C037",
+    "name": "Pattern Formation",
+    "keywords": [
+      "Diffusion",
+      "Entropy",
+      "Growth Processes",
+      "Pattern Formation"
+    ],
+    "professors": [
+      "Prof. Dr. Christian Kühn",
+      "Prof. Dr. Stefan Bauer",
+      "Prof. Dr. rer. nat. Johannes Zimmer",
+      "Prof. Dr. rer. nat. habil. Folkmar Bornemann"
+    ],
+    "keyword_count": 4,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C038",
+    "name": "Cochlear Implants",
+    "keywords": [
+      "Auditory Neuroprosthesis",
+      "Cochlear Implants",
+      "Implants"
+    ],
+    "professors": [
+      "Prof. Dr. Wilhelm Wimmer",
+      "Prof. Dr. rer. nat. Oliver Hayden",
+      "Prof. Dr.-Ing. Bernhard Seeber"
+    ],
+    "keyword_count": 3,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C039",
+    "name": "Cancer Research",
+    "keywords": [
+      "Cancer",
+      "Cancer Research",
+      "Therapeutics"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Oliver Hayden",
+      "Prof. Dr. rer. nat. habil. Nina Gantert",
+      "Prof. Ph.D. Donna Ankerst"
+    ],
+    "keyword_count": 3,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C040",
+    "name": "Partial Differential Equation Analysis",
+    "keywords": [
+      "Differential Equations",
+      "Partial Differential Equation Analysis",
+      "Partial Differential Equation Solving"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Barbara Wohlmuth",
+      "Prof. Dr. rer. nat. Christina Kuttler",
+      "Prof. Dr. rer. nat. Johannes Zimmer",
+      "Prof. Dr.-Ing. Nils Thürey"
+    ],
+    "keyword_count": 3,
+    "professor_count": 4,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C041",
+    "name": "Digital Health",
+    "keywords": [
+      "Digital Behavioral Data",
+      "Digital Health",
+      "Digital Medicine"
+    ],
+    "professors": [
+      "Prof. Dr. Jürgen Pfeffer",
+      "Prof. Dr. rer. nat. Ali Sunyaev",
+      "Prof. Dr. rer. nat. Florian Matthes"
+    ],
+    "keyword_count": 3,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C042",
+    "name": "Digital Research Infrastructure",
+    "keywords": [
+      "Digital Research Infrastructure",
+      "Large-Scale Digital Experimentation",
+      "Reproducible Research"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Georg Carle"
+    ],
+    "keyword_count": 3,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C043",
+    "name": "Satellites",
+    "keywords": [
+      "Drone Swarms",
+      "Satellites",
+      "Space Systems"
+    ],
+    "professors": [
+      "Prof. Dr. phil. Tobias Vogl",
+      "Prof. Dr.sc. ETH Zürich Angela Schöllig"
+    ],
+    "keyword_count": 3,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C044",
+    "name": "Memory Systems",
+    "keywords": [
+      "Emerging Memory Technologies",
+      "Memory Management",
+      "Memory Systems"
+    ],
+    "professors": [
+      "Prof. Dr. Erika Covi",
+      "Prof. Dr. Reto Achermann",
+      "Prof. Dr. rer. nat. Martin Schulz"
+    ],
+    "keyword_count": 3,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C045",
+    "name": "Freedom",
+    "keywords": [
+      "Freedom",
+      "Playfulness",
+      "Sustainability"
+    ],
+    "professors": [
+      "Prof. Dr. Jürgen Pfeffer",
+      "Prof. Dr. Sebastian Werner",
+      "Prof. Dr. Velvet Spors"
+    ],
+    "keyword_count": 3,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C046",
+    "name": "High-Frequency Systems",
+    "keywords": [
+      "High-Frequency Circuits",
+      "High-Frequency Systems",
+      "Line Transmission Technology"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Norbert Hanik",
+      "Prof. Dr.-Ing. Thomas Eibert"
+    ],
+    "keyword_count": 3,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C047",
+    "name": "Mathematical Physics",
+    "keywords": [
+      "Mathematical Physics",
+      "Mathematics",
+      "Statistical Physics"
+    ],
+    "professors": [
+      "Prof. Dr. Michael-Marc Wolf",
+      "Prof. Dr. rer. nat. Daniel Matthes",
+      "Prof. Dr. rer. nat. Murad Alim"
+    ],
+    "keyword_count": 3,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C048",
+    "name": "Microscopy",
+    "keywords": [
+      "Mechanobiology",
+      "Microscopy",
+      "Objective Morphometry"
+    ],
+    "professors": [
+      "Prof. Dr. Ghulam Destgeer",
+      "Prof. Dr. Wilhelm Wimmer",
+      "Prof. Dr. rer. nat. Oliver Hayden"
+    ],
+    "keyword_count": 3,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C049",
+    "name": "Asymptotic Expansions",
+    "keywords": [
+      "Asymptotic Expansions",
+      "Nonsmooth Analysis"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Michael Ulbrich",
+      "Prof. Dr. rer. nat. habil. Folkmar Bornemann"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C050",
+    "name": "Bifurcations",
+    "keywords": [
+      "Bifurcations",
+      "Nonlinear Dynamics"
+    ],
+    "professors": [
+      "Prof. Dr. Christian Kühn"
+    ],
+    "keyword_count": 2,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C051",
+    "name": "Brain-Computer Interfaces",
+    "keywords": [
+      "Brain-Computer Interfaces",
+      "Electroencephalography (EEG)"
+    ],
+    "professors": [
+      "Prof. Dr. Bernhard Wolfrum",
+      "Prof. Dr. Wilhelm Wimmer",
+      "Prof. Dr.-Ing. Bernhard Seeber"
+    ],
+    "keyword_count": 2,
+    "professor_count": 3,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C052",
+    "name": "High-Dimensional Problems",
+    "keywords": [
+      "Curse of Dimensionality",
+      "High-Dimensional Problems"
+    ],
+    "professors": [
+      "Prof. Dr. Gero Friesecke"
+    ],
+    "keyword_count": 2,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C053",
+    "name": "Deep Space Networking",
+    "keywords": [
+      "Deep Space Networking",
+      "Satellite Networking (5G/6G)"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Jörg Ott"
+    ],
+    "keyword_count": 2,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C054",
+    "name": "Risk Measure",
+    "keywords": [
+      "Dependence Measure",
+      "Risk Measure"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Matthias Scherer"
+    ],
+    "keyword_count": 2,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C055",
+    "name": "Speculative Design",
+    "keywords": [
+      "Design-Technology Co-Optimization (DTCO)",
+      "Speculative Design"
+    ],
+    "professors": [
+      "Prof. Dr. Erika Covi",
+      "Prof. Dr. Velvet Spors"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C056",
+    "name": "Integrable Probability Theory",
+    "keywords": [
+      "Integrable Probability Theory",
+      "Integrable Systems"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. habil. Folkmar Bornemann",
+      "Prof. Dr. rer. nat. habil. Tim-Nikolai Hoffmann"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C057",
+    "name": "Inverse Problems",
+    "keywords": [
+      "Inverse Problems",
+      "Statistical (bayesian) Inverse Problems"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Elisabeth Ullmann",
+      "Prof. Dr.-Ing. Thomas Eibert"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C058",
+    "name": "Scale-Bridging",
+    "keywords": [
+      "Multiscale Analysis",
+      "Scale-Bridging"
+    ],
+    "professors": [
+      "Prof. Dr. Christian Kühn",
+      "Prof. Dr. rer. nat. Johannes Zimmer"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C059",
+    "name": "Non-Equilibrium Thermodynamics",
+    "keywords": [
+      "Non-Equilibrium Thermodynamics",
+      "Thermodynamic Models"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Daniel Matthes",
+      "Prof. Dr. rer. nat. Johannes Zimmer"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C060",
+    "name": "Nonlinear Optics",
+    "keywords": [
+      "Nonlinear Optics",
+      "Optical Communication Systems"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Norbert Hanik"
+    ],
+    "keyword_count": 2,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C061",
+    "name": "Orchestration and Scheduling Systems",
+    "keywords": [
+      "Orchestration and Scheduling Systems",
+      "Scheduling"
+    ],
+    "professors": [
+      "Prof. Dr. Reto Achermann",
+      "Prof. Dr.-Ing. Jörg Ott"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C062",
+    "name": "Physical Layer Algorithms",
+    "keywords": [
+      "Physical Layer Algorithms",
+      "Structure-Preserving Methods"
+    ],
+    "professors": [
+      "Prof. Dr. Eric Sonnendrücker",
+      "Prof. Dr.-Ing. Wolfgang Utschick"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C063",
+    "name": "Polyhedra",
+    "keywords": [
+      "Polyhedra",
+      "Polyhedral Combinatorics"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Andreas Schulz",
+      "Prof. Dr. rer. nat. Stefan Weltge"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C064",
+    "name": "Representation Theory",
+    "keywords": [
+      "Representation Theory",
+      "Type Theory"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Christian Liedtke",
+      "Prof. Dr. rer. nat. Murad Alim"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C065",
+    "name": "Single Cells",
+    "keywords": [
+      "Single Cells",
+      "Vesicles"
+    ],
+    "professors": [
+      "Prof. Dr. Ghulam Destgeer",
+      "Prof. Dr. rer. nat. Oliver Hayden"
+    ],
+    "keyword_count": 2,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C066",
+    "name": "6G",
+    "keywords": [
+      "6G"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Wolfgang Utschick"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C067",
+    "name": "Analog Circuit Design",
+    "keywords": [
+      "Analog Circuit Design"
+    ],
+    "professors": [
+      "Prof. Dr. Erika Covi",
+      "Prof. Dr.-Ing. Ralf Brederlow"
+    ],
+    "keyword_count": 1,
+    "professor_count": 2,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C068",
+    "name": "Attention",
+    "keywords": [
+      "Attention"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Bernhard Seeber"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C069",
+    "name": "Causality",
+    "keywords": [
+      "Causality"
+    ],
+    "professors": [
+      "Prof. Dr. Niki Kilbertus"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C070",
+    "name": "Cleanroom",
+    "keywords": [
+      "Cleanroom"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. habil. Markus Becherer"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C071",
+    "name": "Clinical Risk Prediction",
+    "keywords": [
+      "Clinical Risk Prediction"
+    ],
+    "professors": [
+      "Prof. Ph.D. Donna Ankerst"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C072",
+    "name": "Copula",
+    "keywords": [
+      "Copula"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Matthias Scherer"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C073",
+    "name": "Electrochemical Biosensors",
+    "keywords": [
+      "Electrochemical Biosensors"
+    ],
+    "professors": [
+      "Prof. Dr. Bernhard Wolfrum"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C074",
+    "name": "Elliptic Curves",
+    "keywords": [
+      "Elliptic Curves"
+    ],
+    "professors": [
+      "Prof. Dr. Lorenz Panny"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C075",
+    "name": "Fredholm Determinants",
+    "keywords": [
+      "Fredholm Determinants"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. habil. Folkmar Bornemann"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C076",
+    "name": "HPCQC",
+    "keywords": [
+      "HPCQC"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Robert Wille"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C077",
+    "name": "Insurance Pricing",
+    "keywords": [
+      "Insurance Pricing"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Matthias Scherer"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C078",
+    "name": "Isogenies",
+    "keywords": [
+      "Isogenies"
+    ],
+    "professors": [
+      "Prof. Dr. Lorenz Panny"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C079",
+    "name": "Knowledge Graphs",
+    "keywords": [
+      "Knowledge Graphs"
+    ],
+    "professors": [
+      "Prof. Dr.-Ing. Maribel-Acosta Deibe"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C080",
+    "name": "Lattices",
+    "keywords": [
+      "Lattices"
+    ],
+    "professors": [
+      "Prof. Dr. Lorenz Panny"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C081",
+    "name": "Multi-Fidelity Estimators",
+    "keywords": [
+      "Multi-Fidelity Estimators"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Elisabeth Ullmann"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C082",
+    "name": "Painlevé Transcendents",
+    "keywords": [
+      "Painlevé Transcendents"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. habil. Folkmar Bornemann"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C083",
+    "name": "Rare Events",
+    "keywords": [
+      "Rare Events"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Elisabeth Ullmann"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C084",
+    "name": "Spin Glasses",
+    "keywords": [
+      "Spin Glasses"
+    ],
+    "professors": [
+      "Prof. Dr. Simone Warzel"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  },
+  {
+    "cluster_id": "C085",
+    "name": "Strategic It Management",
+    "keywords": [
+      "Strategic It Management"
+    ],
+    "professors": [
+      "Prof. Dr. rer. nat. Florian Matthes"
+    ],
+    "keyword_count": 1,
+    "professor_count": 1,
+    "review_status": "pending"
+  }
+]

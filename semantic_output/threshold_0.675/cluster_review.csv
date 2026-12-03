@@ -1,0 +1,469 @@
+﻿cluster_id,proposed_cluster_name,keyword,professors,review_status
+C001,Artificial Intelligence,AI Alignment,Prof. Dr. Jürgen Pfeffer,pending
+C001,Artificial Intelligence,AI Governance,Prof. Dr. rer. nat. Ali Sunyaev,pending
+C001,Artificial Intelligence,AI and Democracy,Prof. Dr. Jürgen Pfeffer,pending
+C001,Artificial Intelligence,AI and Human Agency,Prof. Dr. Jürgen Pfeffer,pending
+C001,Artificial Intelligence,AI for Medicine,Univ.-Prof. Dr. Daniel Rückert,pending
+C001,Artificial Intelligence,AI for Science,Prof. Dr. Niki Kilbertus; Prof. Dr. rer. nat. Stephan Günnemann,pending
+C001,Artificial Intelligence,AI-Based Control,Prof. Dr.-Ing. Sandra Hirche,pending
+C001,Artificial Intelligence,Adaptive Learning,Prof. Dr. Stephan Krusche,pending
+C001,Artificial Intelligence,Ai Governance,Prof. Dr. Jürgen Pfeffer,pending
+C001,Artificial Intelligence,Algorithmic Governance,Prof. Dr. Jürgen Pfeffer,pending
+C001,Artificial Intelligence,Applied Machine Learning,Prof. Dr. rer. nat. Luise Pufahl,pending
+C001,Artificial Intelligence,Artificial Intelligence,Prof. Dr. Andrea Stocco; Prof. Dr. Niki Kilbertus; Prof. Dr. Stefan Bauer; Prof. Dr. Stefanie Jegelka; Prof. Dr. rer. nat. Stephan Günnemann; Prof. Dr. techn. Johanna Pirker; Prof. Dr.-Ing. Nils Thürey,pending
+C001,Artificial Intelligence,Automata,Prof. Dr. Florian Zuleger,pending
+C001,Artificial Intelligence,Automated Feedback,Prof. Dr. Stephan Krusche,pending
+C001,Artificial Intelligence,Deep Learning,Prof. Dr. Stefanie Jegelka,pending
+C001,Artificial Intelligence,Enterprise AI,Prof. Dr. rer. nat. Florian Matthes,pending
+C001,Artificial Intelligence,Learning Control,Prof. Dr.-Ing. Sandra Hirche,pending
+C001,Artificial Intelligence,Legal AI,Prof. Dr. rer. nat. Florian Matthes,pending
+C001,Artificial Intelligence,Machine Learning,Prof. Dr. Markus Götz; Prof. Dr. Niki Kilbertus; Prof. Dr. Ph.D. Debarghya Ghoshdastidar; Prof. Dr. Stefanie Jegelka; Prof. Dr. rer. nat. Felix Dietrich; Prof. Dr. rer. nat. Stephan Günnemann; Prof. Dr.-Ing. Wolfgang Utschick,pending
+C001,Artificial Intelligence,Mechanistic AI,Prof. Dr. Niki Kilbertus,pending
+C001,Artificial Intelligence,Natural Language Processing,Prof. Dr. Alexander Fraser; Prof. Dr. Jana Diesner; Prof. Dr. Jürgen Pfeffer; Prof. Dr. rer. nat. Florian Matthes,pending
+C001,Artificial Intelligence,Neural Networks,Prof. Dr. Markus Götz,pending
+C001,Artificial Intelligence,Online Algorithms,Prof. Dr. rer. nat. Susanne Albers,pending
+C001,Artificial Intelligence,Online Learning,Prof. Dr. Martin Bichler,pending
+C001,Artificial Intelligence,Personalized Learning,Prof. Dr. Stephan Krusche,pending
+C001,Artificial Intelligence,Physical AI,Prof. Dr.sc. ETH Zürich Angela Schöllig,pending
+C001,Artificial Intelligence,Scientific Machine Learning,Prof. Dr. rer. nat. Felix Dietrich,pending
+C001,Artificial Intelligence,Trustworthy AI,Prof. Dr. rer. nat. Ali Sunyaev,pending
+C002,Quantum Engineering,Computational Photonics,Prof. Dr.-Ing. Christian Jirauschek,pending
+C002,Quantum Engineering,Disordered Quantum Systems,Prof. Dr. Simone Warzel,pending
+C002,Quantum Engineering,Hardware-Software Interface for Quantum Computers,Prof. Dr.-Ing. Robert Wille,pending
+C002,Quantum Engineering,Integrated Photonics,Prof. Dr. phil. Tobias Vogl,pending
+C002,Quantum Engineering,Interacting Particle Systems,Prof. Dr. rer. nat. Johannes Zimmer,pending
+C002,Quantum Engineering,Many-Body Quantum Physics,Prof. Dr. Robert König,pending
+C002,Quantum Engineering,Many-Body Quantum Systems,Prof. Dr. Simone Warzel,pending
+C002,Quantum Engineering,Nanophotonics,Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,Photonic Quantum Technologies,Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,Photonics,Prof. Dr.-Ing. Norbert Hanik,pending
+C002,Quantum Engineering,Post-Quantum Cryptography,Prof. Dr. Lorenz Panny,pending
+C002,Quantum Engineering,Quantum Algorithms,Prof. Dr. Robert König,pending
+C002,Quantum Engineering,Quantum Communication,Prof. Dr. phil. Tobias Vogl; Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,Quantum Compilers,Prof. Dr.-Ing. Robert Wille,pending
+C002,Quantum Engineering,Quantum Computing,Prof. Dr. Robert König; Prof. Dr. phil. Tobias Vogl; Prof. Dr. rer. nat. Kai Müller; Prof. Dr. rer. nat. Martin Schulz,pending
+C002,Quantum Engineering,Quantum Engineering,Prof. Dr. rer. nat. Kai Müller; Prof. Dr.-Ing. Christian Jirauschek,pending
+C002,Quantum Engineering,Quantum Field Theory,Prof. Dr. rer. nat. Murad Alim,pending
+C002,Quantum Engineering,Quantum Information,Prof. Dr. Robert König,pending
+C002,Quantum Engineering,Quantum Light Detectors,Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,Quantum Light Sources,Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,Quantum Networks,Prof. Dr. phil. Tobias Vogl,pending
+C002,Quantum Engineering,Quantum Optics,Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,Quantum Photonics,Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,Quantum Sensing,Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,Quantum Software,Prof. Dr.-Ing. Robert Wille,pending
+C002,Quantum Engineering,Quantum Systems,Prof. Dr. rer. nat. Martin Schulz,pending
+C002,Quantum Engineering,Single-Photon Detectors,Prof. Dr. rer. nat. Kai Müller,pending
+C002,Quantum Engineering,String Theory,Prof. Dr. rer. nat. Murad Alim,pending
+C003,Communication Networks,Cellular Networking,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Coding Theory,Prof. Dr. Lorenz Panny; Prof. Dr.sc. tech. Gerhard Kramer,pending
+C003,Communication Networks,Communication Engineering,Prof. Dr.sc. tech. Gerhard Kramer,pending
+C003,Communication Networks,Communication Networks,Prof. Dr. Sebastian Steinhorst; Prof. Dr.-Ing. Wolfgang Kellerer,pending
+C003,Communication Networks,Communication Theory,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,pending
+C003,Communication Networks,Communications,Prof. Dr.-Ing. Antonia Wachter-Zeh,pending
+C003,Communication Networks,Digital Twins for Mobility,Prof. Dr.-Ing. habil. Alois-Christian Knoll,pending
+C003,Communication Networks,Information Theory,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche; Prof. Dr.sc. tech. Gerhard Kramer,pending
+C003,Communication Networks,Internet,Prof. Dr.-Ing. Wolfgang Kellerer,pending
+C003,Communication Networks,Internet Performance Measurements and Modeling,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Internet Technologies,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Mobile Networks,Prof. Dr.-Ing. Wolfgang Kellerer,pending
+C003,Communication Networks,Mobile Systems,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Mobility Models,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Network Analysis,Prof. Dr. Jana Diesner,pending
+C003,Communication Networks,Network Architectures,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Network Flows,Prof. Dr. rer. nat. Andreas Schulz,pending
+C003,Communication Networks,Network Science,Prof. Dr. Christian Kühn; Prof. Dr. Jürgen Pfeffer,pending
+C003,Communication Networks,Network Visualization,Prof. Ph.D. Stephen Kobourov,pending
+C003,Communication Networks,Protocol Design,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Real-Time Protocols,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Transport Protocols,Prof. Dr.-Ing. Jörg Ott,pending
+C003,Communication Networks,Web Science,Prof. Dr. Jürgen Pfeffer,pending
+C003,Communication Networks,Wireless Communications,Prof. Dr.-Ing. Wolfgang Kellerer; Prof. Dr.-Ing. Wolfgang Utschick,pending
+C004,Microelectronics,Additive Manufacturing,Prof. Dr. Ghulam Destgeer,pending
+C004,Microelectronics,Bioelectronics,Prof. Dr. Bernhard Wolfrum,pending
+C004,Microelectronics,Biomaterials,Prof. Dr. Kristen Kozielski,pending
+C004,Microelectronics,Biomedical Engineering,Prof. Dr.-Ing. Werner Hemmert,pending
+C004,Microelectronics,Biomicrofluidics,Prof. Dr. Ghulam Destgeer,pending
+C004,Microelectronics,Chip Design,Prof. Dr.-Ing. Amelie Hagelauer; Prof. Dr.-Ing. Georg Sigl,pending
+C004,Microelectronics,Electronics,Prof. Dr.-Ing. Amelie Hagelauer,pending
+C004,Microelectronics,Fabrication Technology,Prof. Dr.-Ing. habil. Markus Becherer,pending
+C004,Microelectronics,Flow Lithography,Prof. Dr. Ghulam Destgeer,pending
+C004,Microelectronics,Lab-on-a-Chip,Prof. Dr. Ghulam Destgeer,pending
+C004,Microelectronics,Medical Technologies,Prof. Dr. rer. nat. Oliver Hayden,pending
+C004,Microelectronics,Micro- and Nanofabrication,Prof. Dr. Bernhard Wolfrum,pending
+C004,Microelectronics,Microelectrodes,Prof. Dr. Bernhard Wolfrum,pending
+C004,Microelectronics,Microelectronics,Prof. Dr.-Ing. Amelie Hagelauer; Prof. Dr.-Ing. Georg Sigl,pending
+C004,Microelectronics,Microfluidics,Prof. Dr. Ghulam Destgeer; Prof. Dr. rer. nat. Oliver Hayden,pending
+C004,Microelectronics,Nanofabrication,Prof. Dr. rer. nat. Kai Müller,pending
+C004,Microelectronics,Nanomedicine,Prof. Dr. Kristen Kozielski,pending
+C004,Microelectronics,Neuroelectronics,Prof. Dr. Bernhard Wolfrum,pending
+C004,Microelectronics,Neuroengineering,Prof. Dr. Cristina Piazza; Prof. Dr. Kristen Kozielski,pending
+C004,Microelectronics,Neurotechnology,Prof. Dr. Bernhard Wolfrum,pending
+C004,Microelectronics,Organ-On-Chip Technologies,Prof. Dr. Bernhard Wolfrum,pending
+C004,Microelectronics,Semiconductors,Prof. Dr.-Ing. habil. Markus Becherer,pending
+C005,Distributed Systems,Blockchain,Prof. Dr. rer. nat. Florian Matthes,pending
+C005,Distributed Systems,Complex Systems,Prof. Dr. Christian Kühn; Prof. Dr. rer. nat. Johannes Zimmer,pending
+C005,Distributed Systems,Computer Systems,Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,pending
+C005,Distributed Systems,Control Systems,Prof. Dr.-Ing. Sandra Hirche,pending
+C005,Distributed Systems,Cyber-Physical Systems,Prof. Dr. Amr Alanwar; Prof. Dr. Sebastian Steinhorst,pending
+C005,Distributed Systems,Decentralized Information Systems,Prof. Dr. rer. nat. Ali Sunyaev,pending
+C005,Distributed Systems,Distributed Algorithms,Prof. Francisco-Javier Esparza-Estaun,pending
+C005,Distributed Systems,Distributed Computing,Prof. Dr. Sebastian Werner,pending
+C005,Distributed Systems,Distributed Ledger Technology,Prof. Dr. rer. nat. Florian Matthes,pending
+C005,Distributed Systems,Distributed Systems,Prof. Dr. Sebastian Steinhorst,pending
+C005,Distributed Systems,Dynamical Systems,Prof. Dr. Niki Kilbertus; Prof. Dr. rer. nat. Felix Dietrich; Prof. Dr. rer. nat. Oliver Junge,pending
+C005,Distributed Systems,Energy Systems,Prof. Dr. Markus Götz,pending
+C005,Distributed Systems,Fault Tolerance,Prof. Dr. Robert König; Prof. Dr. rer. nat. Martin Schulz,pending
+C005,Distributed Systems,Information Systems,Prof. Dr. Sebastian Werner,pending
+C005,Distributed Systems,Multimedia Systems,Prof. Dr.-Ing. Jörg Ott,pending
+C005,Distributed Systems,Networked Systems,Prof. Dr.-Ing. Jörg Ott,pending
+C005,Distributed Systems,Operating Systems,Prof. Dr. Reto Achermann,pending
+C005,Distributed Systems,Socio-Technical Systems,Prof. Dr. rer. nat. Ali Sunyaev,pending
+C005,Distributed Systems,System Architecture,Prof. Dr.-Ing. Georg Carle,pending
+C005,Distributed Systems,Systems,Prof. Dr. rer. nat. Viktor Leis,pending
+C005,Distributed Systems,Traffic Systems,Prof. Dr.-Ing. habil. Alois-Christian Knoll,pending
+C006,Algorithms,Algorithm Engineering,Prof. Dr. rer. nat. Hartwig Anzt; Prof. Ph.D. Stephen Kobourov,pending
+C006,Algorithms,Algorithmic Algebra,Prof. Dr. rer. nat. habil. Gregor Kemper,pending
+C006,Algorithms,Algorithmic Graph Theory,Prof. Dr. rer. nat. Andreas Schulz,pending
+C006,Algorithms,Algorithms,Prof. Dr. rer. nat. Andreas Wiese; Prof. Dr. rer. nat. Felix Dietrich; Prof. Dr. rer. nat. Susanne Albers,pending
+C006,Algorithms,Computation,Prof. Dr. rer. nat. Oliver Junge,pending
+C006,Algorithms,Computing Theory,Prof. Dr. rer. nat. Dr.-Ing. Holger Boche,pending
+C006,Algorithms,Cryptanalysis,Prof. Dr. Lorenz Panny,pending
+C006,Algorithms,Cryptography,Prof. Dr. Lorenz Panny; Prof. Dr.-Ing. Georg Sigl,pending
+C006,Algorithms,Experimental Computer Science,Prof. Dr.-Ing. Georg Carle,pending
+C006,Algorithms,GPU Computing,Prof. Dr. Rüdiger Westermann,pending
+C006,Algorithms,Graph Algorithms,Prof. Ph.D. Stephen Kobourov,pending
+C006,Algorithms,High-Performance Communication,Prof. Dr. rer. nat. Martin Schulz,pending
+C006,Algorithms,High-Performance Computing,Prof. Dr. Markus Götz; Prof. Dr. Michael Georg-Bader; Prof. Dr. rer. nat. Christian Mendl; Prof. Dr. rer. nat. Hartwig Anzt; Prof. Dr. rer. nat. Martin Schulz,pending
+C006,Algorithms,Parallel Algorithms,Prof. Dr. Markus Götz,pending
+C006,Algorithms,Parallel Programming Models,Prof. Dr. rer. nat. Martin Schulz,pending
+C006,Algorithms,Scientific Computing,Prof. Dr. Eric Sonnendrücker,pending
+C006,Algorithms,Unconventional Computing,Prof. Dr.-Ing. habil. Markus Becherer,pending
+C007,Discrete Optimization,Combinatorial Optimization,Prof. Dr. rer. nat. Andreas Schulz,pending
+C007,Discrete Optimization,Discrete Optimization,Prof. Dr. Clemens Thielen,pending
+C007,Discrete Optimization,Dynamic Investment Strategies,Prof. Dr. Rudi Zagst,pending
+C007,Discrete Optimization,Financial Optimization,Prof. Dr. Rudi Zagst,pending
+C007,Discrete Optimization,Integer Programming,Prof. Dr. rer. nat. Andreas Schulz; Prof. Dr. rer. nat. Stefan Weltge,pending
+C007,Discrete Optimization,Linear Programming,Prof. Dr. rer. nat. Stefan Weltge,pending
+C007,Discrete Optimization,Mathematical Finance,Prof. Dr. Rudi Zagst,pending
+C007,Discrete Optimization,Multiobjective Optimization,Prof. Dr. Clemens Thielen,pending
+C007,Discrete Optimization,Network Optimization,Prof. Dr. rer. nat. Andreas Schulz,pending
+C007,Discrete Optimization,Optimization,Prof. Dr. Martin Bichler; Prof. Dr. rer. nat. Andreas Wiese; Prof. Dr. rer. nat. Michael Ulbrich,pending
+C007,Discrete Optimization,Optimization and Engineering,Prof. Dr. rer. nat. Michael Ulbrich,pending
+C007,Discrete Optimization,Optimization and Machine Learning,Prof. Dr. rer. nat. Michael Ulbrich,pending
+C007,Discrete Optimization,PDE-Constrained Optimization,Prof. Dr. rer. nat. Michael Ulbrich,pending
+C007,Discrete Optimization,Query Optimization,Prof. Dr.-Ing. Maribel-Acosta Deibe,pending
+C007,Discrete Optimization,Resource Management,Prof. Dr. Reto Achermann,pending
+C007,Discrete Optimization,Resource Optimization,Prof. Dr.-Ing. Wolfgang Kellerer,pending
+C007,Discrete Optimization,Topology Optimization,Prof. Dr. Rüdiger Westermann,pending
+C008,Robotics,Autonomous Driving,Prof. Dr.-Ing. habil. Alois-Christian Knoll,pending
+C008,Robotics,Autonomous Robotics,Prof. Dr.-Ing. Sandra Hirche,pending
+C008,Robotics,Autonomous Systems,Prof. Dr. Sebastian Steinhorst; Prof. Dr.-Ing. habil. Alois-Christian Knoll,pending
+C008,Robotics,Embodied AI,Prof. Dr.sc. ETH Zürich Angela Schöllig,pending
+C008,Robotics,Embodied Interaction,Prof. Dr. Velvet Spors,pending
+C008,Robotics,Grasping and Manipulation,Prof. Dr. Cristina Piazza,pending
+C008,Robotics,Humanoid Robotics,Prof. Dr.-Ing. habil. Alois-Christian Knoll; Prof. Dr.sc. ETH Zürich Angela Schöllig,pending
+C008,Robotics,Loco-Manipulation,Prof. Dr.sc. ETH Zürich Angela Schöllig,pending
+C008,Robotics,Microrobotics,Prof. Dr. Ghulam Destgeer,pending
+C008,Robotics,Robot Foundation Models,Prof. Dr.-Ing. Eckehard Steinbach,pending
+C008,Robotics,Robotic Hands,Prof. Dr. Cristina Piazza,pending
+C008,Robotics,Robotics,Prof. Dr. Andrea Stocco,pending
+C008,Robotics,Semi-Autonomous Robotics,Prof. Dr.-Ing. Sandra Hirche,pending
+C008,Robotics,Soft Robotics,Prof. Dr. Cristina Piazza,pending
+C009,Human-Machine Interaction,Affective Technology,Prof. Dr. Velvet Spors,pending
+C009,Human-Machine Interaction,Human Psychophysics,Prof. Dr.-Ing. Bernhard Seeber,pending
+C009,Human-Machine Interaction,Human-Centered AI,Prof. Chunyang Chen; Prof. Dr. Jürgen Pfeffer,pending
+C009,Human-Machine Interaction,Human-Centered Design,Prof. Dr. Cristina Piazza,pending
+C009,Human-Machine Interaction,Human-Computer Interaction,Prof. Dr. Stephan Krusche; Prof. Dr. Velvet Spors,pending
+C009,Human-Machine Interaction,Human-Machine Interaction,Prof. Dr.-Ing. Sandra Hirche,pending
+C009,Human-Machine Interaction,Human-Machine Interfaces,Prof. Dr. Cristina Piazza,pending
+C009,Human-Machine Interaction,Human-Nature Interaction,Prof. Dr. Velvet Spors,pending
+C009,Human-Machine Interaction,Human-Robot Interaction,Prof. Dr. Cristina Piazza,pending
+C009,Human-Machine Interaction,Human-in-the-Loop,Prof. Dr. Jürgen Pfeffer,pending
+C009,Human-Machine Interaction,Interaction Design,Prof. Dr. Velvet Spors,pending
+C009,Human-Machine Interaction,Perception-Cognition-Action Loop (Sense-Think-Act),Prof. Dr.-Ing. Eckehard Steinbach,pending
+C010,Computer Graphics,3D Vision,Prof. Dr. Ph.D. Angela Dai,pending
+C010,Computer Graphics,Augmented Reality,Prof. Dr. Stefan Wagner; Prof. Dr. techn. Johanna Pirker,pending
+C010,Computer Graphics,Computational Imaging,Prof. Dr. Julia Schnabel,pending
+C010,Computer Graphics,Computer Graphics,Prof. Dr. techn. Johanna Pirker,pending
+C010,Computer Graphics,Computer Vision,Univ.-Prof. Dr. Daniel Rückert,pending
+C010,Computer Graphics,Information Visualization,Prof. Ph.D. Stephen Kobourov,pending
+C010,Computer Graphics,Intelligent Imaging,Prof. Dr. Julia Schnabel,pending
+C010,Computer Graphics,Mathematical Visualization,Prof. Dr. rer. nat. habil. Tim-Nikolai Hoffmann,pending
+C010,Computer Graphics,Medical Image Computing,Univ.-Prof. Dr. Daniel Rückert,pending
+C010,Computer Graphics,Real-Time Graphics,Prof. Dr. Rüdiger Westermann,pending
+C010,Computer Graphics,Visual Data Understanding,Prof. Dr. Rüdiger Westermann,pending
+C011,Software Engineering,AI-Augmented Software Engineering,Prof. Dr. Stefan Wagner,pending
+C011,Software Engineering,Behavioral Software Engineering,Prof. Dr. Stefan Wagner,pending
+C011,Software Engineering,DevOps,Prof. Dr.-Ing. Georg Carle,pending
+C011,Software Engineering,Development Processes,Prof. Dr.-Ing. habil. Alois-Christian Knoll,pending
+C011,Software Engineering,Empirical Software Engineering,Prof. Dr. Stefan Wagner,pending
+C011,Software Engineering,Enterprise Architecture Management,Prof. Dr. rer. nat. Florian Matthes; Prof. Dr. rer. nat. Luise Pufahl,pending
+C011,Software Engineering,Human Factors in Software Engineering,Prof. Dr. Stefan Wagner,pending
+C011,Software Engineering,Quality-Driven Software Architecture Engineering,Prof. Dr. Sebastian Werner,pending
+C011,Software Engineering,Research Software Engineering,Prof. Dr. Michael Georg-Bader,pending
+C011,Software Engineering,Software Engineering,Prof. Dr. Andrea Stocco; Prof. Dr. Stephan Krusche,pending
+C011,Software Engineering,Software Engineering for AI-Based Systems,Prof. Dr. Stefan Wagner,pending
+C012,Programming Education,Artificial Intelligence in Education,Prof. Dr. Stephan Krusche,pending
+C012,Programming Education,Computer Science Education,Prof. Dr. Stephan Krusche,pending
+C012,Programming Education,Educational Technology,Prof. Dr. Stephan Krusche,pending
+C012,Programming Education,Intelligent Tutoring Systems,Prof. Dr. Stephan Krusche,pending
+C012,Programming Education,Learning Analytics,Prof. Dr. Stephan Krusche,pending
+C012,Programming Education,Learning Management Systems,Prof. Dr. Stephan Krusche,pending
+C012,Programming Education,Programming Education,Prof. Dr. Stephan Krusche,pending
+C012,Programming Education,Programming Languages,Prof. Dr. Florian Zuleger,pending
+C012,Programming Education,Programming Tools,Prof. Dr. rer. nat. Martin Schulz,pending
+C012,Programming Education,Technology-Enhanced Learning,Prof. Dr. Stephan Krusche,pending
+C013,Process Science,Business Process Management,Prof. Dr. rer. nat. Luise Pufahl; Prof. Dr. rer. nat. Stefanie Rinderle-Ma,pending
+C013,Process Science,Operations Research,Prof. Dr. Clemens Thielen; Prof. Dr. Martin Bichler; Prof. Dr. rer. nat. Andreas Wiese,pending
+C013,Process Science,Performance Analysis,Prof. Dr.-Ing. Wolfgang Kellerer,pending
+C013,Process Science,Process Intelligence,Prof. Dr. rer. nat. Stefanie Rinderle-Ma,pending
+C013,Process Science,Process Mining,Prof. Dr. rer. nat. Luise Pufahl,pending
+C013,Process Science,Process Monitoring,Prof. Dr. rer. nat. Luise Pufahl,pending
+C013,Process Science,Process Science,Prof. Dr. rer. nat. Stefanie Rinderle-Ma,pending
+C013,Process Science,Process Technology,Prof. Dr. rer. nat. Stefanie Rinderle-Ma,pending
+C013,Process Science,Processes with Reinforcement,Prof. Dr. Silke Rolles,pending
+C013,Process Science,Program Analysis,Prof. Dr. Florian Zuleger,pending
+C014,Audiology,Acoustics,Prof. Dr.-Ing. Bernhard Seeber,pending
+C014,Audiology,Audio,Prof. Dr.-Ing. Bernhard Seeber,pending
+C014,Audiology,Audiology,Prof. Dr. Wilhelm Wimmer,pending
+C014,Audiology,Auditory Scene Analysis,Prof. Dr.-Ing. Bernhard Seeber,pending
+C014,Audiology,Hearing,Prof. Dr.-Ing. Bernhard Seeber,pending
+C014,Audiology,Hearing Devices,Prof. Dr.-Ing. Bernhard Seeber,pending
+C014,Audiology,Hearing Research,Prof. Dr. Wilhelm Wimmer,pending
+C014,Audiology,Room Acoustics,Prof. Dr.-Ing. Bernhard Seeber,pending
+C014,Audiology,Tinnitus,Prof. Dr. Wilhelm Wimmer,pending
+C015,Computational Social Science,Algorithmic Bias,Prof. Dr. Jürgen Pfeffer,pending
+C015,Computational Social Science,Computational Social Choice,Prof. Dr. Felix Brandt,pending
+C015,Computational Social Science,Computational Social Science,Prof. Dr. Jana Diesner,pending
+C015,Computational Social Science,Digital Democracy,Prof. Dr. Jürgen Pfeffer,pending
+C015,Computational Social Science,Digital Public Sphere,Prof. Dr. Jürgen Pfeffer,pending
+C015,Computational Social Science,Online Communities,Prof. Dr. Jürgen Pfeffer,pending
+C015,Computational Social Science,Opinion Dynamics,Prof. Dr. Johannes Müller,pending
+C015,Computational Social Science,Political Polarization,Prof. Dr. Jürgen Pfeffer,pending
+C015,Computational Social Science,Social Bots,Prof. Dr. Jürgen Pfeffer,pending
+C016,Numerical Modeling,Approximation,Prof. Dr. Gero Friesecke,pending
+C016,Numerical Modeling,Approximation Algorithms,Prof. Dr. Clemens Thielen; Prof. Dr. rer. nat. Susanne Albers,pending
+C016,Numerical Modeling,Atmospheric Modeling,Prof. Dr.-Ing. Jia Chen,pending
+C016,Numerical Modeling,Computational Fluid Dynamics,Prof. Dr.-Ing. Nils Thürey,pending
+C016,Numerical Modeling,Computational Modeling,Prof. Dr. Julia Schnabel,pending
+C016,Numerical Modeling,Numerical Algorithms for Partial Differential Equations,Prof. Dr. rer. nat. Barbara Wohlmuth,pending
+C016,Numerical Modeling,Numerical Analysis,Prof. Dr. Eric Sonnendrücker; Prof. Dr. rer. nat. Christian Mendl; Prof. Dr. rer. nat. Felix Dietrich; Prof. Dr. rer. nat. Michael Ulbrich; Prof. Dr. rer. nat. Oliver Junge,pending
+C016,Numerical Modeling,Numerical Methods,Prof. Dr.-Ing. Nils Thürey,pending
+C016,Numerical Modeling,Numerical Modeling,Prof. Dr.-Ing. Thomas Eibert,pending
+C017,Generative Modeling,Automatic Synthesis,Prof. Francisco-Javier Esparza-Estaun,pending
+C017,Generative Modeling,Generative AI,Prof. Dr. Stephan Krusche,pending
+C017,Generative Modeling,Generative Modeling,Prof. Dr.-Ing. Wolfgang Utschick,pending
+C017,Generative Modeling,Generative Models,Prof. Dr. Stefan Bauer,pending
+C017,Generative Modeling,Hybrid Models,Prof. Dr. rer. nat. Christina Kuttler,pending
+C017,Generative Modeling,Language Models,Prof. Dr. Alexander Fraser,pending
+C017,Generative Modeling,Large Language Models,Prof. Dr. Stefan Bauer; Prof. Dr. Stephan Krusche,pending
+C017,Generative Modeling,Model Theory,Prof. Dr. rer. nat. Christian Liedtke,pending
+C017,Generative Modeling,Modeling,Prof. Dr. rer. nat. Christina Kuttler,pending
+C018,Security,Cyber Risk,Prof. Dr. rer. nat. Matthias Scherer,pending
+C018,Security,Cybersecurity,Prof. Dr. Sebastian Steinhorst,pending
+C018,Security,Information Privacy,Prof. Dr. rer. nat. Ali Sunyaev,pending
+C018,Security,Online Child Safety,Prof. Dr. Jürgen Pfeffer,pending
+C018,Security,Privacy,Prof. Dr.-Ing. Jörg Ott,pending
+C018,Security,Privacy-Enhancing Technologies,Prof. Dr. rer. nat. Florian Matthes,pending
+C018,Security,Safety,Prof. Dr. rer. nat. Stephan Günnemann,pending
+C018,Security,Secure Infrastructure Operation,Prof. Dr.-Ing. Georg Carle,pending
+C018,Security,Security,Prof. Dr.-Ing. Georg Sigl,pending
+C019,Embedded Software,Automotive Software,Prof. Dr. Stefan Wagner,pending
+C019,Embedded Software,Device Prototypes,Prof. Dr.-Ing. habil. Markus Becherer,pending
+C019,Embedded Software,Embedded Software,Prof. Dr.-Ing. habil. Alois-Christian Knoll,pending
+C019,Embedded Software,Embedded Systems,Prof. Dr. Sebastian Steinhorst,pending
+C019,Embedded Software,Hardware Development,Prof. Dr. rer. nat. Martin Schulz,pending
+C019,Embedded Software,Hardware-Software Co-Design,Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,pending
+C019,Embedded Software,Hardware-Software Interface,Prof. Dr. Reto Achermann,pending
+C019,Embedded Software,Responsible Computing,Prof. Dr. Jana Diesner,pending
+C020,In Vitro Diagnostics,Biomarkers,Prof. Dr. rer. nat. Oliver Hayden,pending
+C020,In Vitro Diagnostics,Diagnostics,Prof. Dr. Ghulam Destgeer,pending
+C020,In Vitro Diagnostics,In Vitro Cell Tests,Prof. Dr. rer. nat. Oliver Hayden,pending
+C020,In Vitro Diagnostics,In Vitro Diagnostics,Prof. Dr. rer. nat. Oliver Hayden,pending
+C020,In Vitro Diagnostics,In Vivo Diagnostics,Prof. Dr. rer. nat. Oliver Hayden,pending
+C020,In Vitro Diagnostics,Non-Destructive Testing,Prof. Dr.-Ing. Bernhard Seeber,pending
+C020,In Vitro Diagnostics,Paper Diagnostics,Prof. Dr. rer. nat. Oliver Hayden,pending
+C020,In Vitro Diagnostics,Point-Of-Care Diagnostics,Prof. Dr.-Ing. Can Dincer,pending
+C021,Stochastic Dynamics,Dynamic Stochastic Optimization,Prof. Dr. Rudi Zagst,pending
+C021,Stochastic Dynamics,Processes in Random Environment,Prof. Dr. Silke Rolles,pending
+C021,Stochastic Dynamics,Random Matrices,Prof. Dr. rer. nat. habil. Folkmar Bornemann,pending
+C021,Stochastic Dynamics,Randomness,Prof. Dr. rer. nat. Johannes Zimmer,pending
+C021,Stochastic Dynamics,Stochastic Dynamics,Prof. Dr. Christian Kühn,pending
+C021,Stochastic Dynamics,Stochastic Models,Prof. Dr. rer. nat. Johannes Zimmer,pending
+C021,Stochastic Dynamics,Stochastic Optimization,Prof. Dr. rer. nat. Michael Ulbrich,pending
+C021,Stochastic Dynamics,Stochastic Order,Prof. Dr. rer. nat. Matthias Scherer,pending
+C022,Antennas,Antenna Measurements,Prof. Dr.-Ing. Thomas Eibert,pending
+C022,Antennas,Antennas,Prof. Dr.-Ing. Thomas Eibert,pending
+C022,Antennas,Microwave,Prof. Dr.-Ing. Benjamin Nuß,pending
+C022,Antennas,Microwave Imaging,Prof. Dr.-Ing. Thomas Eibert,pending
+C022,Antennas,Radar,Prof. Dr.-Ing. Benjamin Nuß; Prof. Dr.-Ing. Thomas Eibert,pending
+C022,Antennas,Radar Algorithms,Prof. Dr.-Ing. Wolfgang Utschick,pending
+C022,Antennas,Radio Frequency,Prof. Dr.-Ing. Amelie Hagelauer; Prof. Dr.-Ing. Benjamin Nuß,pending
+C023,Formal Verification,Applied Formal Methods,Prof. Dr. Reto Achermann,pending
+C023,Formal Verification,Automated Verification,Prof. Dr. Florian Zuleger,pending
+C023,Formal Verification,Formal Methods,Prof. Dr. Florian Zuleger,pending
+C023,Formal Verification,Formal Verification,Prof. Dr. rer. nat. Christian Liedtke; Prof. Francisco-Javier Esparza-Estaun,pending
+C023,Formal Verification,Lean Theorem Prover,Prof. Dr. rer. nat. Christian Liedtke,pending
+C023,Formal Verification,Model Checking,Prof. Francisco-Javier Esparza-Estaun,pending
+C023,Formal Verification,System Software Verification,Prof. Dr. Reto Achermann,pending
+C024,Bioinformatics,Bioanalytics,Prof. Dr.-Ing. Can Dincer,pending
+C024,Bioinformatics,Bioassay,Prof. Dr. Ghulam Destgeer,pending
+C024,Bioinformatics,Bioinformatics,Prof. Dr. Julien Gagneur,pending
+C024,Bioinformatics,CRISPR/Cas,Prof. Dr.-Ing. Can Dincer,pending
+C024,Bioinformatics,Computational Biology,Prof. Dr. Fabian Theis,pending
+C024,Bioinformatics,Genomics,Prof. Dr. Julien Gagneur,pending
+C024,Bioinformatics,Mathematical Biology,Prof. Dr. rer. nat. Christina Kuttler,pending
+C025,Population Genetics,Biostatistics,Prof. Ph.D. Donna Ankerst,pending
+C025,Population Genetics,Epidemiology,Prof. Dr. Johannes Müller,pending
+C025,Population Genetics,Genetics,Prof. Dr. Julien Gagneur,pending
+C025,Population Genetics,Population Dynamics,Prof. Dr. Johannes Müller,pending
+C025,Population Genetics,Population Genetics,Prof. Dr. rer. nat. habil. Nina Gantert,pending
+C025,Population Genetics,Statistics,Prof. Dr. Ph.D. Debarghya Ghoshdastidar,pending
+C026,Data Management,Data Engineering,Prof. Dr.-Ing. Maribel-Acosta Deibe,pending
+C026,Data Management,Data Management,Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,pending
+C026,Data Management,Data Quality,Prof. Dr.-Ing. Maribel-Acosta Deibe,pending
+C026,Data Management,Data-Driven Control,Prof. Dr.-Ing. Sandra Hirche,pending
+C026,Data Management,Databases,Prof. Dr. rer. nat. Viktor Leis,pending
+C026,Data Management,Research Data Management,Prof. Dr.-Ing. Georg Carle,pending
+C027,Sensors,Environmental Sensing,Prof. Dr.-Ing. Jia Chen,pending
+C027,Sensors,Integrated Sensing and Communications Systems,Prof. Dr.-Ing. Wolfgang Utschick,pending
+C027,Sensors,Internet of Things,Prof. Dr. Sebastian Steinhorst,pending
+C027,Sensors,Sensing,Prof. Dr.-Ing. Benjamin Nuß,pending
+C027,Sensors,Sensors,Prof. Dr.-Ing. Benjamin Nuß; Prof. Dr.-Ing. Can Dincer; Prof. Dr.-Ing. habil. Markus Becherer,pending
+C027,Sensors,Wearables,Prof. Dr. rer. nat. Oliver Hayden; Prof. Dr.-Ing. Can Dincer,pending
+C028,Reliability,Quality of Experience,Prof. Dr.-Ing. Jörg Ott,pending
+C028,Reliability,Quality of Service,Prof. Dr.-Ing. Jörg Ott,pending
+C028,Reliability,Reliability,Prof. Dr. rer. nat. Stephan Günnemann,pending
+C028,Reliability,Reliability Analysis,Prof. Dr. rer. nat. Elisabeth Ullmann,pending
+C028,Reliability,Software Quality,Prof. Dr. Stefan Wagner,pending
+C028,Reliability,Trustworthiness,Prof. Dr. rer. nat. Stephan Günnemann,pending
+C029,Computational Geometry,Algebraic Geometry,Prof. Dr. rer. nat. Murad Alim,pending
+C029,Computational Geometry,Complex Geometry,Prof. Dr. rer. nat. Murad Alim,pending
+C029,Computational Geometry,Computational Geometry,Prof. Ph.D. Stephen Kobourov,pending
+C029,Computational Geometry,Convex Geometry,Prof. Dr. rer. nat. Stefan Weltge,pending
+C029,Computational Geometry,Discrete Differential Geometry,Prof. Dr. rer. nat. habil. Tim-Nikolai Hoffmann,pending
+C030,Combinatorial Structures,Analytic Combinatorics,Prof. Dr. rer. nat. habil. Folkmar Bornemann,pending
+C030,Combinatorial Structures,Combinatorial Structures,Prof. Dr. rer. nat. Andreas Wiese,pending
+C030,Combinatorial Structures,Complexity,Prof. Dr. rer. nat. Andreas Wiese; Prof. Dr. rer. nat. Susanne Albers,pending
+C030,Combinatorial Structures,Data Structures,Prof. Dr. rer. nat. Susanne Albers,pending
+C030,Combinatorial Structures,Discrete Mathematics,Prof. Dr. rer. nat. Stefan Weltge,pending
+C031,Cloud Networking,Cloud Computing,Prof. Dr. Sebastian Werner; Prof. Dr. rer. nat. Viktor Leis; Prof. Dr.-Ing. Jörg Ott; Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska,pending
+C031,Cloud Networking,Cloud Networking,Prof. Dr.-Ing. Wolfgang Kellerer,pending
+C031,Cloud Networking,Cloud-To-Edge Continuum,Prof. Dr.-Ing. Georg Carle,pending
+C031,Cloud Networking,Edge Computing,Prof. Dr. Erika Covi; Prof. Dr.-Ing. Jörg Ott,pending
+C031,Cloud Networking,Software-Defined Networking,Prof. Dr.-Ing. Wolfgang Kellerer,pending
+C032,Magnetism,Electromagnetics,Prof. Dr.-Ing. Thomas Eibert,pending
+C032,Magnetism,Magnetic Fusion,Prof. Dr. Eric Sonnendrücker,pending
+C032,Magnetism,Magnetism,Prof. Dr.-Ing. habil. Markus Becherer,pending
+C032,Magnetism,Magnonics,Prof. Dr.-Ing. habil. Markus Becherer,pending
+C032,Magnetism,Plasma Physics,Prof. Dr. Eric Sonnendrücker,pending
+C033,Uncertainty Analysis,Error Control,Prof. Dr. Gero Friesecke,pending
+C033,Uncertainty Analysis,Error Correction,Prof. Dr. Robert König,pending
+C033,Uncertainty Analysis,Optimization under Uncertainty,Prof. Dr. rer. nat. Michael Ulbrich,pending
+C033,Uncertainty Analysis,Uncertainty Analysis,Prof. Dr. rer. nat. Elisabeth Ullmann,pending
+C033,Uncertainty Analysis,Uncertainty Propagation,Prof. Dr. rer. nat. Elisabeth Ullmann,pending
+C034,Virtual Reality,Extended Reality,Prof. Dr.-Ing. Bernhard Seeber,pending
+C034,Virtual Reality,Simulation,Prof. Dr. rer. nat. Barbara Wohlmuth,pending
+C034,Virtual Reality,Virtual Environments,Prof. Dr. techn. Johanna Pirker,pending
+C034,Virtual Reality,Virtual Reality,Prof. Dr. Stefan Wagner; Prof. Dr. techn. Johanna Pirker; Prof. Dr.-Ing. Bernhard Seeber,pending
+C034,Virtual Reality,Virtualization,Prof. Dr.-Ing. Jörg Ott,pending
+C035,Game Theory,Algorithmic Game Theory,Prof. Dr. Felix Brandt; Prof. Dr. rer. nat. Susanne Albers,pending
+C035,Game Theory,Game Studies,Prof. Dr. Velvet Spors,pending
+C035,Game Theory,Game Theory,Prof. Dr. Martin Bichler,pending
+C035,Game Theory,Gamification,Prof. Dr. Velvet Spors,pending
+C036,Correctness,Correctness,Prof. Dr. Reto Achermann,pending
+C036,Correctness,Deliberation,Prof. Dr. Jürgen Pfeffer,pending
+C036,Correctness,Logic,Prof. Dr. Florian Zuleger; Prof. Dr. rer. nat. Christian Liedtke,pending
+C036,Correctness,Misinformation,Prof. Dr. Jürgen Pfeffer,pending
+C037,Pattern Formation,Diffusion,Prof. Dr. Stefan Bauer,pending
+C037,Pattern Formation,Entropy,Prof. Dr. rer. nat. Johannes Zimmer,pending
+C037,Pattern Formation,Growth Processes,Prof. Dr. rer. nat. habil. Folkmar Bornemann,pending
+C037,Pattern Formation,Pattern Formation,Prof. Dr. Christian Kühn,pending
+C038,Cochlear Implants,Auditory Neuroprosthesis,Prof. Dr. Wilhelm Wimmer,pending
+C038,Cochlear Implants,Cochlear Implants,Prof. Dr. Wilhelm Wimmer; Prof. Dr.-Ing. Bernhard Seeber,pending
+C038,Cochlear Implants,Implants,Prof. Dr. rer. nat. Oliver Hayden,pending
+C039,Cancer Research,Cancer,Prof. Ph.D. Donna Ankerst,pending
+C039,Cancer Research,Cancer Research,Prof. Dr. rer. nat. habil. Nina Gantert,pending
+C039,Cancer Research,Therapeutics,Prof. Dr. rer. nat. Oliver Hayden,pending
+C040,Partial Differential Equation Analysis,Differential Equations,Prof. Dr. rer. nat. Christina Kuttler; Prof. Dr. rer. nat. Johannes Zimmer,pending
+C040,Partial Differential Equation Analysis,Partial Differential Equation Analysis,Prof. Dr. rer. nat. Barbara Wohlmuth,pending
+C040,Partial Differential Equation Analysis,Partial Differential Equation Solving,Prof. Dr.-Ing. Nils Thürey,pending
+C041,Digital Health,Digital Behavioral Data,Prof. Dr. Jürgen Pfeffer,pending
+C041,Digital Health,Digital Health,Prof. Dr. rer. nat. Ali Sunyaev,pending
+C041,Digital Health,Digital Medicine,Prof. Dr. rer. nat. Florian Matthes,pending
+C042,Digital Research Infrastructure,Digital Research Infrastructure,Prof. Dr.-Ing. Georg Carle,pending
+C042,Digital Research Infrastructure,Large-Scale Digital Experimentation,Prof. Dr.-Ing. Georg Carle,pending
+C042,Digital Research Infrastructure,Reproducible Research,Prof. Dr.-Ing. Georg Carle,pending
+C043,Satellites,Drone Swarms,Prof. Dr.sc. ETH Zürich Angela Schöllig,pending
+C043,Satellites,Satellites,Prof. Dr. phil. Tobias Vogl,pending
+C043,Satellites,Space Systems,Prof. Dr. phil. Tobias Vogl,pending
+C044,Memory Systems,Emerging Memory Technologies,Prof. Dr. Erika Covi,pending
+C044,Memory Systems,Memory Management,Prof. Dr. Reto Achermann,pending
+C044,Memory Systems,Memory Systems,Prof. Dr. rer. nat. Martin Schulz,pending
+C045,Freedom,Freedom,Prof. Dr. Jürgen Pfeffer,pending
+C045,Freedom,Playfulness,Prof. Dr. Velvet Spors,pending
+C045,Freedom,Sustainability,Prof. Dr. Sebastian Werner,pending
+C046,High-Frequency Systems,High-Frequency Circuits,Prof. Dr.-Ing. Thomas Eibert,pending
+C046,High-Frequency Systems,High-Frequency Systems,Prof. Dr.-Ing. Thomas Eibert,pending
+C046,High-Frequency Systems,Line Transmission Technology,Prof. Dr.-Ing. Norbert Hanik,pending
+C047,Mathematical Physics,Mathematical Physics,Prof. Dr. rer. nat. Murad Alim,pending
+C047,Mathematical Physics,Mathematics,Prof. Dr. Michael-Marc Wolf,pending
+C047,Mathematical Physics,Statistical Physics,Prof. Dr. rer. nat. Daniel Matthes,pending
+C048,Microscopy,Mechanobiology,Prof. Dr. Ghulam Destgeer,pending
+C048,Microscopy,Microscopy,Prof. Dr. rer. nat. Oliver Hayden,pending
+C048,Microscopy,Objective Morphometry,Prof. Dr. Wilhelm Wimmer,pending
+C049,Asymptotic Expansions,Asymptotic Expansions,Prof. Dr. rer. nat. habil. Folkmar Bornemann,pending
+C049,Asymptotic Expansions,Nonsmooth Analysis,Prof. Dr. rer. nat. Michael Ulbrich,pending
+C050,Bifurcations,Bifurcations,Prof. Dr. Christian Kühn,pending
+C050,Bifurcations,Nonlinear Dynamics,Prof. Dr. Christian Kühn,pending
+C051,Brain-Computer Interfaces,Brain-Computer Interfaces,Prof. Dr. Bernhard Wolfrum; Prof. Dr. Wilhelm Wimmer,pending
+C051,Brain-Computer Interfaces,Electroencephalography (EEG),Prof. Dr.-Ing. Bernhard Seeber,pending
+C052,High-Dimensional Problems,Curse of Dimensionality,Prof. Dr. Gero Friesecke,pending
+C052,High-Dimensional Problems,High-Dimensional Problems,Prof. Dr. Gero Friesecke,pending
+C053,Deep Space Networking,Deep Space Networking,Prof. Dr.-Ing. Jörg Ott,pending
+C053,Deep Space Networking,Satellite Networking (5G/6G),Prof. Dr.-Ing. Jörg Ott,pending
+C054,Risk Measure,Dependence Measure,Prof. Dr. rer. nat. Matthias Scherer,pending
+C054,Risk Measure,Risk Measure,Prof. Dr. rer. nat. Matthias Scherer,pending
+C055,Speculative Design,Design-Technology Co-Optimization (DTCO),Prof. Dr. Erika Covi,pending
+C055,Speculative Design,Speculative Design,Prof. Dr. Velvet Spors,pending
+C056,Integrable Probability Theory,Integrable Probability Theory,Prof. Dr. rer. nat. habil. Folkmar Bornemann,pending
+C056,Integrable Probability Theory,Integrable Systems,Prof. Dr. rer. nat. habil. Folkmar Bornemann; Prof. Dr. rer. nat. habil. Tim-Nikolai Hoffmann,pending
+C057,Inverse Problems,Inverse Problems,Prof. Dr.-Ing. Thomas Eibert,pending
+C057,Inverse Problems,Statistical (bayesian) Inverse Problems,Prof. Dr. rer. nat. Elisabeth Ullmann,pending
+C058,Scale-Bridging,Multiscale Analysis,Prof. Dr. Christian Kühn,pending
+C058,Scale-Bridging,Scale-Bridging,Prof. Dr. rer. nat. Johannes Zimmer,pending
+C059,Non-Equilibrium Thermodynamics,Non-Equilibrium Thermodynamics,Prof. Dr. rer. nat. Johannes Zimmer,pending
+C059,Non-Equilibrium Thermodynamics,Thermodynamic Models,Prof. Dr. rer. nat. Daniel Matthes,pending
+C060,Nonlinear Optics,Nonlinear Optics,Prof. Dr.-Ing. Norbert Hanik,pending
+C060,Nonlinear Optics,Optical Communication Systems,Prof. Dr.-Ing. Norbert Hanik,pending
+C061,Orchestration and Scheduling Systems,Orchestration and Scheduling Systems,Prof. Dr.-Ing. Jörg Ott,pending
+C061,Orchestration and Scheduling Systems,Scheduling,Prof. Dr. Reto Achermann,pending
+C062,Physical Layer Algorithms,Physical Layer Algorithms,Prof. Dr.-Ing. Wolfgang Utschick,pending
+C062,Physical Layer Algorithms,Structure-Preserving Methods,Prof. Dr. Eric Sonnendrücker,pending
+C063,Polyhedra,Polyhedra,Prof. Dr. rer. nat. Stefan Weltge,pending
+C063,Polyhedra,Polyhedral Combinatorics,Prof. Dr. rer. nat. Andreas Schulz,pending
+C064,Representation Theory,Representation Theory,Prof. Dr. rer. nat. Murad Alim,pending
+C064,Representation Theory,Type Theory,Prof. Dr. rer. nat. Christian Liedtke,pending
+C065,Single Cells,Single Cells,Prof. Dr. Ghulam Destgeer,pending
+C065,Single Cells,Vesicles,Prof. Dr. rer. nat. Oliver Hayden,pending
+C066,6G,6G,Prof. Dr.-Ing. Wolfgang Utschick,pending
+C067,Analog Circuit Design,Analog Circuit Design,Prof. Dr. Erika Covi; Prof. Dr.-Ing. Ralf Brederlow,pending
+C068,Attention,Attention,Prof. Dr.-Ing. Bernhard Seeber,pending
+C069,Causality,Causality,Prof. Dr. Niki Kilbertus,pending
+C070,Cleanroom,Cleanroom,Prof. Dr.-Ing. habil. Markus Becherer,pending
+C071,Clinical Risk Prediction,Clinical Risk Prediction,Prof. Ph.D. Donna Ankerst,pending
+C072,Copula,Copula,Prof. Dr. rer. nat. Matthias Scherer,pending
+C073,Electrochemical Biosensors,Electrochemical Biosensors,Prof. Dr. Bernhard Wolfrum,pending
+C074,Elliptic Curves,Elliptic Curves,Prof. Dr. Lorenz Panny,pending
+C075,Fredholm Determinants,Fredholm Determinants,Prof. Dr. rer. nat. habil. Folkmar Bornemann,pending
+C076,HPCQC,HPCQC,Prof. Dr.-Ing. Robert Wille,pending
+C077,Insurance Pricing,Insurance Pricing,Prof. Dr. rer. nat. Matthias Scherer,pending
+C078,Isogenies,Isogenies,Prof. Dr. Lorenz Panny,pending
+C079,Knowledge Graphs,Knowledge Graphs,Prof. Dr.-Ing. Maribel-Acosta Deibe,pending
+C080,Lattices,Lattices,Prof. Dr. Lorenz Panny,pending
+C081,Multi-Fidelity Estimators,Multi-Fidelity Estimators,Prof. Dr. rer. nat. Elisabeth Ullmann,pending
+C082,Painlevé Transcendents,Painlevé Transcendents,Prof. Dr. rer. nat. habil. Folkmar Bornemann,pending
+C083,Rare Events,Rare Events,Prof. Dr. rer. nat. Elisabeth Ullmann,pending
+C084,Spin Glasses,Spin Glasses,Prof. Dr. Simone Warzel,pending
+C085,Strategic It Management,Strategic It Management,Prof. Dr. rer. nat. Florian Matthes,pending

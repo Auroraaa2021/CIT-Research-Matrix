@@ -1,0 +1,11 @@
+{
+  "model": "sentence-transformers/all-mpnet-base-v2",
+  "distance_threshold": 0.75,
+  "similarity_threshold": 0.5,
+  "top_k": 15,
+  "professor_count": 111,
+  "cluster_count": 50,
+  "topic_count": 43,
+  "singleton_clusters": 11,
+  "review_status": "pending"
+}
