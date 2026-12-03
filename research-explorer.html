@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Research Explorer | CIT Research Matrix</title>
+    <meta name="description" content="Explore automatically generated semantic research clusters across CIT professors (EE, CE, CS, MATH).">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="assets/shared.css">
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="assets/professor-profile.js"></script>
+    <style>
+        :root {
+            --bg: #f9f9f9; --card: #fff; --border: #e3e3e3; --text: #333; --muted: #666; --faint: #999;
+            --accent: #0065bd; --radius: 8px; --shadow: 0 2px 10px rgba(0,0,0,0.06);
+        }
+        * { box-sizing: border-box; }
+        html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+        /* --- Top bar (matches the Network Map's filter bar) --- */
+        .top-bar {
+            position: sticky; top: 0; height: 60px; background: #fff; border-bottom: 1px solid #ddd;
+            display: flex; align-items: center; gap: 6px; padding: 0 16px; z-index: 20; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .divider { width: 1px; height: 30px; background: #eee; }
+        .top-bar-title { font-size: 13px; color: var(--muted); margin-left: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+        main { padding: 20px; display: flex; flex-direction: column; gap: 16px; max-width: 1600px; margin: 0 auto; }
+
+        /* --- Header & stats --- */
+        .page-header { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between; }
+        .page-header h1 { margin: 0 0 4px; font-size: 22px; color: #222; }
+        .page-header p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+        .stats { display: flex; gap: 10px; flex-wrap: wrap; }
+        .stat { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 16px; min-width: 150px; box-shadow: var(--shadow); }
+        .stat-value { font-size: 22px; font-weight: 700; color: var(--accent); line-height: 1.2; font-variant-numeric: tabular-nums; }
+        .stat-total { font-size: 13px; font-weight: 500; color: var(--faint); }
+        .stat-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+
+        .note {
+            background: #eef5fc; border: 1px solid #cfe2f5; border-radius: var(--radius);
+            padding: 10px 14px; font-size: 13px; color: #24425f; line-height: 1.5;
+        }
+        .note strong { color: #0b2a4a; }
+
+        /* --- Controls --- */
+        .controls {
+            background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+            padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: center;
+        }
+        .control { display: flex; align-items: center; gap: 8px; }
+        .control-label { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+        .search-input {
+            width: 300px; max-width: 100%; padding: 8px 12px; border: 1px solid #ccc; border-radius: 20px; font-size: 14px; font-family: inherit;
+        }
+        .search-input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0,101,189,0.15); }
+        .control-search { flex: 1 1 260px; }
+        .control-search .search-input { flex: 1; }
+
+        .filter-btn {
+            padding: 6px 12px; border-radius: 20px; cursor: pointer; font-family: inherit;
+            font-size: 13px; font-weight: 600; user-select: none; transition: all 0.2s; border: 2px solid transparent;
+            opacity: 0.5; filter: grayscale(100%);
+        }
+        .filter-btn[aria-pressed="true"] { opacity: 1; filter: grayscale(0%); box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+        .filter-btn:focus-visible, .seg button:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+        .range { display: flex; align-items: center; gap: 8px; }
+        .range input { width: 120px; accent-color: var(--accent); }
+        .range output { min-width: 22px; font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums; }
+
+        .seg { display: inline-flex; border: 1px solid #ccc; border-radius: 20px; overflow: hidden; }
+        .seg button { border: none; background: #fff; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--muted); font-family: inherit; }
+        .seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+
+        .btn {
+            padding: 7px 14px; border-radius: 20px; border: 1px solid #ccc; background: #fff; cursor: pointer;
+            font-size: 13px; font-weight: 600; color: var(--text); font-family: inherit; transition: background 0.2s;
+        }
+        .btn:hover { background: #f1f3f5; }
+
+        /* --- Map + panel layout --- */
+        .workspace { display: flex; gap: 16px; align-items: stretch; }
+        .map-card {
+            flex: 7 1 0; min-width: 0; position: relative; background: var(--card); border: 1px solid var(--border);
+            border-radius: var(--radius); box-shadow: var(--shadow); height: calc(100vh - 140px); min-height: 520px; overflow: hidden;
+        }
+        .panel {
+            flex: 3 1 0; min-width: 300px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+            box-shadow: var(--shadow); height: calc(100vh - 140px); min-height: 520px; overflow-y: auto; padding: 18px;
+        }
+        #bubbleSvg { width: 100%; height: 100%; display: block; cursor: grab; }
+        #bubbleSvg:active { cursor: grabbing; }
+
+        .map-overlay { position: absolute; display: flex; gap: 6px; z-index: 5; }
+        .zoom-controls { top: 12px; right: 12px; flex-direction: column; }
+        .zoom-controls button {
+            width: 34px; height: 34px; border-radius: 6px; border: 1px solid #ddd; background: #fff; cursor: pointer;
+            font-size: 18px; color: #333; box-shadow: 0 1px 4px rgba(0,0,0,0.08); font-family: inherit; line-height: 1;
+        }
+        .zoom-controls button:hover { background: #f1f3f5; }
+        .zoom-controls button.reset { font-size: 11px; font-weight: 700; }
+        .legend {
+            left: 12px; bottom: 12px; background: rgba(255,255,255,0.94); border: 1px solid #eee; border-radius: 8px;
+            padding: 8px 12px; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: #444; max-width: calc(100% - 24px); box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .legend-title { font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; font-size: 11px; width: 100%; }
+        .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+        .swatch { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid; display: inline-block; flex-shrink: 0; }
+        .swatch.mixed { border-style: dashed; }
+        .map-hint { top: 12px; left: 12px; font-size: 12px; color: var(--faint); pointer-events: none; }
+        .empty-map { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; color: var(--faint); font-size: 14px; text-align: center; padding: 20px; }
+        .empty-map.show { display: flex; }
+
+        /* --- Bubbles --- */
+        .bubble circle { transition: opacity 0.3s, stroke-width 0.2s; cursor: pointer; }
+        .bubble text { pointer-events: none; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-anchor: middle; dominant-baseline: middle; }
+        .bubble .label-name { font-weight: 600; }
+        .bubble .label-count { opacity: 0.85; }
+        .bubble text { transition: opacity 0.3s; }
+        .bubble.is-faded circle, .bubble.is-faded text { opacity: 0.2; }
+        .bubble { outline: none; }
+        .bubble:focus-visible circle { stroke: var(--accent) !important; stroke-width: 3px; }
+        .bubble.is-selected circle { stroke: #0065bd !important; stroke-width: 3px; }
+        .bubble:hover circle { filter: brightness(0.96); }
+
+        /* --- Tooltip --- */
+        .tooltip {
+            position: absolute; pointer-events: none; background: #fff; border: 1px solid #ddd; border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15); padding: 10px 12px; font-size: 12px; color: #333; min-width: 200px; max-width: 260px;
+            opacity: 0; transition: opacity 0.15s; z-index: 10;
+        }
+        .tooltip.show { opacity: 1; }
+        .tooltip h3 { margin: 0 0 6px; font-size: 14px; color: #222; line-height: 1.3; }
+        .tooltip-row { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 3px; }
+        .tooltip-row span:last-child { font-weight: 700; font-variant-numeric: tabular-nums; }
+
+        /* --- Department distribution bar --- */
+        .dist-bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: #f0f0f0; margin: 6px 0; }
+        .dist-bar span { height: 100%; transition: width 0.4s; }
+        .dist-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: #555; }
+        .dist-legend .item { display: inline-flex; align-items: center; gap: 5px; }
+        .dist-legend .dot { width: 9px; height: 9px; border-radius: 50%; border: 1px solid; }
+
+        /* --- Detail panel --- */
+        .panel-empty h2 { font-size: 16px; margin: 0 0 8px; color: #222; }
+        .panel-empty p, .panel-empty li { font-size: 13px; color: var(--muted); line-height: 1.6; }
+        .panel-empty ul { padding-left: 18px; margin: 8px 0; }
+        .panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
+        .panel-head h2 { margin: 0; font-size: 18px; color: #222; line-height: 1.3; text-wrap: balance; }
+        .panel-id { font-size: 11px; color: var(--faint); letter-spacing: 0.5px; }
+        .panel-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+        .panel-stat { background: #f7f9fb; border: 1px solid #edf0f3; border-radius: 6px; padding: 8px 10px; }
+        .panel-stat .v { font-size: 18px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+        .panel-stat .l { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; }
+        .section { margin-bottom: 18px; }
+        .section-title { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; font-weight: 700; color: var(--faint); text-transform: uppercase; letter-spacing: 0.5px; margin: 0 0 8px; }
+        .section-title .count { font-weight: 600; color: var(--faint); }
+        .section-hint { font-size: 12px; color: var(--faint); margin: -4px 0 8px; line-height: 1.4; }
+
+        .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+        .chip {
+            border: 1px solid #d6dde4; background: #f7f9fb; color: #333; border-radius: 14px; padding: 4px 10px;
+            font-size: 12px; cursor: pointer; font-family: inherit; transition: all 0.15s; text-align: left;
+        }
+        .chip:hover { border-color: var(--accent); color: var(--accent); }
+        .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+        .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+        .prof-list { list-style: none; margin: 0; padding: 0; }
+        .prof-btn {
+            width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 8px; text-align: left;
+            padding: 8px 6px; border: none; border-bottom: 1px solid #f3f3f3; background: none; cursor: pointer;
+            font-size: 13px; color: #333; font-family: inherit; transition: opacity 0.2s, background 0.2s; border-radius: 4px;
+        }
+        .prof-btn:hover { background: #f5f8fb; color: var(--accent); }
+        .prof-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+        .prof-btn.is-dim { opacity: 0.35; }
+        .prof-btn.is-hit { background: #eef5fc; font-weight: 600; }
+        .prof-btn .mini-tag { flex-shrink: 0; }
+
+        .count-list { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+        .count-list li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px solid #f5f5f5; line-height: 1.4; }
+        .count-list .name { display: flex; align-items: center; gap: 6px; min-width: 0; }
+        .count-list .num { font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; flex-shrink: 0; }
+        .count-list .sub { display: block; font-size: 11px; color: var(--faint); }
+        .muted { font-size: 13px; color: var(--faint); margin: 0; }
+
+        @media (max-width: 960px) {
+            .workspace { flex-direction: column; }
+            .map-card { height: 540px; min-height: 0; flex: none; }
+            .panel { height: auto; max-height: none; min-width: 0; flex: none; }
+            .search-input { width: 100%; }
+        }
+        @media (max-width: 600px) {
+            main { padding: 12px; }
+            .top-bar-title, .top-bar .divider { display: none; }
+            .map-card { height: 440px; }
+            .stat { min-width: 0; flex: 1 1 30%; padding: 8px 10px; }
+            .stat-value { font-size: 18px; }
+            .map-hint { display: none; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { transition-duration: 0.01ms !important; }
+        }
+    </style>
+</head>
+<body>
+    <header class="top-bar">
+        <nav class="site-nav" aria-label="Site">
+            <a href="index.html" class="site-nav-link">Network Map</a>
+            <a href="research-explorer.html" class="site-nav-link active" aria-current="page">Research Explorer</a>
+        </nav>
+        <div class="divider"></div>
+        <span class="top-bar-title">Semantic research clusters (similarity threshold 0.675)</span>
+    </header>
+
+    <main>
+        <section class="page-header" aria-labelledby="pageTitle">
+            <div>
+                <h1 id="pageTitle">Research Explorer</h1>
+                <p>Explore research themes across CIT professors. Each bubble is one cluster of related research keywords.</p>
+            </div>
+            <div class="stats" aria-live="polite">
+                <div class="stat"><div class="stat-value"><span id="statClusters">–</span> <span class="stat-total" id="statClustersTotal"></span></div><div class="stat-label">Clusters</div></div>
+                <div class="stat"><div class="stat-value"><span id="statKeywords">–</span> <span class="stat-total" id="statKeywordsTotal"></span></div><div class="stat-label">Unique keywords</div></div>
+                <div class="stat"><div class="stat-value"><span id="statProfs">–</span> <span class="stat-total" id="statProfsTotal"></span></div><div class="stat-label">Represented professors</div></div>
+            </div>
+        </section>
+
+        <p class="note" role="note">
+            <strong>About these clusters:</strong> they are automatically generated research themes based on the semantic similarity of self-reported keywords, <strong>not</strong> official CIT Research Groups.
+            Bubble position and proximity carry no meaning and should not be read as semantic similarity, and shared cluster membership is not evidence of actual collaboration between professors.
+        </p>
+
+        <section class="controls" aria-label="Search and filters">
+            <div class="control control-search">
+                <label class="control-label" for="searchInput">Search</label>
+                <input id="searchInput" class="search-input" type="search" placeholder="Cluster, keyword or professor…" autocomplete="off">
+            </div>
+            <div class="control" role="group" aria-labelledby="deptLabel">
+                <span class="control-label" id="deptLabel">Departments</span>
+                <div id="deptFilters" style="display:flex; gap:5px;"></div>
+            </div>
+            <div class="control">
+                <label class="control-label" for="minProfs">Min. professors</label>
+                <div class="range">
+                    <input id="minProfs" type="range" min="1" max="1" value="1" step="1">
+                    <output id="minProfsValue" for="minProfs">1</output>
+                </div>
+            </div>
+            <div class="control" role="group" aria-labelledby="sizeLabel">
+                <span class="control-label" id="sizeLabel">Size by</span>
+                <div class="seg" id="sizeToggle">
+                    <button type="button" data-size="professors" aria-pressed="true">Professors</button>
+                    <button type="button" data-size="keywords" aria-pressed="false">Keywords</button>
+                </div>
+            </div>
+            <button type="button" class="btn" id="resetFilters">Reset filters</button>
+        </section>
+
+        <div class="workspace">
+            <section class="map-card" id="mapCard" aria-label="Research cluster bubble map">
+                <svg id="bubbleSvg" role="img" aria-label="Bubble map of research clusters"></svg>
+                <div class="map-overlay map-hint">Scroll to zoom · drag to pan · click a bubble for details</div>
+                <div class="map-overlay zoom-controls">
+                    <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+                    <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+                    <button type="button" id="zoomReset" class="reset" aria-label="Reset view">1:1</button>
+                </div>
+                <div class="map-overlay legend" id="legend" aria-label="Department colour legend"></div>
+                <div class="empty-map" id="emptyMap">No clusters match the current filters.</div>
+                <div class="tooltip" id="tooltip" role="tooltip"></div>
+            </section>
+
+            <aside class="panel" id="detailPanel" aria-live="polite" aria-label="Cluster details"></aside>
+        </div>
+    </main>
+
+    <div id="infoDrawer" class="drawer" role="dialog" aria-labelledby="drawerTitle">
+        <div class="drawer-header">
+            <h2 id="drawerTitle">Title</h2>
+            <button type="button" class="close-btn" aria-label="Close profile" onclick="CITProfile.closeProfessorProfile()">&times;</button>
+        </div>
+        <div class="drawer-body">
+            <div id="drawerList"></div>
+        </div>
+    </div>
+
+<script>
+(function () {
+    const CLUSTERS_URL = 'semantic_output/threshold_0.675/research_clusters.json';
+    const PROFESSORS_URL = 'data.json';
+
+    const { DEPT_STYLE, escapeHtml: esc, visibleGroups, openProfessorProfile, closeProfessorProfile } = window.CITProfile;
+    const DEPTS = ['EE', 'CE', 'CS', 'MATH'];
+    const DEPT_SORT = ['CS', 'CE', 'EE', 'MATH'];
+    const MIXED_STYLE = { color: '#ffffff', labelColor: '#455a64', border: '#90a4ae' };
+    const UNKNOWN_STYLE = { color: '#eee', labelColor: '#333', border: '#ccc' };
+    const styleFor = key => key === 'MIXED' ? MIXED_STYLE : (DEPT_STYLE[key] || UNKNOWN_STYLE);
+
+    const fold = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+    const nameKey = s => String(s || '').normalize('NFC').replace(/\s+/g, ' ').trim();
+    const kwKey = s => fold(s).replace(/\s+/g, ' ');
+
+    const state = { depts: new Set(DEPTS), search: '', minProfs: 1, sizeBy: 'professors', selectedId: null, activeKeyword: null };
+    let baseClusters = [];
+    let viewById = new Map();
+    let maxProfCount = 1;
+
+    // ---------- Data ----------
+    async function fetchJson(url) {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`Failed to load ${url} (${res.status})`);
+        return res.json();
+    }
+
+    function buildBaseClusters(rawClusters, rawProfs) {
+        const profByName = new Map(rawProfs.map(p => [nameKey(p.name), p]));
+        return rawClusters.map(c => ({
+            id: c.cluster_id,
+            name: c.name,
+            keywords: c.keywords || [],
+            members: (c.professors || []).map(n => profByName.get(nameKey(n)) || {
+                name: n, dept: 'Unknown', research_keywords: [], research_group: [], potential_research_areas: [], unmatched: true
+            })
+        }));
+    }
+
+    function countDepts(members) {
+        const counts = {};
+        members.forEach(p => { counts[p.dept] = (counts[p.dept] || 0) + 1; });
+        return counts;
+    }
+
+    function dominantDept(counts, total) {
+        if (!total) return 'MIXED';
+        const [top, n] = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+        return n / total > 0.5 ? top : 'MIXED';
+    }
+
+    // Applies the department filter to one cluster: only professors from selected departments
+    // count, and only keywords reported by those professors are kept.
+    function deriveCluster(c) {
+        const allDepts = state.depts.size === DEPTS.length;
+        const members = allDepts ? c.members : c.members.filter(p => state.depts.has(p.dept));
+        let keywords = c.keywords;
+        if (!allDepts) {
+            const reported = new Set(members.flatMap(p => (p.research_keywords || []).map(kwKey)));
+            keywords = c.keywords.filter(k => reported.has(kwKey(k)));
+        }
+        const deptCounts = countDepts(members);
+        return {
+            ...c, members, keywords, deptCounts,
+            profCount: members.length, kwCount: keywords.length,
+            dominant: dominantDept(deptCounts, members.length)
+        };
+    }
+
+    function matchesSearch(c, q) {
+        if (!q) return true;
+        return fold(c.name).includes(q) || c.keywords.some(k => fold(k).includes(q)) || c.members.some(p => fold(p.name).includes(q));
+    }
+
+    function computeView() {
+        const q = fold(state.search);
+        const derived = baseClusters.map(deriveCluster);
+        viewById = new Map(derived.map(d => [d.id, d]));
+        return derived.filter(d => d.profCount > 0 && d.profCount >= state.minProfs && matchesSearch(d, q));
+    }
+
+    function summarize(clusters) {
+        const kws = new Set(), profs = new Set();
+        clusters.forEach(c => { c.keywords.forEach(k => kws.add(kwKey(k))); c.members.forEach(p => profs.add(nameKey(p.name))); });
+        return { clusters: clusters.length, keywords: kws.size, profs: profs.size };
+    }
+
+    // ---------- Shared renderers ----------
+    function deptOrderedEntries(counts) {
+        return DEPT_SORT.filter(d => counts[d]).map(d => [d, counts[d]])
+            .concat(Object.entries(counts).filter(([d]) => !DEPT_SORT.includes(d)));
+    }
+
+    function distributionHtml(counts, total) {
+        const entries = deptOrderedEntries(counts);
+        const bar = entries.map(([d, n]) => {
+            const s = styleFor(d);
+            return `<span style="width:${(n / total) * 100}%; background:${s.color}; box-shadow: inset 0 0 0 1px ${s.border};" title="${esc(d)}: ${n}"></span>`;
+        }).join('');
+        const legend = entries.map(([d, n]) => {
+            const s = styleFor(d);
+            return `<span class="item"><span class="dot" style="background:${s.color}; border-color:${s.border}"></span>${esc(d)} ${n} (${Math.round((n / total) * 100)}%)</span>`;
+        }).join('');
+        return `<div class="dist-bar" aria-hidden="true">${bar}</div><div class="dist-legend">${legend}</div>`;
+    }
+
+    function deptTag(dept) {
+        const s = styleFor(dept);
+        return `<span class="mini-tag" style="background:${s.color}; color:${s.labelColor}; border:1px solid ${s.border}">${esc(dept)}</span>`;
+    }
+
+    const dominantLabel = d => d === 'MIXED' ? 'Mixed' : d;
+
+    // ---------- Stats ----------
+    let totals = null;
+    function renderStats(visible) {
+        const s = summarize(visible);
+        const set = (id, v, t) => {
+            document.getElementById(id).textContent = v;
+            document.getElementById(id + 'Total').textContent = v === t ? '' : `/ ${t}`;
+        };
+        set('statClusters', s.clusters, totals.clusters);
+        set('statKeywords', s.keywords, totals.keywords);
+        set('statProfs', s.profs, totals.profs);
+    }
+
+    // ---------- Bubble map ----------
+    const svg = d3.select('#bubbleSvg');
+    const mapCard = document.getElementById('mapCard');
+    const tooltip = document.getElementById('tooltip');
+    const background = svg.append('rect').attr('class', 'bg').attr('fill', 'transparent');
+    const viewport = svg.append('g').attr('class', 'viewport');
+    const bubbleLayer = viewport.append('g');
+    let width = 0, height = 0, currentK = 1;
+
+    const zoom = d3.zoom().scaleExtent([0.5, 10]).on('zoom', e => {
+        viewport.attr('transform', e.transform);
+        currentK = e.transform.k;
+        updateLabelVisibility();
+        hideTooltip();
+    });
+    svg.call(zoom).on('dblclick.zoom', null);
+
+    background.on('click', () => selectCluster(null));
+
+    function measure() {
+        const r = mapCard.getBoundingClientRect();
+        width = Math.max(200, r.width);
+        height = Math.max(200, r.height);
+        svg.attr('viewBox', `0 0 ${width} ${height}`);
+        background.attr('width', width).attr('height', height);
+    }
+
+    function sizeValue(d) {
+        return state.sizeBy === 'professors' ? d.profCount : Math.max(1, d.kwCount);
+    }
+
+    function wrapName(name, maxChars) {
+        if (name.length <= maxChars) return [name];
+        const words = name.split(/\s+/);
+        const lines = [''];
+        for (const w of words) {
+            const cur = lines[lines.length - 1];
+            if (!cur) lines[lines.length - 1] = w;
+            else if ((cur + ' ' + w).length <= maxChars) lines[lines.length - 1] = cur + ' ' + w;
+            else lines.push(w);
+        }
+        if (lines.length > 2) {
+            lines.length = 2;
+            lines[1] = lines[1].slice(0, Math.max(1, maxChars - 1)) + '…';
+        }
+        return lines.map(l => l.length > maxChars ? l.slice(0, Math.max(1, maxChars - 1)) + '…' : l);
+    }
+
+    function writeLabel(g, d) {
+        const longestWord = d3.max(d.data.name.split(/\s+/), w => w.length) || 1;
+        const fitFs = (d.r * 1.7) / (longestWord * 0.56);
+        const fs = Math.min(d.r * 0.28, 15, Math.max(fitFs, d.r * 0.2));
+        const maxChars = Math.max(1, Math.floor((d.r * 1.7) / (fs * 0.56)));
+        const lines = maxChars >= 4 ? wrapName(d.data.name, maxChars) : [];
+        const metric = state.sizeBy === 'professors'
+            ? `${d.data.profCount} prof${d.data.profCount === 1 ? '' : 's'}`
+            : `${d.data.kwCount} keyword${d.data.kwCount === 1 ? '' : 's'}`;
+        const lh = fs * 1.15;
+        const n = lines.length + 1;
+        const text = g.select('text');
+        const s = styleFor(d.data.dominant);
+        text.attr('fill', s.labelColor).selectAll('tspan').remove();
+        lines.forEach((line, i) => {
+            text.append('tspan').attr('class', 'label-name').attr('x', 0)
+                .attr('y', (i - (n - 1) / 2) * lh).attr('font-size', fs).text(line);
+        });
+        text.append('tspan').attr('class', 'label-count').attr('x', 0)
+            .attr('y', ((n - 1) - (n - 1) / 2) * lh + fs * 0.05).attr('font-size', fs * 0.82).text(metric);
+        g.attr('data-fs', fs).attr('data-has-name', lines.length ? '1' : '0');
+    }
+
+    function updateLabelVisibility() {
+        bubbleLayer.selectAll('g.bubble').each(function () {
+            const g = d3.select(this);
+            const screenFs = (+g.attr('data-fs') || 0) * currentK;
+            const visible = g.attr('data-has-name') === '1' && screenFs >= 8.5;
+            g.select('text').attr('visibility', visible ? 'visible' : 'hidden');
+        });
+    }
+
+    function renderBubbles(visible, animate = true) {
+        document.getElementById('emptyMap').classList.toggle('show', visible.length === 0);
+        let nodes = [];
+        if (visible.length) {
+            const root = d3.hierarchy({ children: visible }).sum(d => d.children ? 0 : sizeValue(d));
+            d3.pack().size([width, height]).padding(4)(root);
+            nodes = root.leaves();
+        }
+        const t = svg.transition().duration(animate ? 650 : 0).ease(d3.easeCubicInOut);
+
+        const sel = bubbleLayer.selectAll('g.bubble').data(nodes, d => d.data.id);
+
+        sel.exit().interrupt().transition(t).style('opacity', 0).remove()
+            .select('circle').attr('r', 0);
+
+        const enter = sel.enter().append('g')
+            .attr('class', 'bubble')
+            .attr('tabindex', 0)
+            .attr('role', 'button')
+            .attr('transform', d => `translate(${d.x},${d.y})`)
+            .style('opacity', 0);
+        enter.append('circle').attr('r', 0).attr('stroke-width', 1.5);
+        enter.append('text').attr('visibility', 'hidden');
+
+        enter.on('mouseenter', (e, d) => showTooltip(e, d.data))
+            .on('mousemove', (e, d) => positionTooltip(e))
+            .on('mouseleave', hideTooltip)
+            .on('click', (e, d) => { e.stopPropagation(); selectCluster(state.selectedId === d.data.id ? null : d.data.id); })
+            .on('keydown', (e, d) => {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectCluster(state.selectedId === d.data.id ? null : d.data.id); }
+            })
+            .on('focus', function (e, d) {
+                const rect = this.getBoundingClientRect();
+                showTooltip({ clientX: rect.left + rect.width / 2, clientY: rect.top + rect.height / 2 }, d.data);
+            })
+            .on('blur', hideTooltip);
+
+        const merged = enter.merge(sel);
+        merged.each(function (d) {
+            const g = d3.select(this);
+            const s = styleFor(d.data.dominant);
+            g.attr('aria-label', `${d.data.name}: ${d.data.profCount} professors, ${d.data.kwCount} keywords, ${dominantLabel(d.data.dominant)} dominant`);
+            g.select('circle')
+                .attr('fill', s.color).attr('stroke', s.border)
+                .attr('stroke-dasharray', d.data.dominant === 'MIXED' ? '4 3' : null);
+            writeLabel(g, d);
+        });
+
+        merged.interrupt().transition(t)
+            .style('opacity', null)
+            .attr('transform', d => `translate(${d.x},${d.y})`)
+            .select('circle').attr('r', d => d.r);
+
+        updateLabelVisibility();
+        updateBubbleHighlight();
+    }
+
+    function updateBubbleHighlight() {
+        const sel = state.selectedId;
+        bubbleLayer.selectAll('g.bubble')
+            .classed('is-selected', d => d.data.id === sel)
+            .classed('is-faded', d => sel !== null && d.data.id !== sel)
+            .attr('aria-pressed', d => String(d.data.id === sel));
+    }
+
+    // ---------- Tooltip ----------
+    function showTooltip(e, c) {
+        tooltip.innerHTML = `
+            <h3>${esc(c.name)}</h3>
+            <div class="tooltip-row"><span>Professors</span><span>${c.profCount}</span></div>
+            <div class="tooltip-row"><span>Keywords</span><span>${c.kwCount}</span></div>
+            ${distributionHtml(c.deptCounts, c.profCount)}`;
+        tooltip.classList.add('show');
+        positionTooltip(e);
+    }
+    function positionTooltip(e) {
+        const r = mapCard.getBoundingClientRect();
+        const tw = tooltip.offsetWidth, th = tooltip.offsetHeight;
+        let x = e.clientX - r.left + 14, y = e.clientY - r.top + 14;
+        if (x + tw > r.width - 8) x = e.clientX - r.left - tw - 14;
+        if (y + th > r.height - 8) y = e.clientY - r.top - th - 14;
+        tooltip.style.left = Math.max(8, x) + 'px';
+        tooltip.style.top = Math.max(8, y) + 'px';
+    }
+    function hideTooltip() { tooltip.classList.remove('show'); }
+
+    // ---------- Detail panel ----------
+    const panel = document.getElementById('detailPanel');
+
+    function renderEmptyPanel(visible) {
+        const s = summarize(visible);
+        panel.innerHTML = `
+            <div class="panel-empty">
+                <h2>Select a cluster</h2>
+                <p>Click any bubble to see its keywords, associated professors, represented CIT Research Groups and proposed research areas.</p>
+                <ul>
+                    <li>Hover a bubble for a quick summary.</li>
+                    <li>Click a keyword to highlight the professors who reported it.</li>
+                    <li>Click a professor to open their profile.</li>
+                </ul>
+                <div class="section">
+                    <h3 class="section-title"><span>Current view</span></h3>
+                    <p class="muted">${s.clusters} clusters · ${s.keywords} keywords · ${s.profs} professors</p>
+                </div>
+            </div>`;
+    }
+
+    function tally(items) {
+        const map = new Map();
+        items.forEach(({ key, label, extra, who }) => {
+            const entry = map.get(key) || { label, extra, who: new Set() };
+            entry.who.add(who);
+            map.set(key, entry);
+        });
+        return [...map.values()].sort((a, b) => b.who.size - a.who.size || a.label.localeCompare(b.label));
+    }
+
+    function renderDetail(c) {
+        const kwActive = state.activeKeyword && c.keywords.some(k => kwKey(k) === state.activeKeyword) ? state.activeKeyword : null;
+        state.activeKeyword = kwActive;
+
+        const members = [...c.members].sort((a, b) => {
+            const oa = DEPT_SORT.indexOf(a.dept), ob = DEPT_SORT.indexOf(b.dept);
+            return ((oa === -1 ? 99 : oa) - (ob === -1 ? 99 : ob)) || a.name.localeCompare(b.name);
+        });
+        const reportedBy = p => (p.research_keywords || []).some(k => kwKey(k) === kwActive);
+        const hits = kwActive ? members.filter(reportedBy).length : 0;
+
+        const groups = tally(c.members.flatMap(p => visibleGroups(p).map(g => ({
+            key: `${g.group_name}|${g.group_dept}`, label: g.group_name, extra: g.group_dept, who: p.name
+        }))));
+        const areas = tally(c.members.flatMap(p => (p.potential_research_areas || []).map(a => ({
+            key: kwKey(a), label: a, who: p.name
+        }))));
+
+        const keywordChips = [...c.keywords].sort((a, b) => a.localeCompare(b)).map(k => {
+            const on = kwKey(k) === kwActive;
+            return `<button type="button" class="chip" data-kw="${esc(kwKey(k))}" aria-pressed="${on}">${esc(k)}</button>`;
+        }).join('');
+
+        const profItems = members.map(p => {
+            const cls = kwActive ? (reportedBy(p) ? 'is-hit' : 'is-dim') : '';
+            return `<li><button type="button" class="prof-btn ${cls}" data-prof="${esc(p.name)}"><span>${esc(p.name)}</span>${deptTag(p.dept)}</button></li>`;
+        }).join('');
+
+        const groupItems = groups.map(g => `
+            <li><span class="name">${deptTag(g.extra)}<span>${esc(g.label)}</span></span><span class="num" title="Professors">${g.who.size}</span></li>`).join('');
+
+        const areaItems = areas.map(a => `
+            <li><span class="name"><span>${esc(a.label)}<span class="sub">${[...a.who].map(esc).join(', ')}</span></span></span><span class="num" title="Professors">${a.who.size}</span></li>`).join('');
+
+        const activeLabel = kwActive ? c.keywords.find(k => kwKey(k) === kwActive) : '';
+
+        panel.innerHTML = `
+            <div class="panel-head">
+                <div>
+                    <div class="panel-id">CLUSTER ${esc(c.id)}</div>
+                    <h2>${esc(c.name)}</h2>
+                </div>
+                <button type="button" class="close-btn" id="clearSelection" aria-label="Clear selection">&times;</button>
+            </div>
+            <div class="panel-stats">
+                <div class="panel-stat"><div class="v">${c.profCount}</div><div class="l">Professors</div></div>
+                <div class="panel-stat"><div class="v">${c.kwCount}</div><div class="l">Keywords</div></div>
+                <div class="panel-stat"><div class="v">${groups.length}</div><div class="l">Research groups</div></div>
+                <div class="panel-stat"><div class="v">${dominantLabel(c.dominant)}</div><div class="l">Dominant dept.</div></div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title"><span>Department distribution</span></h3>
+                ${distributionHtml(c.deptCounts, c.profCount)}
+            </div>
+
+            <div class="section">
+                <h3 class="section-title"><span>Research keywords</span><span class="count">${c.kwCount}</span></h3>
+                <p class="section-hint">Click a keyword to highlight the professors who reported it.</p>
+                <div class="chips">${keywordChips}</div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title"><span>Associated professors</span><span class="count">${kwActive ? `${hits} / ${c.profCount}` : c.profCount}</span></h3>
+                ${kwActive ? `<p class="section-hint">Highlighting professors who reported “${esc(activeLabel)}”.</p>` : ''}
+                <ul class="prof-list">${profItems}</ul>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title"><span>CIT Research Groups represented</span><span class="count">${groups.length}</span></h3>
+                ${groups.length ? `<ul class="count-list">${groupItems}</ul>` : '<p class="muted">None listed.</p>'}
+            </div>
+
+            <div class="section">
+                <h3 class="section-title"><span>Proposed potential research areas</span><span class="count">${areas.length}</span></h3>
+                ${areas.length ? `<ul class="count-list">${areaItems}</ul>` : '<p class="muted">No potential research areas proposed by these professors.</p>'}
+            </div>`;
+    }
+
+    function renderPanel(visible) {
+        const c = state.selectedId ? viewById.get(state.selectedId) : null;
+        if (c && visible.some(v => v.id === c.id)) renderDetail(c);
+        else { state.selectedId = null; state.activeKeyword = null; renderEmptyPanel(visible); }
+    }
+
+    panel.addEventListener('click', e => {
+        const chip = e.target.closest('.chip');
+        if (chip) {
+            state.activeKeyword = state.activeKeyword === chip.dataset.kw ? null : chip.dataset.kw;
+            renderDetail(viewById.get(state.selectedId));
+            const again = panel.querySelector(`.chip[data-kw="${CSS.escape(chip.dataset.kw)}"]`);
+            if (again) again.focus();
+            return;
+        }
+        const prof = e.target.closest('.prof-btn');
+        if (prof) {
+            const c = viewById.get(state.selectedId);
+            const p = c && c.members.find(m => m.name === prof.dataset.prof);
+            if (p) openProfessorProfile(p, { showResearchInterests: true });
+            return;
+        }
+        if (e.target.closest('#clearSelection')) selectCluster(null);
+    });
+
+    // ---------- Orchestration ----------
+    let lastVisible = [];
+    function update(animate = true) {
+        lastVisible = computeView();
+        renderStats(lastVisible);
+        renderBubbles(lastVisible, animate);
+        renderPanel(lastVisible);
+        updateBubbleHighlight();
+    }
+
+    function selectCluster(id) {
+        state.selectedId = id;
+        state.activeKeyword = null;
+        hideTooltip();
+        renderPanel(lastVisible);
+        updateBubbleHighlight();
+    }
+
+    // ---------- Controls ----------
+    function renderLegend() {
+        const items = DEPTS.map(d => {
+            const s = DEPT_STYLE[d];
+            return `<span class="legend-item"><span class="swatch" style="background:${s.color}; border-color:${s.border}"></span>${d}</span>`;
+        }).join('') + `<span class="legend-item"><span class="swatch mixed" style="background:${MIXED_STYLE.color}; border-color:${MIXED_STYLE.border}"></span>Mixed (no dept. &gt; 50%)</span>`;
+        document.getElementById('legend').innerHTML = `<span class="legend-title">Dominant department</span>${items}`;
+    }
+
+    function renderDeptFilters() {
+        document.getElementById('deptFilters').innerHTML = DEPTS.map(d => {
+            const s = DEPT_STYLE[d];
+            return `<button type="button" class="filter-btn" data-dept="${d}" aria-pressed="${state.depts.has(d)}" style="background:${s.color}; color:${s.labelColor}; border-color:${s.border}">${d}</button>`;
+        }).join('');
+    }
+
+    document.getElementById('deptFilters').addEventListener('click', e => {
+        const btn = e.target.closest('.filter-btn');
+        if (!btn) return;
+        const d = btn.dataset.dept;
+        state.depts.has(d) ? state.depts.delete(d) : state.depts.add(d);
+        btn.setAttribute('aria-pressed', String(state.depts.has(d)));
+        update();
+    });
+
+    const searchInput = document.getElementById('searchInput');
+    let searchTimer;
+    searchInput.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => { state.search = searchInput.value; update(); }, 180);
+    });
+
+    const minInput = document.getElementById('minProfs');
+    const minOut = document.getElementById('minProfsValue');
+    minInput.addEventListener('input', () => {
+        state.minProfs = +minInput.value;
+        minOut.textContent = minInput.value;
+        update();
+    });
+
+    document.getElementById('sizeToggle').addEventListener('click', e => {
+        const btn = e.target.closest('button[data-size]');
+        if (!btn || btn.dataset.size === state.sizeBy) return;
+        state.sizeBy = btn.dataset.size;
+        document.querySelectorAll('#sizeToggle button').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        update();
+    });
+
+    document.getElementById('resetFilters').addEventListener('click', () => {
+        state.depts = new Set(DEPTS);
+        state.search = ''; searchInput.value = '';
+        state.minProfs = 1; minInput.value = 1; minOut.textContent = '1';
+        state.sizeBy = 'professors';
+        document.querySelectorAll('#sizeToggle button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.size === 'professors')));
+        renderDeptFilters();
+        update();
+    });
+
+    document.getElementById('zoomIn').addEventListener('click', () => svg.transition().duration(300).call(zoom.scaleBy, 1.5));
+    document.getElementById('zoomOut').addEventListener('click', () => svg.transition().duration(300).call(zoom.scaleBy, 1 / 1.5));
+    document.getElementById('zoomReset').addEventListener('click', () => svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity));
+
+    document.addEventListener('keydown', e => {
+        if (e.key !== 'Escape') return;
+        if (document.getElementById('infoDrawer').classList.contains('open')) closeProfessorProfile();
+        else if (state.selectedId) selectCluster(null);
+    });
+
+    let resizeTimer;
+    new ResizeObserver(() => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => { measure(); renderBubbles(lastVisible, false); }, 120);
+    }).observe(mapCard);
+
+    // ---------- Init ----------
+    async function init() {
+        renderLegend();
+        renderDeptFilters();
+        measure();
+        try {
+            const [rawClusters, rawProfs] = await Promise.all([fetchJson(CLUSTERS_URL), fetchJson(PROFESSORS_URL)]);
+            baseClusters = buildBaseClusters(rawClusters, rawProfs);
+            maxProfCount = d3.max(baseClusters, c => c.members.length) || 1;
+            minInput.max = maxProfCount;
+            totals = summarize(baseClusters.map(c => ({ ...c })));
+            const unmatched = baseClusters.flatMap(c => c.members.filter(p => p.unmatched).map(p => p.name));
+            if (unmatched.length) console.warn('Professors not found in data.json:', [...new Set(unmatched)]);
+            update(true);
+        } catch (err) {
+            console.error(err);
+            document.getElementById('emptyMap').textContent = 'Could not load research data. Please serve this site over HTTP (e.g. GitHub Pages).';
+            document.getElementById('emptyMap').classList.add('show');
+            panel.innerHTML = '';
+        }
+    }
+    init();
+})();
+</script>
+</body>
+</html>
