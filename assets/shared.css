@@ -25,7 +25,7 @@
 .close-btn { cursor: pointer; font-size: 24px; color: #999; background: none; border: none; line-height: 1; padding: 0 4px; }
   .close-btn:hover { color: #333; }
   .drawer-actions { display: flex; align-items: center; gap: 8px; }
-  .copy-emails-btn { cursor: pointer; font-size: 18px; color: #999; background: none; border: none; line-height: 1; padding: 0 4px; }
+  .copy-emails-btn { cursor: pointer; font-size: 18px; color: #999; background: none; border: none; line-height: 1; padding: 0 4px; display: inline-flex; align-items: center; position: relative; top: 2px; }
   .copy-emails-btn:hover { color: #007bff; }
 .drawer-body { flex: 1; padding: 20px; overflow-y: auto; }
 
