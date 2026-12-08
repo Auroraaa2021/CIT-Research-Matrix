@@ -27,8 +27,6 @@ All data comes from an internal research questionnaire answered by CIT professor
    - [Data model: data.json](#25-data-model-datajson)
    - [Data pipeline](#26-data-pipeline)
    - [Common maintenance tasks](#27-common-maintenance-tasks)
-   - [Known quirks, pitfalls and tech debt](#28-known-quirks-pitfalls-and-tech-debt)
-   - [Ideas for future work](#29-ideas-for-future-work)
 
 ---
 
@@ -146,8 +144,9 @@ A shared top navigation (styled by `assets/shared.css`) switches between **Netwo
   - `assets/shared.css`: navigation and drawer styles.
   - `assets/professor-profile.js`: exposes a global `window.CITProfile` with `DEPT_STYLE`, `escapeHtml`, `visibleGroups`, `buildProfessorProfileHtml`, `openProfessorProfile` and `closeProfessorProfile`.
 - **Data is fetched at runtime** with `fetch` / `$.getJSON` from JSON files in the repository. Because of this, the pages **must be served over HTTP**; opening them via `file://` will fail with a "could not load data" message.
+- **Database: Google Sheets.** The source of truth is the [CIT Research Matrix Google Sheet](https://docs.google.com/spreadsheets/d/1AdJkN4nyu5pZikwPwm1-mwDRmT76-woAZ_hqxoxe_ZA/edit?usp=sharing). Its Apps Script automatically generates `data.json` from the sheet (see [Data pipeline](#26-data-pipeline)).
 - **Offline tooling** (not needed to run the site):
-  - `scripts/build-data.mjs` (Node.js) converts the questionnaire Excel export into `data.json`.
+  - `scripts/build-data.mjs` (Node.js) is a legacy converter from the questionnaire Excel export to `data.json`, superseded by the Apps Script.
   - `semantic_clustering.py` (Python) produces the semantic clusters used by the Research Explorer.
   - `compare_clusters.py` (Python) prints a table comparing clustering runs.
 
@@ -165,7 +164,7 @@ A shared top navigation (styled by `assets/shared.css`) switches between **Netwo
 ├── data/
 │   └── Research_Questionnaire_Overview_updated-*.xlsx   # Raw questionnaire export
 ├── scripts/
-│   └── build-data.mjs          # Excel -> data.json converter (see caveats!)
+│   └── build-data.mjs          # Legacy Excel -> data.json converter (replaced by Apps Script)
 ├── semantic_clustering.py      # Keyword embedding + clustering pipeline
 ├── compare_clusters.py         # Compare cluster counts across thresholds
 └── semantic_output/            # Pipeline outputs
@@ -233,29 +232,25 @@ Important conventions:
 ### 2.6 Data pipeline
 
 ```
-Questionnaire (.xlsx)  ──(scripts/build-data.mjs)──►  data.json  ──(semantic_clustering.py)──►  semantic_output/threshold_X/
-                                                         │                                              │
-                                                         ▼                                              ▼
-                                                   index.html                               research-explorer.html
+Google Sheet (database)  ──(Apps Script)──►  data.json  ──(semantic_clustering.py)──►  semantic_output/threshold_X/
+                                                 │                                              │
+                                                 ▼                                              ▼
+                                           index.html                               research-explorer.html
 ```
 
-#### Step 1: Excel to `data.json` (`scripts/build-data.mjs`)
+#### Step 1: Google Sheet to `data.json` (Apps Script)
 
-```bash
-npm i https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz   # SheetJS, one-time (do not commit node_modules)
-node scripts/build-data.mjs [path/to/file.xlsx]
-```
+The database is this Google Sheet:
 
-What it does:
+<https://docs.google.com/spreadsheets/d/1AdJkN4nyu5pZikwPwm1-mwDRmT76-woAZ_hqxoxe_ZA/edit?usp=sharing>
 
-- Reads the first sheet of the questionnaire export.
-- Splits multi-line cells (one answer per line) and drops `"None of the above"`.
-- Re-uses titled names, departments and websites from the **existing** `data.json` by fuzzy name matching (first + last name, umlaut-folded).
-- Infers a research group's department from the existing data, with a few hard-coded overrides.
-- Normalises free-text "other research unit" answers through the `OTHERS` lookup table. Answers that are not in the table are printed as `unmapped others:`, so add them to the table and re-run.
-- Prints diagnostics: unmatched professors (department inferred), unknown research groups and unmapped answers. **Review these every time.**
+The sheet has an attached Apps Script (**Extensions > Apps Script** in Google Sheets) that automatically generates `data.json` from the sheet's rows in the format described in [Data model](#25-data-model-datajson). To update the website data:
 
-> **Warning: the script is out of date.** It currently writes only `name`, `dept`, `inst`, `inst_type`, `research_group`, `TUM Focus Area` and `website`. The fields `EU Research Topics`, `BMFTR Emerging`, `TUM Global Partners`, `research_keywords` and `potential_research_areas` were added to `data.json` later and are **not** produced by this script. Running it as-is will **erase** those fields. Before using it again, extend it to read the corresponding Excel columns (or merge them from the old `data.json`), and always diff the result (`git diff data.json`) before committing.
+1. Edit the professor data in the Google Sheet.
+2. Let the Apps Script generate the new `data.json`.
+3. Replace `data.json` in the repository root with the generated file, review the changes (`git diff data.json`), and commit.
+
+Ask the project owner for edit access to the sheet and its Apps Script. If you change column names or the structure of the sheet, update the Apps Script so that the generated keys still match the ones the website expects.
 
 #### Step 2: Semantic clustering (`semantic_clustering.py`)
 
@@ -301,11 +296,8 @@ The results are **deterministic** for a fixed input, model and threshold, so clu
 
 ### 2.7 Common maintenance tasks
 
-**Update a single professor's data**
-Edit `data.json` directly. If you changed `research_keywords`, re-run the clustering (step 2) so the Research Explorer stays consistent.
-
-**Import a new questionnaire round**
-Fix `build-data.mjs` first (see the warning above), run step 1, review the diagnostics and the git diff, then run step 2.
+**Update professor data**
+Edit the Google Sheet and regenerate `data.json` with its Apps Script (step 1). Avoid editing `data.json` by hand, because the next generated file will overwrite those changes. If `research_keywords` changed, re-run the clustering (step 2) so the Research Explorer stays consistent.
 
 **Switch the Research Explorer to another clustering run**
 Change `CLUSTERS_URL` near the top of the script in `research-explorer.html`, and update the subtitle text `Semantic research clusters (similarity threshold 0.675)` in the top bar.
@@ -330,28 +322,3 @@ Add it to `DEPT_STYLE` in `assets/professor-profile.js` and `deptStyle` in `inde
 
 **Change department colours**
 Colours are defined in two places that must stay in sync: `deptStyle` in `index.html` and `DEPT_STYLE` in `assets/professor-profile.js`. The inline button styles in the Network Map filter bar also hard-code them.
-
-### 2.8 Known quirks, pitfalls and tech debt
-
-- **Duplicated styling and constants.** `index.html` has its own copy of the department styles and its own `escapeHtml`, separate from `assets/professor-profile.js`. Ideally `index.html` would use `window.CITProfile.DEPT_STYLE` only.
-- **The "Neuro-Engineering (CE)" exclusion.** The research group *Neuro-Engineering* listed under **CE** is deliberately hidden everywhere (the group belongs to another department in the data). This rule is hard-coded in several places in `index.html`, in `visibleGroups()` in `professor-profile.js`, and in `build-data.mjs`. If the data is fixed, remove the rule from all of them.
-- **Dead "Collaborations" code.** Collaborations were merged into Institutes (category "Cooperations"). `collaborationInstitutes` is an empty `Set`, and the `initializeCollaborationDropdown` / `#collabDropdown*` handlers refer to markup that no longer exists. It is safe to remove once you have confirmed nothing else uses it.
-- **Comments in Chinese.** Many inline comments in `index.html` (and the AND/OR toggle's tooltip text) are written in Chinese. They are informative; translate them if the next team prefers English.
-- **Fixed-order arrays.** Dropdown orders for EU topics, BMFTR and partners are hard-coded and must be kept in sync with the data by hand.
-- **Unescaped attribute.** In `initializeGroupDropdown()` the group name is inserted into `data-group="..."` without escaping. This is fine for current names, but a name containing `"` would break it. Use `escapeHtml` or an index like the other dropdowns do.
-- **`index.html` is desktop-only.** It has no `<meta name="viewport">`, and the filter bar does not wrap well on small screens. `research-explorer.html` is responsive.
-- **No websites yet.** All `website` fields are currently empty, so professor names are not links. The feature works once URLs are filled in.
-- **CDN dependency.** If a CDN is blocked (for example on some institutional networks), the pages will not render. Consider vendoring the libraries into `assets/vendor/` if this becomes a problem.
-- **Large generated files.** `semantic_output/threshold_*/research_topics.json` (~500 KB each) are identical across runs because topics do not depend on the distance threshold. Only `research_clusters.json` for the active threshold is loaded by the site.
-- **`.DS_Store` is committed.** Delete it and add a `.gitignore` (with `.DS_Store`, `node_modules/` and `__pycache__/`).
-- **Data privacy.** The questionnaire contains information about named individuals. Check with the data owner before publishing new fields, and do not commit raw exports that include personal contact data.
-
-### 2.9 Ideas for future work
-
-- Use `research_topics.json` in the UI, for example a "Potential research areas" view showing matched experts and groups for each proposed area.
-- Let users switch the clustering threshold in the Research Explorer.
-- Shareable URLs that encode filter state (query string) on both pages.
-- Link the two pages: open the Network Map pre-filtered from a professor or cluster in the Explorer, and the reverse.
-- Export the current selection (professor list) as CSV.
-- Add a manual review workflow so `review_status` can move from `pending` to approved, and rename clusters by hand.
-- Move shared constants (colours, departments, ordering) into one config file, for example `assets/config.js`.
