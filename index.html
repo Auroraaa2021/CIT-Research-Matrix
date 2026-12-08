@@ -305,7 +305,7 @@
         <div class="drawer-header">
             <h2 id="drawerTitle">Title</h2>
             <div class="drawer-actions">
-                <button type="button" id="copyEmailsBtn" class="copy-emails-btn" onclick="copyDrawerEmails()" title="Copy all emails" aria-label="Copy all emails">↗</button>
+                <button type="button" id="copyEmailsBtn" class="copy-emails-btn" onclick="copyDrawerEmails()" title="Copy all emails" aria-label="Copy all emails"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
                 <span class="close-btn" onclick="closeDrawer()">&times;</span>
             </div>
         </div>
@@ -963,9 +963,10 @@
             const text = drawerEmails.join(';');
             if (!text) return;
             const done = () => {
-                btn.textContent = '✓';
+                const original = btn.innerHTML;
+                btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
                 btn.title = `Copied ${drawerEmails.length} email(s)`;
-                setTimeout(() => { btn.textContent = '↗'; btn.title = 'Copy all emails'; }, 1500);
+                setTimeout(() => { btn.innerHTML = original; btn.title = 'Copy all emails'; }, 1500);
             };
             if (navigator.clipboard && window.isSecureContext) {
                 navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
