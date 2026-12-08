@@ -304,7 +304,10 @@
     <div id="infoDrawer" class="drawer">
         <div class="drawer-header">
             <h2 id="drawerTitle">Title</h2>
-            <span class="close-btn" onclick="closeDrawer()">&times;</span>
+            <div class="drawer-actions">
+                <button type="button" id="copyEmailsBtn" class="copy-emails-btn" onclick="copyDrawerEmails()" title="Copy all emails" aria-label="Copy all emails">↗</button>
+                <span class="close-btn" onclick="closeDrawer()">&times;</span>
+            </div>
         </div>
         <div class="drawer-body">
             <div id="drawerList"></div>
@@ -954,6 +957,32 @@
 
         function closeDrawer() { $('#infoDrawer').removeClass('open'); }
 
+        let drawerEmails = [];
+        function copyDrawerEmails() {
+            const btn = document.getElementById('copyEmailsBtn');
+            const text = drawerEmails.join(';');
+            if (!text) return;
+            const done = () => {
+                btn.textContent = '✓';
+                btn.title = `Copied ${drawerEmails.length} email(s)`;
+                setTimeout(() => { btn.textContent = '↗'; btn.title = 'Copy all emails'; }, 1500);
+            };
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+            } else {
+                fallbackCopy(text, done);
+            }
+        }
+        function fallbackCopy(text, done) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); done(); } finally { document.body.removeChild(ta); }
+        }
+
         // --- 右下角 AND/OR 逻辑切换 ---
         $('#filterLogicToggle').on('click', function() {
             state.filterLogic = state.filterLogic === 'and' ? 'or' : 'and';
@@ -1357,6 +1386,8 @@
                             </div>
                         </div>`;
                 });
+                drawerEmails = [...new Set(members.map(m => (m.email || '').trim()).filter(Boolean))];
+                $('#copyEmailsBtn').toggle(drawerEmails.length > 0);
                 $('#drawerList').html(html);
                 $('#infoDrawer').addClass('open');
             } 
@@ -1366,6 +1397,9 @@
                 // 1. 在原始数据中找到该教授的完整信息
                 const p = globalRawData.find(item => item.name === data.name);
                 if (!p) return;
+
+                drawerEmails = [];
+                $('#copyEmailsBtn').hide();
 
                 // 2. 使用共享的教授档案组件 (assets/professor-profile.js)
                 CITProfile.openProfessorProfile(p, { deptStyle, collaborationInstitutes });
