@@ -50,7 +50,7 @@
       "Information Theory",
       "Computing Theory"
     ],
-    "website": ""
+    "email": "boche@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Antonia Wachter-Zeh",
@@ -114,7 +114,7 @@
     "research_keywords": [
       "Communications"
     ],
-    "website": ""
+    "email": "antonia.wachter-zeh@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Robert Wille",
@@ -192,7 +192,7 @@
       "Quantum Compilers",
       "Hardware-Software Interface for Quantum Computers"
     ],
-    "website": ""
+    "email": "robert.wille@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. habil. Markus Becherer",
@@ -235,7 +235,7 @@
       "Fabrication Technology",
       "Semiconductors"
     ],
-    "website": ""
+    "email": "markus.becherer@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Martin Schulz",
@@ -307,7 +307,7 @@
       "Fault Tolerance",
       "High-Performance Communication"
     ],
-    "website": ""
+    "email": "schulzm@in.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Franz Kreupl",
@@ -344,7 +344,7 @@
     "TUM Global Partners": [],
     "potential_research_areas": [],
     "research_keywords": [],
-    "website": ""
+    "email": "franz.kreupl@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Wolfgang Kellerer",
@@ -398,7 +398,7 @@
       "Resource Optimization",
       "Software-Defined Networking"
     ],
-    "website": ""
+    "email": "wolfgang.kellerer@tum.de"
   },
   {
     "name": "Prof. Dr. Lorenz Panny",
@@ -473,7 +473,7 @@
       "Coding Theory",
       "Lattices"
     ],
-    "website": ""
+    "email": "lorenz.panny@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Murad Alim",
@@ -517,7 +517,7 @@
       "Representation Theory",
       "String Theory"
     ],
-    "website": ""
+    "email": "murad.alim@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. habil. Gregor Kemper",
@@ -555,7 +555,7 @@
     "research_keywords": [
       "Algorithmic Algebra"
     ],
-    "website": ""
+    "email": "kemper@ma.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Christian Liedtke",
@@ -587,7 +587,7 @@
       "Type Theory",
       "Model Theory"
     ],
-    "website": ""
+    "email": "liedtke@ma.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Andreas Schulz",
@@ -633,7 +633,7 @@
       "Polyhedral Combinatorics",
       "Algorithmic Graph Theory"
     ],
-    "website": ""
+    "email": "andreas.s.schulz@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Stefan Weltge",
@@ -667,7 +667,7 @@
       "Polyhedra",
       "Convex Geometry"
     ],
-    "website": ""
+    "email": "weltge@tum.de"
   },
   {
     "name": "Prof. Dr. phil. Tobias Vogl",
@@ -724,7 +724,7 @@
       "Space Systems",
       "Satellites"
     ],
-    "website": ""
+    "email": "tobias.vogl@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Susanne Albers",
@@ -759,7 +759,7 @@
       "Approximation Algorithms",
       "Algorithmic Game Theory"
     ],
-    "website": ""
+    "email": "albers@cit.tum.de"
   },
   {
     "name": "Prof. Dr. Felix Brandt",
@@ -784,7 +784,7 @@
       "Algorithmic Game Theory",
       "Computational Social Choice"
     ],
-    "website": ""
+    "email": "brandt@tum.de"
   },
   {
     "name": "Prof. Dr. Martin Bichler",
@@ -836,7 +836,7 @@
       "Game Theory",
       "Online Learning"
     ],
-    "website": ""
+    "email": "m.bichler@tum.de"
   },
   {
     "name": "Prof. Dr. Ph.D. Debarghya Ghoshdastidar",
@@ -872,7 +872,7 @@
       "Machine Learning",
       "Statistics"
     ],
-    "website": ""
+    "email": "ghoshdas@cit.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Stephan Günnemann",
@@ -916,7 +916,7 @@
       "Safety",
       "AI for Science"
     ],
-    "website": ""
+    "email": "s.guennemann@tum.de"
   },
   {
     "name": "Prof. Dr. Michael Georg-Bader",
@@ -948,7 +948,7 @@
       "High-Performance Computing",
       "Research Software Engineering"
     ],
-    "website": ""
+    "email": "bader@cit.tum.de"
   },
   {
     "name": "Prof. Francisco-Javier Esparza-Estaun",
@@ -984,7 +984,7 @@
       "Automatic Synthesis",
       "Distributed Algorithms"
     ],
-    "website": ""
+    "email": "esparza@cit.tum.de"
   },
   {
     "name": "Prof. Dr. Gero Friesecke",
@@ -1043,7 +1043,7 @@
       "Approximation",
       "Error Control"
     ],
-    "website": ""
+    "email": "gf@ma.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Christina Kuttler",
@@ -1074,7 +1074,7 @@
       "Differential Equations",
       "Hybrid Models"
     ],
-    "website": ""
+    "email": "kuttler@ma.tum.de"
   },
   {
     "name": "Prof. Dr. Johannes Müller",
@@ -1111,7 +1111,7 @@
       "Epidemiology",
       "Opinion Dynamics"
     ],
-    "website": ""
+    "email": "johannes.mueller@mytum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Johannes Zimmer",
@@ -1157,7 +1157,7 @@
       "Randomness",
       "Entropy"
     ],
-    "website": ""
+    "email": "jz@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Nils Thürey",
@@ -1202,7 +1202,7 @@
       "Computational Fluid Dynamics",
       "Partial Differential Equation Solving"
     ],
-    "website": ""
+    "email": "nils.thuerey@tum.de"
   },
   {
     "name": "Prof. Dr.sc. tech. Gerhard Kramer",
@@ -1248,7 +1248,7 @@
       "Information Theory",
       "Coding Theory"
     ],
-    "website": ""
+    "email": "gerhard.kramer@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Christian Mendl",
@@ -1289,7 +1289,7 @@
       "Numerical Analysis",
       "High-Performance Computing"
     ],
-    "website": ""
+    "email": "christian.mendl@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Wolfgang Utschick",
@@ -1334,7 +1334,7 @@
       "Integrated Sensing and Communications Systems",
       "6G"
     ],
-    "website": ""
+    "email": "utschick@tum.de"
   },
   {
     "name": "Prof. Dr.sc. ETH Zürich Jana Giceva-Makreshanska",
@@ -1379,7 +1379,7 @@
       "Cloud Computing",
       "Hardware-Software Co-Design"
     ],
-    "website": ""
+    "email": "jana.giceva@cit.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Kai Müller",
@@ -1444,7 +1444,7 @@
       "Nanophotonics",
       "Nanofabrication"
     ],
-    "website": ""
+    "email": "kai.mueller@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Viktor Leis",
@@ -1471,7 +1471,7 @@
       "Systems",
       "Cloud Computing"
     ],
-    "website": ""
+    "email": "leis@in.tum.de"
   },
   {
     "name": "Prof. Ph.D. Donna Ankerst",
@@ -1509,7 +1509,7 @@
       "Clinical Risk Prediction",
       "Cancer"
     ],
-    "website": ""
+    "email": "ankerst@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Christian Jirauschek",
@@ -1554,7 +1554,7 @@
       "Computational Photonics",
       "Quantum Engineering"
     ],
-    "website": ""
+    "email": "jirauschek@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Amelie Hagelauer",
@@ -1603,7 +1603,7 @@
       "Radio Frequency",
       "Electronics"
     ],
-    "website": ""
+    "email": "amelie.hagelauer@tum.de"
   },
   {
     "name": "Prof. Dr. Julien Gagneur",
@@ -1650,7 +1650,7 @@
       "Genomics",
       "Genetics"
     ],
-    "website": ""
+    "email": "gagneur@in.tum.de"
   },
   {
     "name": "Prof. Dr. Rüdiger Westermann",
@@ -1700,7 +1700,7 @@
       "Topology Optimization",
       "Visual Data Understanding"
     ],
-    "website": ""
+    "email": "westermann@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Andreas Wiese",
@@ -1734,7 +1734,7 @@
       "Complexity",
       "Operations Research"
     ],
-    "website": ""
+    "email": "andreas.wiese@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Georg Carle",
@@ -1789,7 +1789,7 @@
       "DevOps",
       "Secure Infrastructure Operation"
     ],
-    "website": ""
+    "email": "carle@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Daniel Matthes",
@@ -1826,7 +1826,7 @@
       "Statistical Physics",
       "Thermodynamic Models"
     ],
-    "website": ""
+    "email": "matthes@ma.tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Thomas Eibert",
@@ -1876,7 +1876,7 @@
       "Microwave Imaging",
       "Radar"
     ],
-    "website": ""
+    "email": "eibert@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Norbert Hanik",
@@ -1908,7 +1908,7 @@
       "Nonlinear Optics",
       "Line Transmission Technology"
     ],
-    "website": ""
+    "email": "norbert.hanik@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Oliver Hayden",
@@ -1971,7 +1971,7 @@
       "Implants",
       "In Vitro Cell Tests"
     ],
-    "website": ""
+    "email": "oliver.hayden@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Jia Chen",
@@ -2005,7 +2005,7 @@
       "Environmental Sensing",
       "Atmospheric Modeling"
     ],
-    "website": ""
+    "email": "jia.chen@tum.de"
   },
   {
     "name": "Prof. Dr. Sebastian Steinhorst",
@@ -2067,7 +2067,7 @@
       "Embedded Systems",
       "Internet of Things"
     ],
-    "website": ""
+    "email": "sebastian.steinhorst@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Georg Sigl",
@@ -2113,7 +2113,7 @@
       "Microelectronics",
       "Chip Design"
     ],
-    "website": ""
+    "email": "sigl@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. habil. Tim-Nikolai Hoffmann",
@@ -2143,7 +2143,7 @@
       "Integrable Systems",
       "Mathematical Visualization"
     ],
-    "website": ""
+    "email": "tim.hoffmann@ma.tum.de"
   },
   {
     "name": "Prof. Dr. Stephan Krusche",
@@ -2223,7 +2223,7 @@
       "Automated Feedback",
       "Personalized Learning"
     ],
-    "website": ""
+    "email": "krusche@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Jörg Ott",
@@ -2288,7 +2288,7 @@
       "Quality of Experience",
       "Privacy"
     ],
-    "website": ""
+    "email": "ott@in.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Florian Matthes",
@@ -2348,7 +2348,7 @@
       "Distributed Ledger Technology",
       "Enterprise Architecture Management"
     ],
-    "website": ""
+    "email": "matthes@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Stefanie Rinderle-Ma",
@@ -2403,7 +2403,7 @@
       "Process Science",
       "Process Intelligence"
     ],
-    "website": ""
+    "email": "stefanie.rinderle-ma@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Luise Pufahl",
@@ -2444,7 +2444,7 @@
       "Enterprise Architecture Management",
       "Applied Machine Learning"
     ],
-    "website": ""
+    "email": "luise.pufahl@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Matthias Scherer",
@@ -2482,7 +2482,7 @@
       "Cyber Risk",
       "Insurance Pricing"
     ],
-    "website": ""
+    "email": "scherer@tum.de"
   },
   {
     "name": "Prof. Dr. Rudi Zagst",
@@ -2526,7 +2526,7 @@
       "Dynamic Stochastic Optimization",
       "Dynamic Investment Strategies"
     ],
-    "website": ""
+    "email": "zagst@tum.de"
   },
   {
     "name": "Prof. Dr. Fabian Theis",
@@ -2574,7 +2574,7 @@
     "research_keywords": [
       "Computational Biology"
     ],
-    "website": ""
+    "email": "theis@ma.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Michael Ulbrich",
@@ -2631,7 +2631,7 @@
       "Optimization and Machine Learning",
       "Optimization and Engineering"
     ],
-    "website": ""
+    "email": "mulbrich@ma.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Alessio Gagliardi",
@@ -2685,7 +2685,7 @@
     ],
     "potential_research_areas": [],
     "research_keywords": [],
-    "website": ""
+    "email": "alessio.gagliardi@tum.de"
   },
   {
     "name": "Prof. Dr. Christian Kühn",
@@ -2744,7 +2744,7 @@
       "Network Science",
       "Complex Systems"
     ],
-    "website": ""
+    "email": "ckuehn@ma.tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Bernhard Seeber",
@@ -2835,7 +2835,7 @@
       "Room Acoustics",
       "Human Psychophysics"
     ],
-    "website": ""
+    "email": "seeber@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Ralf Brederlow",
@@ -2887,7 +2887,7 @@
     "research_keywords": [
       "Analog Circuit Design"
     ],
-    "website": ""
+    "email": "r.brederlow@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Werner Hemmert",
@@ -2925,7 +2925,7 @@
     "research_keywords": [
       "Biomedical Engineering"
     ],
-    "website": ""
+    "email": "Werner.hemmert@tum.de"
   },
   {
     "name": "Prof. Dr. Kristen Kozielski",
@@ -2989,7 +2989,7 @@
       "Neuroengineering",
       "Nanomedicine"
     ],
-    "website": ""
+    "email": "k.kozielski@tum.de"
   },
   {
     "name": "Prof. Dr. Bernhard Wolfrum",
@@ -3052,7 +3052,7 @@
       "Microelectrodes",
       "Organ-On-Chip Technologies"
     ],
-    "website": ""
+    "email": "bernhard.wolfrum@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Barbara Wohlmuth",
@@ -3086,7 +3086,7 @@
       "Partial Differential Equation Analysis",
       "Numerical Algorithms for Partial Differential Equations"
     ],
-    "website": ""
+    "email": "wohlmuth@cit.tum.de"
   },
   {
     "name": "Prof. Dr. Eric Sonnendrücker",
@@ -3134,7 +3134,7 @@
       "Plasma Physics",
       "Magnetic Fusion"
     ],
-    "website": ""
+    "email": "eric.sonnendruecker@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. habil. Nina Gantert",
@@ -3161,7 +3161,7 @@
       "Population Genetics",
       "Cancer Research"
     ],
-    "website": ""
+    "email": "gantert@ma.tum.de"
   },
   {
     "name": "Prof. Dr. Silke Rolles",
@@ -3182,7 +3182,7 @@
       "Processes in Random Environment",
       "Processes with Reinforcement"
     ],
-    "website": ""
+    "email": "srolles@cit.tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Eckehard Steinbach",
@@ -3229,7 +3229,7 @@
       "Robot Foundation Models",
       "Perception-Cognition-Action Loop (Sense-Think-Act)"
     ],
-    "website": ""
+    "email": "eckehard.steinbach@tum.de"
   },
   {
     "name": "Prof. Dr. Simone Warzel",
@@ -3276,7 +3276,7 @@
       "Disordered Quantum Systems",
       "Spin Glasses"
     ],
-    "website": ""
+    "email": "simone.warzel@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Matthias Althoff",
@@ -3323,7 +3323,7 @@
     "TUM Global Partners": [],
     "potential_research_areas": [],
     "research_keywords": [],
-    "website": ""
+    "email": "althoff@in.tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Sandra Hirche",
@@ -3386,7 +3386,7 @@
       "Semi-Autonomous Robotics",
       "Human-Machine Interaction"
     ],
-    "website": ""
+    "email": "hirche@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. habil. Alois-Christian Knoll",
@@ -3443,7 +3443,7 @@
       "Traffic Systems",
       "Digital Twins for Mobility"
     ],
-    "website": ""
+    "email": "knoll@in.tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Elisabeth Ullmann",
@@ -3488,7 +3488,7 @@
       "Rare Events",
       "Statistical (bayesian) Inverse Problems"
     ],
-    "website": ""
+    "email": "elisabeth.ullmann@tum.de"
   },
   {
     "name": "Prof. Ph.D. Mathias Drton",
@@ -3530,7 +3530,7 @@
     ],
     "potential_research_areas": [],
     "research_keywords": [],
-    "website": ""
+    "email": "mathias.drton@tum.de"
   },
   {
     "name": "Prof. Dr. Ph.D. Angela Dai",
@@ -3580,7 +3580,7 @@
     "research_keywords": [
       "3D Vision"
     ],
-    "website": ""
+    "email": "angela.dai@tum.de"
   },
   {
     "name": "Prof. Dr. Cristina Piazza",
@@ -3652,7 +3652,7 @@
       "Human-Centered Design",
       "Neuroengineering"
     ],
-    "website": ""
+    "email": "cristina.piazza@tum.de"
   },
   {
     "name": "Prof. Dr.sc. ETH Zürich Angela Schöllig",
@@ -3720,7 +3720,7 @@
       "Loco-Manipulation",
       "Drone Swarms"
     ],
-    "website": ""
+    "email": "angela.schoellig@tum.de"
   },
   {
     "name": "Prof. Dr. Robert König",
@@ -3758,7 +3758,7 @@
       "Quantum Algorithms",
       "Many-Body Quantum Physics"
     ],
-    "website": ""
+    "email": "robert.koenig@tum.de"
   },
   {
     "name": "Prof. Dr. Stefan Bauer",
@@ -3793,7 +3793,7 @@
       "Diffusion",
       "Artificial Intelligence"
     ],
-    "website": ""
+    "email": "st.bauer@tum.de"
   },
   {
     "name": "Prof. Dr. Alexander Fraser",
@@ -3826,7 +3826,7 @@
       "Natural Language Processing",
       "Language Models"
     ],
-    "website": ""
+    "email": "alexander.fraser@tum.de"
   },
   {
     "name": "Prof. Dr. Stefanie Jegelka",
@@ -3863,7 +3863,7 @@
       "Machine Learning",
       "Deep Learning"
     ],
-    "website": ""
+    "email": "stefanie.jegelka@tum.de"
   },
   {
     "name": "Prof. Dr. Niki Kilbertus",
@@ -3903,7 +3903,7 @@
       "Mechanistic AI",
       "Causality"
     ],
-    "website": ""
+    "email": "niki.kilbertus@tum.de"
   },
   {
     "name": "Prof. Dr. Julia Schnabel",
@@ -3960,7 +3960,7 @@
       "Intelligent Imaging",
       "Computational Modeling"
     ],
-    "website": ""
+    "email": "julia.schnabel@tum.de"
   },
   {
     "name": "Univ.-Prof. Dr. Daniel Rückert",
@@ -4009,7 +4009,7 @@
       "Medical Image Computing",
       "Computer Vision"
     ],
-    "website": ""
+    "email": "daniel.rueckert@tum.de"
   },
   {
     "name": "Prof. Dr. Ghulam Destgeer",
@@ -4062,7 +4062,7 @@
       "Additive Manufacturing",
       "Flow Lithography"
     ],
-    "website": ""
+    "email": "ghulam.destgeer@tum.de"
   },
   {
     "name": "Prof. Dr. Michael-Marc Wolf",
@@ -4117,7 +4117,7 @@
     "research_keywords": [
       "Mathematics"
     ],
-    "website": ""
+    "email": "m.wolf@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Hartwig Anzt",
@@ -4160,7 +4160,7 @@
       "High-Performance Computing",
       "Algorithm Engineering"
     ],
-    "website": ""
+    "email": "hartwig.anzt@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. habil. Folkmar Bornemann",
@@ -4202,7 +4202,7 @@
       "Analytic Combinatorics",
       "Integrable Probability Theory"
     ],
-    "website": ""
+    "email": "bornemann@tum.de"
   },
   {
     "name": "Prof. Chunyang Chen",
@@ -4244,7 +4244,7 @@
     "research_keywords": [
       "Human-Centered AI"
     ],
-    "website": ""
+    "email": "chun-yang.chen@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Maribel-Acosta Deibe",
@@ -4283,7 +4283,7 @@
       "Query Optimization",
       "Data Quality"
     ],
-    "website": ""
+    "email": "maribel.acosta@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Felix Dietrich",
@@ -4335,7 +4335,7 @@
       "Numerical Analysis",
       "Scientific Machine Learning"
     ],
-    "website": ""
+    "email": "felix.dietrich@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Can Dincer",
@@ -4426,7 +4426,7 @@
       "CRISPR/Cas",
       "Point-Of-Care Diagnostics"
     ],
-    "website": ""
+    "email": "can.dincer@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Oliver Junge",
@@ -4453,7 +4453,7 @@
       "Numerical Analysis",
       "Computation"
     ],
-    "website": ""
+    "email": "oj@tum.de"
   },
   {
     "name": "Prof. Ph.D. Stephen Kobourov",
@@ -4504,7 +4504,7 @@
       "Computational Geometry",
       "Network Visualization"
     ],
-    "website": ""
+    "email": "stephen.kobourov@tum.de"
   },
   {
     "name": "Prof. Dr. M.Sc. Alexander König",
@@ -4544,7 +4544,7 @@
     "TUM Global Partners": [],
     "potential_research_areas": [],
     "research_keywords": [],
-    "website": ""
+    "email": "koenig@tum.de"
   },
   {
     "name": "Prof. Dr.-Ing. Benjamin Nuß",
@@ -4589,7 +4589,7 @@
       "Radio Frequency",
       "Sensing"
     ],
-    "website": ""
+    "email": "benjamin.nuss@tum.de"
   },
   {
     "name": "Prof. Dr. techn. Johanna Pirker",
@@ -4624,7 +4624,7 @@
       "Computer Graphics",
       "Artificial Intelligence"
     ],
-    "website": ""
+    "email": "johanna.pirker@tum.de"
   },
   {
     "name": "Prof. Dr. Andrea Stocco",
@@ -4695,7 +4695,7 @@
       "Artificial Intelligence",
       "Robotics"
     ],
-    "website": ""
+    "email": "andrea.stocco@tum.de"
   },
   {
     "name": "Prof. Dr. rer. nat. Ali Sunyaev",
@@ -4756,7 +4756,7 @@
       "Information Privacy",
       "Socio-Technical Systems"
     ],
-    "website": ""
+    "email": "sunyaev@tum.de"
   },
   {
     "name": "Prof. Dr. Stefan Wagner",
@@ -4827,7 +4827,7 @@
       "Virtual Reality",
       "Augmented Reality"
     ],
-    "website": ""
+    "email": "stefan.wagner@tum.de"
   },
   {
     "name": "Prof. Dr. Jürgen Pfeffer",
@@ -4887,7 +4887,7 @@
       "AI and Human Agency",
       "Human-in-the-Loop"
     ],
-    "website": ""
+    "email": "juergen.pfeffer@tum.de"
   },
   {
     "name": "Prof. Dr. Velvet Spors",
@@ -4926,7 +4926,7 @@
       "Speculative Design",
       "Affective Technology"
     ],
-    "website": ""
+    "email": "velvet.spors@tum.de"
   },
   {
     "name": "Prof. Dr. Reto Achermann",
@@ -4978,7 +4978,7 @@
       "Applied Formal Methods",
       "System Software Verification"
     ],
-    "website": ""
+    "email": "achreto@cit.tum.de"
   },
   {
     "name": "Prof. Dr. Clemens Thielen",
@@ -5020,7 +5020,7 @@
       "Approximation Algorithms",
       "Multiobjective Optimization"
     ],
-    "website": ""
+    "email": "clemens.thielen@tum.de"
   },
   {
     "name": "Prof. Dr. Sebastian Werner",
@@ -5068,7 +5068,7 @@
       "Information Systems",
       "Quality-Driven Software Architecture Engineering"
     ],
-    "website": ""
+    "email": "werner.sebastian@tum.de"
   },
   {
     "name": "Prof. Dr. Wilhelm Wimmer",
@@ -5114,7 +5114,7 @@
       "Cochlear Implants",
       "Tinnitus"
     ],
-    "website": ""
+    "email": "wilhelm.wimmer@tum.de"
   },
   {
     "name": "Prof. Dr. Markus Götz",
@@ -5176,7 +5176,7 @@
       "Neural Networks",
       "High-Performance Computing"
     ],
-    "website": ""
+    "email": "markus.v.goetz@tum.de"
   },
   {
     "name": "Prof. Dr. Jana Diesner",
@@ -5224,7 +5224,7 @@
       "Network Analysis",
       "Responsible Computing"
     ],
-    "website": ""
+    "email": "jana.diesner@tum.de"
   },
   {
     "name": "Prof. Dr. Florian Zuleger",
@@ -5273,7 +5273,7 @@
       "Automata",
       "Logic"
     ],
-    "website": ""
+    "email": "f.zuleger@tum.de"
   },
   {
     "name": "Prof. Dr. Erika Covi",
@@ -5323,7 +5323,7 @@
       "Edge Computing",
       "Design-Technology Co-Optimization (DTCO)"
     ],
-    "website": ""
+    "email": "erika.covi@tum.de"
   },
   {
     "name": "Prof. Dr. Amr Alanwar",
@@ -5366,6 +5366,6 @@
     "research_keywords": [
       "Cyber-Physical Systems"
     ],
-    "website": ""
+    "email": "alanwar@tum.de"
   }
 ]
